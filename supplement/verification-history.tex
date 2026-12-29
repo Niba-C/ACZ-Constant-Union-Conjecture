@@ -1,0 +1,36 @@
+\paragraph{Verified artifacts.}
+The complete development of the upper bound built successfully in Lean 4.36, with Mathlib pinned to revision \texttt{fc4f59e}. The root build completed 3592 jobs. The principal theorem is \texttt{ACZ.acz\_product}. A separate module checks the literal public signature of \texttt{acz\_independent\_exact}, polymorphic in the finite ground type, with hypothesis
+\[
+ \forall a\in A,\ \forall b\in B,\quad \card{a\cap b}=\ell .
+\]
+The independent wrapper uses the condition $1\leq\ell$ and no nonemptiness or structural premise. The actual definitions of \texttt{ExactCross}, \texttt{density}, and \texttt{p} were printed separately and agree with the ones used here. The sharpness statement \texttt{ACZ.acz\_attains} constructs an actual attaining pair whenever the ground size is at least $2\ell-1$. The verified bundle comprises 28 transitive Lean source files (4664 lines); the 89 recorded axiom reports for named theorems use only the standard foundations \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}, with no \texttt{sorryAx}.
+
+The principal theorem, independent wrapper, and sharpness theorem were also exported and checked by two external Lean-compatible kernels: strict Nanoda accepted 17,977 declarations without type-checking errors (one separate pretty-printer warning about displaying axioms), and con-ron in verified mode accepted 16,858 declarations. Both checks exited successfully. These counts are checker-specific and need not agree.
+
+The separately extended equality development proves \texttt{ACZ.acz\_equality\_iff} for the uniform bound, using an actual full-cube model for one of the families, a selector cardinality $2\ell-1$ or $2\ell$, and its actual constraint-matching family. Its verified description uses either the standard block sizes or the exceptional block sizes at $\ell=1$, up to exchange of the two families. The ordinary proof above additionally rewrites the exceptional descriptions as the standard construction after exchange; this last rewriting is not asserted to be part of the checked equivalence. The root build with this extension completed 3605 jobs. Its named exports were also accepted by strict Nanoda (18,190 declarations without type-checking errors, with the same separate pretty-printer warning) and by con-ron in verified mode (17,060 declarations).
+
+\paragraph{Exact-optimum verification.} The additional module \texttt{ACZ/Dense.lean} uses
+\begin{verbatim}
+  exactMaximum (n l : Nat) :=
+    if n <= 2*l then Nat.choose n l
+    else Nat.choose (2*l) l * 2^(n-2*l)
+\end{verbatim}
+and proves the dense and zero-intersection bounds, plus the exact maximum and its attainment. The corresponding declarations are:\begin{verbatim}
+ACZ.dense_product
+ACZ.zero_product
+ACZ.exactMaximum_upper
+ACZ.exactMaximum_attained
+\end{verbatim} These are statements about actual finite families on an arbitrary finite ground type. The last two together prove both the upper bound and attainment for every pair of nonnegative integer parameters, including zero intersection, the empty ground set, and the case $l>n$. The module's actual native build completed 3589 jobs with all seven recorded axiom queries using only standard foundations. Independent external checks of the exact-optimum exports also passed: strict Nanoda checked 18,173 declarations with no type-checking errors (one separate pretty-printer warning), and con-ron in verified mode checked 17,052 declarations. The separate module \texttt{ACZ/IndependentFull.lean} checks the literal actual-family statements and the original finite maximum expression:\begin{verbatim}
+ACZ.acz_full_exact_upper
+ACZ.acz_full_exact_attained
+ACZ.acz_full_union_upper
+ACZ.acz_full_union_attained
+ACZ.acz_union_impossible
+ACZ.exactMaximum_union_block_upper
+ACZ.exactMaximum_union_block_attained
+\end{verbatim}
+The last two declarations bound every term in the maximization and exhibit an attaining parameter. Thus the checked statements include constant unions and the original conjectured expression, not just the translated upper bound.
+
+The final integrated target \texttt{lake build +ACZ.Complete} completed 3615 jobs. Its 40 transitive Lean source files comprise 6676 lines, with 128 recorded axiom reports using only subsets of the standard foundations named above. The combined independent export was checked successfully by both kernels: strict Nanoda accepted 18,447 declarations without type-checking errors (one unrelated pretty-printer warning), and con-ron in verified mode accepted 17,315 declarations. The original core proof source remained unchanged. Machine checking is not a substitute for literature and priority review, nor does it imply external journal refereeing or publication.
+
+

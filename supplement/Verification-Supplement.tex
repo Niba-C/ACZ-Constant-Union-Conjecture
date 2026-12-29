@@ -1,0 +1,60 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\card}[1]{\lvert#1\rvert}
+\title{Exact cross-intersection and the constant-union conjecture\\\large Formal verification supplement}
+\author{Shaohang Ni\\\small Project initiator and coordinator}
+\date{29 December 2026}
+\begin{document}
+\maketitle
+This supplement records verification milestones and reproducibility evidence for the research manuscript. It is not a substitute for the ordinary mathematical proof or an independent determination of priority.
+\input{verification-history.tex}
+
+\paragraph{Clean-source replay.}
+A new project was created from the frozen source manifest, with the pinned dependency cache but no existing project build. The native build succeeded with 3615 jobs. The eleven named declarations were then re-exported and checked by both external kernels. Their export (1,886,102 NDJSON lines; 99,724,121 bytes) was byte-identical to the earlier frozen compressed export. The SHA-256 of the uncompressed proof is
+\begin{verbatim}
+1f45ca1eed81e07b9ea353568c759c21b27ba2910753a84db747407a45ab43ee
+\end{verbatim}
+The strict nanoda and verified con-ron checks accepted 18,447 and 17,315 declarations, respectively, with successful exit status. The former reported one pretty-print diagnostic, unrelated to type checking. Reproduction commands, the source manifest, and the complete logs accompany the Lean project.
+
+\paragraph{All-parameter extremizer classification, final extension.}
+Six source files were added to the clean-source replay; all of the original
+sources remained byte-identical. The integrated target
+\texttt{ACZ.CompleteAll} succeeded with 3627 jobs. The full source contains 46
+Lean files and 7250 lines, with 144 standard foundational axiom reports
+(129 distinct declarations). It now also verifies the literal actual-family
+classifications for zero and dense intersection sizes, and combines them
+with the original uniform equality theorem. Seventeen named declarations
+were exported, comprising 1,910,710 NDJSON lines and 100,998,653 bytes.
+Both external kernels accepted the export (strict nanoda: 18,516
+declarations; verified con-ron: 17,384 declarations). An independent repeat
+export had identical bytes. The SHA-256 of the uncompressed final export is
+\begin{verbatim}
+8601c1b9e303630cf576ef53c47995755f4b1d796cc1824b1f107d9100b03d2e
+\end{verbatim}
+The theorem names and complete native and external verification logs are
+included in the accompanying candidate. The earlier senior review preceded
+this additive equality extension; the new equality proofs received separate
+ordinary mathematical review and native and external kernel checks.
+
+\paragraph{Neon review and literal block equivalence.}
+An independent Gemini Neon audit accepted the main mathematical proof
+and the actual Lean signatures, but pointed out the remaining translation
+between the full-cube equality model and the explicit block partition.
+The nine additive files now discharge this translation and the reverse
+implication, including all three exceptional orientations and the
+boundary degeneration. The new native target
+\texttt{ACZ.CompleteLiteralAll} passed 3645 jobs, 55 source files
+(8848 lines), 173 printed standard-axiom reports (154 distinct).
+Twenty-three selected declarations were exported (103997658 bytes,
+1967819 lines); Nanoda checked 18681 and con-ron in verified mode
+accepted 17547 declarations. The uncompressed SHA-256 is
+\begin{verbatim}
+51b7d2afe010377f0bc0462e0bfd0bc43554bd08ffe4c9e9b56fbb447be5b169
+\end{verbatim}
+The full logs, new literal declarations, and source manifest accompany
+this revision. This is an AI-assisted research draft, not a peer-reviewed
+publication.
+\end{document}

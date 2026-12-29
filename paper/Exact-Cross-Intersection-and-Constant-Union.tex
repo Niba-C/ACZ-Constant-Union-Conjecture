@@ -1,0 +1,759 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\bb}{\{0,1\}}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\aff}{\operatorname{aff}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\card}[1]{\lvert#1\rvert}
+\title{Exact cross-intersection and the constant-union conjecture}
+\author{Shaohang Ni\\\small Project initiator and coordinator}
+\date{29 December 2026\\\small Working draft for independent review}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Ahlswede, Cai and Zhang conjectured in 1989 that the maximum
+product of the cardinalities of two families of subsets of an
+$n$-element set, whose cross unions all have size $\delta$, is
+$\max_{0\leq m\leq\delta}2^m\binom{n-m}{\delta-m}$.
+We prove this formula for every $0\leq\delta\leq n$.
+In the equivalent cross-intersection formulation, for intersection size
+$\ell\geq1$, we prove the uniform bound
+$\card{\cA}\card{\cB}\leq\binom{2\ell}{\ell}2^{n-2\ell}$
+and characterize the equality cases of the exact maximum, extending the theorem of
+Alon and Lubetzky for sufficiently large $\ell$ to all parameters.
+The proof combines separated maximal coordinate minors with
+elementary weighted-antichain estimates and a rigidity lemma for
+binary-valued affine functions. A deletion-averaging argument
+determines the exact optimum when $n<2\ell$. The upper bound,
+equality description and exact maximum are verified in Lean,
+with the precise formal scope recorded in the final section.
+\end{abstract}
+
+\section{Introduction and statement}
+
+Let $[n]=\{1,\ldots,n\}$, allowing $[0]=\varnothing$. Two families $\cA,\cB\subseteq2^{[n]}$ are \emph{exactly $\ell$-cross-intersecting} if
+\[
+  \card{A\cap B}=\ell
+  \qquad(A\in\cA,\ B\in\cB).
+\]
+There is no assumption that all members of one family have the same size. The problem is closely related to the constant-union and communication-complexity questions of Ahlswede, Cai and Zhang \cite{ACZ}. Frankl and R\"odl \cite{FR} proved the bounds $2^n$ for $\ell=0$ and $2^{n-1}$ for $\ell\geq1$, subsequently reproved in \cite{ACZ}; see \cite[Equation (1)]{AL}. These bounds settle the maximum for $\ell=0,1$ (when $\ell\leq n$). The equality classification at $\ell=0$ also follows from the stronger disjoint-pair theorem of Gir\~ao and Snyder \cite[Theorem 1.2]{GS}. Keevash and Sudakov \cite{KS} settled the intersection-two case. Alon and Lubetzky \cite[Theorem 1.1]{AL} proved the following uniform upper bound and described its extremizers for sufficiently large intersection size; they raised its extension to every intersection size in \cite[Section 7]{AL}.
+
+\begin{theorem}[Uniform bound]\label{thm:main}
+For every integer $\ell\geq1$ and every exactly $\ell$-cross-intersecting pair on $[n]$,
+\[
+  \boxed{\card{\cA}\card{\cB}\leq
+         \binom{2\ell}{\ell}2^{\,n-2\ell}.}
+   \tag{1}\label{eq:main}
+\]
+Equivalently, without negative exponents,
+\[
+  4^\ell\card{\cA}\card{\cB}
+  \leq \binom{2\ell}{\ell}2^n .
+\]
+The bound is attained whenever $n\geq 2\ell-1$.
+\end{theorem}
+
+If either family is empty, the upper bound is immediate. For $n<2\ell-1$ the numerical bound is not attained. We determine the exact maximum throughout this remaining range by complementing and using a deletion-averaging argument at fixed union size $\delta=n-\ell$, starting at ground-set size $2\delta$. In particular, this elementary propagation gives the dense optimum already from any known corresponding boundary case; the principal advance is removal of the intersection-size threshold in the uniform theorem and equality analysis. Together these arguments complete the original constant-union conjecture in \cite[Section 4, p.~81]{ACZ}, not merely the uniform estimate.
+
+\begin{theorem}[Exact optimum and constant-union conjecture]\label{thm:exact}
+For integers $0\leq\ell\leq n$, the maximum product of the cardinalities of exactly $\ell$-cross-intersecting families on $[n]$ is
+\[
+ M_{\cap}(n,\ell)=
+ \begin{cases}
+  \binom{2\ell}{\ell}2^{n-2\ell}, & 2\ell\leq n,\\[2pt]
+  \binom n\ell, & 2\ell\geq n .
+ \end{cases}
+  \tag{2}\label{eq:exactopt}
+\]
+The formulas coincide at the boundary. Equivalently, for $0\leq\delta\leq n$, define $M_{\cup}(n,\delta)$ to be the maximum product for pairs of families with all cross unions of size exactly $\delta$. Then
+\[
+ M_{\cup}(n,\delta)=
+ \max_{0\leq m\leq\delta}2^m\binom{n-m}{\delta-m},
+  \tag{3}\label{eq:ACZ}
+\]
+exactly the conjectured expression of \cite[Section 4, p.~81]{ACZ}.
+\end{theorem}
+
+The construction on p.~84 of \cite{ACZ} attains the predicted maximum; their Theorems 2 and 3 establish a one-sided bounded-union result and an asymptotic result, respectively. The proof of Theorem~\ref{thm:exact} is given in Section~\ref{sec:exact}.
+
+We will also prove the following structural statement, in the form of the standard construction from \cite{AL}.
+
+\begin{theorem}[Equality structure]\label{thm:equality}
+Equality holds in \eqref{eq:main} precisely for the following pairs, up to relabeling and reversal of the two families. Choose
+\[
+ \kappa\in\{2\ell-1,2\ell\},\qquad 0\leq\tau\leq\kappa,
+ \qquad \kappa+\tau\leq n.
+\]
+Partition the ground set into $\kappa$ nonempty blocks, of which $\tau$ are pairs and the others are singletons, and two disjoint free-coordinate sets $X,Y$. The first family chooses one element of each pair, includes all the singleton elements, and freely chooses a subset of $X$. The second family chooses exactly $\ell$ of the $\kappa$ blocks in their entirety, and freely chooses a subset of $Y$.
+\end{theorem}
+
+These are actual families, not multisets. A pair so constructed has product $\binom{\kappa}{\ell}2^{n-\kappa}$, equal to the right-hand side of \eqref{eq:main}. In particular, the construction with $\kappa=2\ell-1,\tau=0$ is available whenever $n\geq2\ell-1$. We prove necessity in Section~\ref{sec:eq}.
+
+The uniform equality theorem and the deletion argument also determine every extremizer of the piecewise exact maximum.
+
+\begin{corollary}[Equality in the exact maximum]\label{cor:allEquality}
+For $0\leq\ell\leq n$, every pair attaining the maximum in
+\eqref{eq:exactopt} has the following form, up to exchange of the two
+families.
+\begin{enumerate}
+\item If $\ell=0$, the families are $2^P$ and $2^Q$, where
+      $P\sqcup Q=[n]$.
+\item If $\ell\geq1$ and $n\geq2\ell-1$, the pair is exactly as in
+      Theorem~\ref{thm:equality}.
+\item If $\ell\geq1$ and $n<2\ell-1$, one family consists only
+      of $[n]$, and the other is the family of all $\ell$-subsets
+      of $[n]$.
+\end{enumerate}
+\end{corollary}
+At $n=2\ell-1$, the construction in item 2 has $\kappa=n$,
+$\tau=0$ and no free coordinates. It is therefore exactly the
+singleton-full family paired with the entire $\ell$-th layer,
+as in item 3.
+
+The earlier proof in \cite{AL} already uses linear algebra, antichains and Littlewood--Offord ideas. Our proof uses these same general ingredients in a different quantitative arrangement. Section~2 records elementary binomial bounds and an appended-bit normalization for affine functions. Section~\ref{sec:rigidity} shows that a binary affine graph of density greater than a threshold determined by its intercept has a rigid coordinate structure. In Section~4, maximal minors give two disjoint coordinate systems and an identity for the scalar product of their intercepts. The appended-bit bound excludes rank deficit at least two; if the deficit is one, the rigidity lemma rules out having two large intercepts. Equality then forces one projected family to be a full cube, reducing its partner's description to elementary matching constraints (Section~\ref{sec:eq}). Finally, Section~\ref{sec:exact} derives the exact maximum at every ground size from the boundary case by deletion averaging. Equality in the same average gives the remaining extremizer classification. All thresholds are effective at small parameters.
+
+\section{Binomial and weighted-antichain bounds}
+
+For nonnegative integers $m,t$, write
+\[
+ b_m(t)=2^{-m}\binom mt,\qquad p_t=4^{-t}\binom{2t}{t},
+\]
+where $\binom mt=0$ for $t>m$. The following elementary facts are useful.
+
+\begin{lemma}[Binomial estimates]\label{lem:binom}
+For $t\geq0$,
+\begin{align}
+ &b_m(t)\leq p_t,\qquad
+ \max_{0\leq j\leq m}b_m(j)=p_{\lceil m/2\rceil}, \tag{4}\label{eq:binompeak}\\
+ &p_{t+1}=\frac{2t+1}{2t+2}p_t,\qquad
+ (3t+1)p_t^2\leq1. \tag{5}\label{eq:central}
+\end{align}
+For $t\geq1$,
+\[
+ 4t p_t^2\geq1,
+ \qquad t p_t^2<(t+1)p_{t+1}^2 .
+  \tag{6}\label{eq:centralLower}
+\]
+The sequence $p_t$ is strictly decreasing and log-convex. In particular, for $u,v\geq2$,
+\[
+ p_u p_v\leq p_2 p_{u+v-2}.
+  \tag{7}\label{eq:logconvex}
+\]
+\end{lemma}
+
+\begin{proof}
+When $t\geq1$, consecutive nonzero masses in the variable $m$ have ratio
+\[
+ \frac{b_{m+1}(t)}{b_m(t)}
+ =\frac{m+1}{2(m+1-t)}.
+\]
+They attain their maximum precisely at $m=2t-1,2t$. The case $t=0$ is immediate. Unimodality and symmetry of the binomial row give its peak at its middle rank, proving \eqref{eq:binompeak}. The central recurrence follows by dividing consecutive central binomial coefficients. To verify the upper bound in \eqref{eq:central} inductively, use
+\[
+ (2t+2)^2(3t+1)-(2t+1)^2(3t+4)=t\geq0.
+\]
+Also $(t+1)(2t+1)^2-t(2t+2)^2=t+1>0$, which gives the strict monotonicity in \eqref{eq:centralLower}. Its lower bound follows from $p_1=1/2$. The recurrence ratio is less than one and increases with $t$. Thus moving one unit from the smaller of two indices to the larger can only increase the product; repeat until the smaller index is $2$ to obtain \eqref{eq:logconvex}.
+\end{proof}
+
+For a family of subsets of an $m$-element coordinate set, its \emph{density} means its cardinality divided by $2^m$. The Lubell--Yamamoto--Meshalkin inequality says that an antichain $\mathcal F$ satisfies
+\[
+ \sum_{S\in\mathcal F}\binom m{\card S}^{-1}\leq1.
+  \tag{8}\label{eq:lym}
+\]
+See, for example, \cite{Lubell,AL}. Consequently, if each subset in the antichain has size at least an integer $R\geq0$, its density is at most $p_R$: for each $S$ in the antichain,
+$2^{-m}=\binom{m}{\card S}^{-1}b_m(\card S)\leq p_R\binom{m}{\card S}^{-1}$,
+and summing this inequality over $S$ gives the claim by \eqref{eq:lym}. Without the rank restriction its density is at most $p_{\lceil m/2\rceil}$.
+
+For a list of weights $w_i$ on a finite set, write $w(S)=\sum_{i\in S}w_i$. Suppose $0<w_i\leq1$. Every family of the form
+\[
+ L_H=\{S:w(S)=H\}
+\]
+is an antichain, because a strict inclusion strictly increases weight. Every member has cardinality at least $\lceil H\rceil$ when $H>0$. Thus
+\[
+ \operatorname{dens}(L_H)\leq p_{\lceil H\rceil}.
+  \tag{9}\label{eq:weighted}
+\]
+If zero weights occur, they can be omitted: every subset satisfying the remaining weight condition has all the choices of the zero-weight bits, and the density of the \emph{full weighted level} is unchanged. This observation makes no assertion that projection is injective on an arbitrary subfamily.
+
+We will use the following extension repeatedly. If $L$ is any family whose weights lie in an interval $[a,b]$ and each weight exceeds $b-a\geq0$, then $L$ is still an antichain. When weights are at most one and $a>R-1$, all its members have ranks at least $R$, so its density is at most $p_R$. We call this the short-interval bound.
+
+\begin{lemma}[Two quantitative estimates]\label{lem:quant}
+For integers $R\geq5$ and $H\geq2$ respectively,
+\begin{align}
+ \frac{p_R+p_{R-1}+p_{R-2}}{2}&<\frac1{\sqrt R}, \tag{10}\label{eq:three}\\
+ p_{H-1}+\frac{p_H}{2}&<\frac1{\sqrt H}. \tag{11}\label{eq:boundary}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:central}, for $R\geq5$,
+\[
+ \sqrt R\,p_R\leq\frac35,\quad
+ \sqrt R\,p_{R-1}\leq\frac58,\quad
+ \sqrt R\,p_{R-2}\leq\frac34.
+\]
+For the latter two estimates use $R/(3R-2)\leq5/13$ and $R/(3R-5)\leq1/2$. Their upper bounds sum to $79/40<2$. For $H\geq3$ we have $\sqrt H\,p_{H-1}\leq2/3$ and $\sqrt H\,p_H\leq3/5$, since $H/(3H-2)\leq3/7$. Consequently the normalized sum in \eqref{eq:boundary} is at most $29/30<1$. At $H=2$ it equals $\sqrt2(11/16)<1$ by direct calculation.
+\end{proof}
+
+\begin{lemma}[Appended-bit normalization]\label{lem:append}
+Let $E\subseteq\bb^d$ have density $\rho$, and suppose
+$f(x)=r+\sum_i\alpha_i x_i$ is binary on $E$, with
+$|\alpha_i|\leq1$. If $K=|r|>0$, the graph of $f$ on $E$
+can be transformed by coordinate flips into a subset of a
+weighted level on $d+1$ bits. All weights lie in $[0,1]$,
+the appended bit has weight one, and the target $H$ satisfies
+$H\geq K$. In particular,
+\[
+  \rho\leq 2p_{\lceil K\rceil}.
+\]
+\end{lemma}
+
+\begin{proof}
+Append the bit $z=f(x)$ to each $x\in E$. The resulting
+graph has density $\rho/2$ and satisfies
+$z-\sum_i\alpha_i x_i=r$. If necessary, negate the equation
+to make its right-hand side $K$. Replace each bit with negative
+coefficient by its complementary bit. Each such replacement
+makes its weight positive and increases the right-hand side
+by the absolute value of the old coefficient. The transformed
+equation thus has the asserted weights and target.
+These flips preserve the graph density. Its containing full
+weighted level has density at most $p_{\lceil H\rceil}$ by
+\eqref{eq:weighted}, with zero weights omitted in estimating
+the full level. Monotonicity of $p_t$ proves the bound.
+\end{proof}
+
+\section{Rigidity of a dense binary affine graph}\label{sec:rigidity}
+
+The pivotal estimate concerns the intercept of a bounded-slope affine function, even when its binary domain is a proper subset of the cube.
+
+\begin{lemma}[Affine rigidity]\label{lem:rigid}
+Let $E\subseteq\bb^d$ affinely span $\mathbb R^d$, and put $\rho=\card E/2^d$. Let
+\[
+ f(x)=r+\sum_{i=1}^{d}\alpha_i x_i
+\]
+take only the values $0,1$ on $E$, with $\abs{\alpha_i}\leq1$. Set $K=\abs r>1$. If
+\[
+ \rho>K^{-1/2},
+  \tag{12}\label{eq:rigidThreshold}
+\]
+then $\alpha_i\in\{-1,0,1\}$ for every $i$. Moreover, any affine function $L$ that is binary on $E$ is one of
+\[
+ 0,\quad 1,\quad x_i,\quad 1-x_i,\quad f,\quad1-f
+  \tag{13}\label{eq:rigidList}
+\]
+as a global affine function.
+\end{lemma}
+
+\begin{proof}
+Apply Lemma~\ref{lem:append}. In the transformed cube,
+the actual graph of $f$ has density $\rho/2$ and lies in the
+full weighted level $L_H$, with weights in $[0,1]$, target
+$H\geq K$, and a unit weight on the appended bit. In estimating
+the full level we may ignore the zero-weight bits.
+
+\paragraph{Step 1: no positive weight is at most $1/2$.}
+Call a weight heavy if greater than $1/2$; let $m$ be the number of heavy bits. Suppose some positive light weight $a\leq1/2$ exists. Condition on all other light bits. For each fixed such assignment, a heavy subset can complete the equation with the distinguished light bit equal to zero or one only if its weight hits one of two totals differing by $a$. The two heavy levels are disjoint, and their union is an antichain: a strict inclusion adds more than $1/2$, so it cannot have weight difference zero or $a$.
+
+For each successful heavy subset there is at most one setting of the distinguished light bit. By the ordinary antichain bound, its conditional probability of completion is at most $\tfrac12 p_{\lceil m/2\rceil}$. Averaging the conditioned light assignments gives
+\[
+ \rho\leq p_{\lceil m/2\rceil}.
+  \tag{14}\label{eq:heavy}
+\]
+On the other hand any hitting subset of cardinality $q$ has weight at most $(m+q)/2$, as at most $m$ of the chosen bits can be heavy. If $m<2K/3$, each hit thus has rank at least $\lceil2H-m\rceil$, and $2H-m>4K/3$. By the rank-restricted bound,
+\[
+ \rho\leq2p_{\lceil2H-m\rceil}<K^{-1/2},
+\]
+where the last step uses \eqref{eq:central}. If $m\geq2K/3$, then \eqref{eq:heavy} and the same central estimate give $\rho<K^{-1/2}$ directly. Both contradict \eqref{eq:rigidThreshold}. All nonzero weights exceed $1/2$.
+
+\paragraph{Step 2: all nonzero weights equal one.}
+Suppose there is a weight $a\in(1/2,1)$, distinct from the appended unit-weight bit. When $K\leq4$, this noninteger original slope already implies $\rho\leq1/2$: fixing all other original variables leaves two affine values differing by a noninteger, which cannot both be binary. This contradicts \eqref{eq:rigidThreshold}.
+
+When $K>4$, put $R=\lceil K\rceil\geq5$. Condition on the chosen fractional bit and the appended unit bit. The remaining weight totals are
+\[
+ H,\quad H-a,\quad H-1,\quad H-1-a.
+\]
+Each of the two outer levels is an antichain. The two middle levels, with targets differing by $1-a\in(0,1/2)$, are disjoint and their union is an antichain, since every remaining positive weight is greater than $1/2$. As the weights are at most one and $H\geq K>R-1$, the two outer levels have ranks at least $R,R-2$, while both middle levels have ranks at least $R-1$. The four conditioned settings are equiprobable. Hence
+\[
+ \rho\leq\frac{p_R+p_{R-1}+p_{R-2}}{2}<R^{-1/2}\leq K^{-1/2}
+\]
+by \eqref{eq:three}, another contradiction. All positive weights were therefore unit weights. This proves the asserted restriction on the slopes of $f$.
+
+The transformed graph now lies in a genuine ordinary layer
+\[
+ u_1+\cdots+u_m=H
+  \tag{15}\label{eq:layer}
+\]
+on its nonzero-weight coordinates, with the zero-weight coordinates unrestricted as a matter of membership in the full layer. Since the actual graph is nonempty, $H$ is an integer. It satisfies $H\geq K>1$. In all arguments that follow, counts bound the \emph{actual} graph on \eqref{eq:layer}; we never replace its possibly proper binary domain by a full one.
+
+Lift the second function $L$ to the appended cube and perform the same flips. Initially its appended-bit coefficient is zero; equivalent expressions on \eqref{eq:layer} are allowed.
+
+\paragraph{Step 3: differences of the layer coefficients.}
+Suppose two coefficients of $L$ on the layer bits differ by a number outside $\{0,1,-1\}$. Fix all other bits. The exact layer fixes the sum of these two selected bits. When that sum is zero or two, there is only one assignment. When it is one, the two possible assignments change $L$ by the stated coefficient difference, so at most one assignment can be binary. In particular at most one of four assignments is possible for each fixed remaining set of bits. The graph density is at most $1/4$ and $\rho\leq1/2$. For $H\leq4$ this contradicts $K\leq H$ and \eqref{eq:rigidThreshold}.
+
+For general $H$, the same injection deleting these two bits, with the remaining layer rank one of $H,H-1,H-2$, gives the refined bound
+\[
+ \rho\leq\frac{b_{m-2}(H)+b_{m-2}(H-1)+b_{m-2}(H-2)}2
+ \leq\frac{p_H+p_{H-1}+p_{H-2}}2 .
+\]
+For $H\geq5$ this is less than $H^{-1/2}$ by \eqref{eq:three}, again impossible. Thus all pairwise differences of layer coefficients belong to $\{0,1,-1\}$.
+
+These coefficients have at most two distinct values, and if there are two, the values differ by one. Subtracting the first value times the fixed layer sum in \eqref{eq:layer}, we may express the layer contribution to $L$ as the count of a subset of the layer bits (up to a constant). If the two coefficient groups are both nonempty, one of them can be chosen instead of the other by using the fixed total $H$, with a possible sign change.
+
+We next show that the two groups cannot both have size at least two. Let their sizes be $a,b\geq2$. With all outside bits fixed, binary-valuedness allows at most two adjacent counts $i,i+1$ in the first group. A single allowed count can be enlarged to such an adjacent pair with $0\leq i\leq H-1$, since $H\geq2$. If neither count is feasible there is nothing to bound. Write $j=H-i-1\geq0$. The conditional graph density is at most
+\[
+ b_a(i)b_b(j+1)+b_a(i+1)b_b(j).
+  \tag{16}\label{eq:twoGroup}
+\]
+For $i,j\geq1$ put $U=p_{i+1}$, $V=p_{j+1}$ and abbreviate the four binomial masses by $a_0,a_1,b_0,b_1$. By \eqref{eq:binompeak} and Pascal's identity,
+\[
+ a_1\leq U,\quad a_0+a_1=2b_{a+1}(i+1)\leq2U,\qquad
+ b_1\leq V,\quad b_0+b_1\leq2V.
+\]
+Consequently \eqref{eq:twoGroup} is at most
+\[
+ \begin{aligned}
+ 2Ub_1+2Va_1-2a_1b_1
+ &=2UV-2(U-a_1)(V-b_1)\\
+ &\leq 2UV.
+ \end{aligned}
+\]
+For this fixed configuration of the outside bits, twice its conditional graph density is therefore at most
+\[
+ 4p_{i+1}p_{j+1}\leq4p_2p_{H-1}
+       =\tfrac32p_{H-1}<H^{-1/2}.
+\]
+The middle inequality is \eqref{eq:logconvex}. Since $H=i+j+1\geq3$, the strict final inequality follows from $(9/4)H<3H-2$ and \eqref{eq:central}. If instead $i=0$, use $b_a(0)\leq1/4,\ b_a(1)\leq1/2$, since $a\geq2$, to bound twice the conditional density by $p_{H-1}+p_H/2$; the case $j=0$ is identical by exchange. Formula \eqref{eq:boundary} makes this bound less than $H^{-1/2}$. The two bounds are independent of the assignment of the outside bits, even though the permitted counts $i,j$ may vary. Averaging the conditional bounds over the outside bits, and using that the graph density is $\rho/2$, gives $\rho<H^{-1/2}$, a contradiction. It follows that the nonconstant layer contribution has at most one bit, with coefficient $1$ or $-1$.
+
+\paragraph{Step 4: the free coefficients.}
+Suppose two free-bit coefficients are nonzero. Fix all other bits. Four possible values of $L$ then form a rectangle of real numbers
+\[
+ c,\quad c+a,\quad c+b,\quad c+a+b,\qquad ab\ne0.
+\]
+They cannot all belong to $\{0,1\}$: if $c$ and both adjacent values are binary with nonzero increments, the increments must both be $1$ when $c=0$, and both $-1$ when $c=1$, making the fourth value nonbinary. Thus at most three assignments are allowed. The full layer probability on the other bits is at most $p_H$, giving $\rho\leq\tfrac32p_H<H^{-1/2}$ by \eqref{eq:central}.
+
+Finally suppose one nonzero free coefficient and one nonzero layer-bit coefficient remain. After the reduction of Step 3, $L$ on \eqref{eq:layer} is a fixed affine function of just these two bits. At least one of the four combinations is forbidden by the rectangle argument. This forbidden combination is \emph{fixed}, not a different choice for each configuration of other layer bits. If the layer bit equals zero, the remaining layer rank is $H$; when it equals one, it is $H-1$. Counting the at most three surviving pair states gives
+\[
+ \rho\leq\max\{p_H+\tfrac12p_{H-1},\ 
+                    p_{H-1}+\tfrac12p_H\}
+        =p_{H-1}+\tfrac12p_H < H^{-1/2},
+\]
+using the monotonicity of $p_t$ and \eqref{eq:boundary}. This is impossible.
+
+We have shown that $L$ on the actual graph is constant or depends on a single graph bit. Each original coordinate takes both values on $E$ by its affine spanning property. The appended bit also takes both values: otherwise $f$ is constant on $E$, and hence globally, with intercept $0$ or $1$, contrary to $K>1$. A binary function of a single such bit is constant, that bit, or its complement. Undoing the flips proves the list \eqref{eq:rigidList} on $E$. Equality of affine functions on an affinely spanning set is equality everywhere. This completes the rigidity proof.
+\end{proof}
+
+\section{Separated coordinate systems and the uniform bound}
+
+Identify each set with its characteristic vector. Assume now that both families are nonempty, and fix $a_0\in\cA$, $b_0\in\cB$. Put
+\[
+ U=\operatorname{span}\{a-a_0:a\in\cA\},\qquad
+ V=\operatorname{span}\{b-b_0:b\in\cB\}.
+\]
+Their dimensions are denoted by $d,e$. The exact cross-intersection equations imply
+\[
+ U\perp V,\qquad U\perp b_0,\qquad V\perp a_0,
+ \qquad a_0\cdot b_0=\ell.
+  \tag{17}\label{eq:orth}
+\]
+Thus $d+e\leq n-1$: if equality with $n$ held, $U=V^\perp$ would contain $a_0$, contradicting \eqref{eq:orth} as $\ell>0$.
+
+\begin{lemma}[Separated maximal minors]\label{lem:pivots}
+There are disjoint coordinate sets $I,J$ of sizes $d,e$, with complement $T$ of size $k=n-d-e\geq1$, such that
+\[
+ a(x)=(x,F(x),f(x)),\qquad b(y)=(G(y),y,g(y))
+  \tag{18}\label{eq:charts}
+\]
+parametrize the two affine hulls in the coordinate order $I,J,T$. All the functions displayed are affine, and every partial derivative of every $f_t,g_t$ for $t\in T$ has absolute value at most one. If $r=f(0), s=g(0)$, then
+\[
+ r\cdot s=\ell.
+  \tag{19}\label{eq:intercepts}
+\]
+\end{lemma}
+
+\begin{proof}
+Choose a basis of $U$ and consider its $d$-by-$n$ row matrix. Select $d$ coordinate columns $I$ of largest absolute determinant. Its minor is nonzero, and projection to $I$ is an isomorphism on $U$. In the coordinates of this projection the slope of any other coordinate is given by replacing one column in the selected minor, divided by its determinant, by Cramer's rule. Maximality bounds its absolute value by one.
+
+Projection of $V$ to $I^c$ is injective. Indeed, if $v\in V$ is supported in $I$, then $v$ is orthogonal to the full projection of $U$ onto $I$ and so $v=0$. Choose an $e$-column minor of largest absolute determinant \emph{within} $I^c$ for a row basis of $V$, obtaining $J$. The same determinant argument bounds the $V$ slopes of all the coordinates in $T=[n]\setminus(I\cup J)$. Only the slopes of $f,g$ in \eqref{eq:charts} will be needed. The empty-dimensional case uses the empty coordinate set and the empty minor determinant one.
+
+The actual projections $E_A,E_B$ of our families affinely span $\mathbb R^d,\mathbb R^e$ respectively, since the affine hulls are parametrized by isomorphisms of their direction spaces. The identity $a(x)\cdot b(y)=\ell$ for these actual projections extends affinely in each argument separately to all $x,y$. Setting both arguments to zero yields \eqref{eq:intercepts}, because the $I$ coordinates of $a(0)$ and the $J$ coordinates of $b(0)$ vanish.
+\end{proof}
+
+Write the actual projected densities as
+\[
+ \rho_A=\card{\cA}/2^d,\qquad \rho_B=\card{\cB}/2^e .
+\]
+Both are at most one, and the product density in \eqref{eq:main} is $2^{-k}\rho_A\rho_B$.
+
+\paragraph{Rank deficit at least two.}
+For $k\geq2$, some $t\in T$ satisfies $r_t s_t\geq\ell/k>0$ by \eqref{eq:intercepts}. Put $R=\lceil|r_t|\rceil,\ S=\lceil|s_t|\rceil$, positive integers with $RS\geq\ell/k$. Lemma~\ref{lem:append}, applied to the binary functions $f_t,g_t$ on their actual projected domains, gives
+\[
+ \rho_A\leq 2p_R,\qquad \rho_B\leq2p_S.
+  \tag{20}\label{eq:interceptBound}
+\]
+The estimates of Lemma~\ref{lem:binom} give
+\begin{align*}
+ 2^{-k}\rho_A\rho_B
+ &\leq 2^{2-k}p_Rp_S
+ <\frac{2^{2-k}\sqrt{k}}{3\sqrt{\ell}}\\
+ &\leq\frac{2^{3-k}\sqrt{k}}{3}p_\ell <p_\ell.
+\end{align*}
+The final constant is at most $2\sqrt2/3<1$ for $k\geq2$, since the sequence $2^{-k}\sqrt{k}$ decreases for positive integer $k$. Thus no equality or violation can occur at rank deficit at least two.
+
+\paragraph{Rank deficit one.}
+We may write
+\[
+ f(x)=r+\alpha\cdot x,\qquad g(y)=s+\beta\cdot y .
+\]
+Comparing constant, linear, and mixed coefficients in the extended exact-cross identity for \eqref{eq:charts} gives
+\begin{align}
+ rs&=\ell, \tag{21}\label{eq:rs}\\
+ F_j(0)&=-r\beta_j,\qquad G_i(0)=-s\alpha_i, \tag{22}\label{eq:linear}\\
+ \partial_i F_j+\partial_j G_i&=-\alpha_i\beta_j . \tag{23}\label{eq:mixed}
+\end{align}
+If $|r|\leq1$, then $|s|\geq\ell$. Lemma~\ref{lem:append} and monotonicity of $p_t$ give $\rho_B\leq2p_\ell$ and hence $\rho_A\rho_B/2\leq p_\ell$, because $\rho_A\leq1$. The case $|s|\leq1$ is symmetric.
+
+It remains to exclude equality or violation when both intercept magnitudes exceed one. Suppose in this case that $\rho_A\rho_B/2\geq p_\ell$. Let $S=\lceil|s|\rceil$. Since $|s|=\ell/|r|<\ell$, we have $1\leq S\leq\ell$, and Lemma~\ref{lem:append} gives
+\[
+ \rho_A\geq\frac{p_\ell}{p_S}.
+\]
+If $S<\ell$, strict increase of $t p_t^2$ in Lemma~\ref{lem:binom} implies
+\[
+ \frac{p_\ell}{p_S}>\sqrt{\frac{S}{\ell}}
+ \geq |r|^{-1/2}.
+\]
+For $S=\ell$ the ratio equals one, again strictly greater than $|r|^{-1/2}$. The symmetric argument gives $\rho_B>|s|^{-1/2}$.
+
+Lemma~\ref{lem:rigid} applies to both projected domains. In particular $\alpha_i,\beta_j$ are in $\{-1,0,1\}$. The intercepts have absolute value greater than one, so neither $f$ nor $g$ is constant. Choose indices $i,j$ with $\alpha_i,\beta_j\ne0$. By \eqref{eq:linear},
+\[
+ F_j(0)=-r\beta_j\in\{r,-r\}.
+\]
+The function $F_j$ is binary on $E_A$. Lemma~\ref{lem:rigid} limits its intercept to $0,1,r,1-r$. If $|r|>1$, the only possible value in this intersection of possibilities is $r$, and only the function $f$ itself has that intercept. Thus $F_j=f$ and $\beta_j=-1$. The symmetric reasoning shows $G_i=g$ and $\alpha_i=-1$. Now \eqref{eq:mixed} reads
+\[
+ -2=\alpha_i+\beta_j=-\alpha_i\beta_j=-1,
+\]
+a contradiction.
+
+We have obtained $2^{-k}\rho_A\rho_B\leq p_\ell$ in every case, proving the bound in Theorem~\ref{thm:main}.
+
+\section{Equality}\label{sec:eq}
+
+Suppose $\card{\cA}\card{\cB}/2^n=p_\ell$. The preceding proof implies $k=1$ and, after exchanging the families, $|r|\leq1$. Its chain of estimates reads
+\[
+ p_\ell=\rho_A\rho_B/2\leq \rho_A p_\ell\leq p_\ell ,
+\]
+so $\rho_A=1$. The actual projection of $\cA$ is thus the entire cube $\bb^d$. Each affine coordinate function on a full cube that is binary everywhere is a constant or a literal $x_i$ or $1-x_i$: varying a single coordinate determines a slope in $\{-1,0,1\}$, and if two slopes were nonzero the four corresponding values could not all be binary.
+
+Partition the original coordinates into the constant-one block $H_0$, the constant-zero block $Z$, and for each variable $x_i$ the blocks $X_i$ and $Y_i$ of coordinates equal to $x_i$ and $1-x_i$, respectively. Reverse variables if necessary to have $\card{X_i}\geq\card{Y_i}$ and $\card{X_i}\geq1$. Since $x_i$ ranges freely over both values, exactness is now equivalent, for every $B\in\cB$, to
+\[
+ \card{B\cap X_i}=\card{B\cap Y_i}\quad\text{for every }i,\qquad
+ \card{B\cap H_0}+\sum_i\card{B\cap Y_i}=\ell.
+  \tag{24}\label{eq:mate}
+\]
+There is no constraint on $B\cap Z$. Let
+\[
+ \kappa=\card{H_0}+\sum_i\card{Y_i}.
+\]
+Draw a uniformly random subset of the ground set, and condition on its $\kappa$ bits in $H_0\cup\bigcup_iY_i$. If their rank is $\ell$, each matching condition on $X_i$ has probability at most $1/2$, since every $X_i$ is nonempty and the largest atom of a nonempty fair binomial distribution is at most $1/2$. These conditions are independent upon conditioning. Thus
+\[
+ \frac{\card{\cB}}{2^n}
+ \leq 2^{-\kappa}\binom{\kappa}{\ell}2^{-d}.
+\]
+The number of members of $\cA$ is $2^d$, so
+\[
+ \frac{\card{\cA}\card{\cB}}{2^n}
+ \leq 2^{-\kappa}\binom{\kappa}{\ell}\leq p_\ell .
+  \tag{25}\label{eq:equalbound}
+\]
+In the equality case, $\cB$ must be the whole constraint family \eqref{eq:mate}; moreover $\kappa\in\{2\ell-1,2\ell\}$ by the exact ratio test of Lemma~\ref{lem:binom}. Every assignment of the $\kappa$ conditioned bits of rank $\ell$ must attain the $1/2$ bound in \emph{each} of the nonempty $X_i$ blocks. This follows from equality in the finite average of products whose factors each lie in $[0,1/2]$.
+
+If $\ell\geq2$ and $\card{Y_i}\geq2$, choose a rank-$\ell$ conditioned assignment containing two specified bits of $Y_i$. Its required count on $X_i$ is at least two, whose probability is at most $p_2=3/8<1/2$. Hence every $Y_i$ is empty or a singleton. Because $\kappa>\ell$, there exists a rank-$\ell$ assignment avoiding any such singleton. This forces the zero-count probability on $X_i$ to attain $1/2$, or equivalently $\card{X_i}=1$. The same conclusion is immediate when $Y_i$ is empty.
+
+For $\ell=1$ we have $\kappa=1$ or $2$. Every $Y_i$ that is a proper subset of the $\kappa$ conditioned coordinates can be avoided by a legal singleton assignment, once again forcing $\card{X_i}=1$. Consider a nonempty $Y_i$ occupying the entire set of these coordinates. Then the required count on $X_i$ is always one. The binomial probability $b_{\card{X_i}}(1)=1/2$ holds precisely for $\card{X_i}=1$ or $2$. Because $\card{X_i}\geq \card{Y_i}$, the exceptional sizes are just $(\card{X_i},\card{Y_i})=(2,1)$ or $(2,2)$; there are no common constant-one or other nonempty complementary blocks in either exceptional situation. Interchange the two families. In the $(2,1)$ case, the new full-cube family includes the old singleton and chooses one element of the old pair, giving the standard form with $\kappa=2,\tau=1$. In the $(2,2)$ case it chooses one element of each old pair independently, giving $\kappa=2,\tau=2$. The free coordinates exchange sides without further restriction.
+
+In all remaining cases every nonempty $Y_i$ pairs with exactly one coordinate $X_i$, while empty $Y_i$ gives a free coordinate for $\cA$. The constant-one coordinates are singleton blocks, and the constant-zero coordinates are freely available only to $\cB$. By \eqref{eq:mate}, the family $\cB$ selects exactly $\ell$ of these blocks in their entirety. This is precisely the statement of Theorem~\ref{thm:equality}, completing its necessity proof. Its converse and sharpness follow by the direct counts already given.
+
+\section{The exact optimum on every ground size}\label{sec:exact}
+
+We first prove the remaining dense-range upper bound in union form. Let $\mathcal X,\mathcal Y\subseteq2^{[n]}$ satisfy
+\[
+ \card{X\cup Y}=t\qquad(X\in\mathcal X,\ Y\in\mathcal Y).
+\]
+We claim that when $2t\leq n$,
+\[
+ \card{\mathcal X}\card{\mathcal Y}\leq\binom nt .
+  \tag{26}\label{eq:denseunion}
+\]
+For $t=0$, if both families are nonempty every member must be empty, and the product is at most one. In particular this includes the empty ground set. A pair with one empty family always has product zero. Fix $t\geq1$ and proceed by induction on $n\geq2t$.
+
+At $n=2t$, take the complements of the members of both families. Their cross intersection size is $n-t=t$, and complementation preserves the cardinalities of the families. Theorem~\ref{thm:main} therefore bounds their product by $\binom{2t}t$, giving the base case.
+
+Suppose now $n>2t$. For each coordinate $i\in[n]$, let
+\[
+ \mathcal X_i=\{X\in\mathcal X:i\notin X\},
+ \qquad
+ \mathcal Y_i=\{Y\in\mathcal Y:i\notin Y\}.
+\]
+Regard these as families on $[n]\setminus\{i\}$ by deleting the absent coordinate and relabeling that ground set. The map on each family is injective: no set in it contains $i$. All union sizes are still $t$, and the smaller ground has size $n-1\geq2t$, so the induction hypothesis gives
+\[
+ \card{\mathcal X_i}\card{\mathcal Y_i}\leq\binom{n-1}t.
+\]
+The same bound holds if either restricted family is empty.
+
+There is an exact double count of triples $(X,Y,i)$ with $X\in\mathcal X$, $Y\in\mathcal Y$ and $i\notin X\cup Y$. Each pair contributes exactly $n-t$ triples. Hence
+\[
+ \begin{aligned}
+ (n-t)\card{\mathcal X}\card{\mathcal Y}
+ &=\sum_{i=1}^{n}\card{\mathcal X_i}\card{\mathcal Y_i}\\
+ &\leq n\binom{n-1}t\\
+ &=(n-t)\binom nt.
+ \end{aligned}
+\]
+Since $n>2t$, the factor $n-t$ is positive. Cancellation proves \eqref{eq:denseunion}. Equality in the upper bound is attained by taking $\mathcal X=\{\varnothing\}$ and $\mathcal Y$ to be all $t$-subsets of $[n]$.
+
+For exactly $\ell$-cross-intersecting pairs, complementation gives constant union size $t=n-\ell$. Thus \eqref{eq:denseunion} proves the dense branch of \eqref{eq:exactopt}, attained by taking one family to be the singleton consisting of the whole ground set and the other to consist of all $\ell$-subsets. In the branch $2\ell\leq n$, $\ell>0$, Theorem~\ref{thm:main} and its sharpness construction give the asserted optimum. For $\ell=0$, every cross intersection is empty. The map $(A,B)\mapsto A\cup B$ is injective on the Cartesian product of the two families: let $P$ be the union of the members of $\cA$ and $Q$ the union of the members of $\cB$. Cross disjointness gives $P\cap Q=\varnothing$; intersecting the image with $P$ and with $Q$ recovers $A$ and $B$. There are only $2^n$ possible images, and $2^n$ is attained by $\cA=2^{[n]}$, $\cB=\{\varnothing\}$. These arguments prove \eqref{eq:exactopt}, including the boundary and the case $n=0$. If $\ell>n$, nonempty pairs are impossible and the maximum is zero.
+
+To verify the equivalence with the original conjectured expression, let $t=\delta$, with $0\leq t\leq n$, and put
+\[
+ F_m=2^m\binom{n-m}{t-m}\qquad(0\leq m\leq t).
+\]
+For $0\leq m<t$, the consecutive ratio is
+\[
+ \frac{F_{m+1}}{F_m}=\frac{2(t-m)}{n-m}.
+\]
+Thus a maximum is attained at $m=\max(0,2t-n)$, which always lies in $[0,t]$. When $2t\leq n$, its value is $\binom nt$; when $2t\geq n$, it is
+\[
+  2^{2t-n}\binom{2(n-t)}{n-t}.
+\]
+These are exactly the values in \eqref{eq:exactopt} under $\ell=n-t$. This completes the proof of Theorem~\ref{thm:exact}, including the precise finite maximum formula posed in \cite[Section 4, p.~81]{ACZ}.
+
+\begin{proof}[Proof of Corollary~\ref{cor:allEquality}]
+For $\ell=0$, the disjoint supports $P,Q$ used above give
+$|\cA||\cB|\leq2^{|P|+|Q|}\leq2^n$. Equality forces both
+families to be their full powersets and $P\sqcup Q=[n]$.
+The second case is Theorem~\ref{thm:equality}, since the uniform
+bound equals the exact maximum also at $n=2\ell-1$.
+
+For the remaining case, work with the complemented families
+$\mathcal X,\mathcal Y$ of constant union size $t=n-\ell$.
+We prove that, whenever $n>2t$, a pair with product $\binom nt$
+has one family $\{\varnothing\}$ and the other consisting of all
+$t$-subsets. The case $t=0$ is immediate. For $t\geq1$, at
+$n=2t+1$ the complemented intersection size is $t+1$, and
+$n=2(t+1)-1$. By Theorem~\ref{thm:equality}, necessarily
+$\kappa=n$ and $\tau=0$, with no free coordinates, so the
+claimed union form follows on complementing again.
+
+Now suppose $n>2t+1$ and equality holds in \eqref{eq:denseunion}.
+The deletion double count shows that
+$|\mathcal X_i||\mathcal Y_i|=\binom{n-1}t$ for every coordinate
+$i$: every summand is bounded above by this number, and equality
+holds in their sum. Since $n-1>2t$, the induction hypothesis
+forces one of $\mathcal X_i,\mathcal Y_i$ to be
+$\{\varnothing\}$ for each $i$. At least one of the original
+families therefore contains the empty set; the other cannot,
+because $t>0$. After exchanging the families if necessary, we
+have $\varnothing\in\mathcal X$, hence
+$\mathcal X_i=\{\varnothing\}$ for every $i$. A nonempty
+$X\in\mathcal X$ would then contain every coordinate, contrary
+to $|X|\leq t<n$. Thus $\mathcal X=\{\varnothing\}$.
+All $\mathcal Y$ members have size $t$ and its cardinality is
+$\binom nt$, so it is the entire $t$-th layer. Complementing
+proves the third case.
+\end{proof}
+
+
+\section{Formalization and scope}
+
+The argument uses rational data whenever the starting characteristic vectors are binary. The relevant affine hulls, their bases, maximal minors, intercepts, and coefficients can all be taken over $\Q$. The inequalities involving square roots can equivalently be written as nonnegative rational square comparisons. For example, the strict threshold $\rho>1/\sqrt K$ becomes $K\rho^2>1$; the relevant binomial estimates already have squared formulations in Lemma~\ref{lem:binom}. This avoids numerical approximation.
+
+The Lean development models the actual families as finite sets of finite sets, the intersection by finite intersection cardinality, and the affine projections by characteristic vectors. Its public theorem is the nonnegative integer comparison
+\begin{verbatim}
+  A.card * B.card * 4^l <=
+    Nat.choose (2*l) l * 2^Fintype.card alpha
+\end{verbatim}
+under only a positive natural $l$ and the true exact-cross-intersection condition. Empty families are included. No hidden saturation, affine rank, or density hypothesis is part of that final statement. The proof assistant uses the finite-family LYM theorem in Mathlib, explicit subset fibers, and linear algebra over $\Q$, not a finite extrapolation in $n$ or $\ell$.
+
+\paragraph{Verified statements.}
+The main declaration is \texttt{ACZ.acz\_product}; a separate
+module checks the literal public signature
+\texttt{acz\_independent\_exact}, polymorphic in the finite
+ground type, assuming precisely
+\[
+ \ell\geq1,\qquad \forall a\in A,\ \forall b\in B,\quad \card{a\cap b}=\ell.
+\]
+The sharpness statement \texttt{ACZ.acz\_attains} constructs
+an attaining pair whenever the ground size is at least $2\ell-1$.
+The equality theorem \texttt{ACZ.acz\_equality\_iff} characterizes
+equality using an actual full-cube model, selector cardinality
+$2\ell-1$ or $2\ell$, and the actual constraint-matching family,
+with either standard block sizes or the exceptional sizes for
+$\ell=1$, up to exchange of the families. The additive
+block-partition development proves the equivalence with the explicit
+standard construction, including normalization of all exceptional
+orientations. The final literal formulation is given below.
+
+The exact-optimum module \texttt{ACZ/Dense.lean} defines
+\begin{verbatim}
+exactMaximum (n l : Nat) :=
+  if n <= 2*l then Nat.choose n l
+  else Nat.choose (2*l) l * 2^(n-2*l)
+\end{verbatim}
+and proves the following declarations:
+\begin{verbatim}
+ACZ.dense_product
+ACZ.zero_product
+ACZ.exactMaximum_upper
+ACZ.exactMaximum_attained
+\end{verbatim}
+The upper bound and
+attainment concern actual finite families for all nonnegative
+integer parameters, including zero intersection, the empty ground
+set and $l>n$. The separate literal-statement module
+\texttt{ACZ/IndependentFull.lean} proves
+\begin{verbatim}
+ACZ.acz_full_exact_upper
+ACZ.acz_full_exact_attained
+ACZ.acz_full_union_upper
+ACZ.acz_full_union_attained
+ACZ.acz_union_impossible
+ACZ.exactMaximum_union_block_upper
+ACZ.exactMaximum_union_block_attained
+\end{verbatim}
+The last two statements bound every term in the original
+maximization and exhibit a maximizing parameter. Thus the
+checked statements cover the constant-union maximum itself,
+and not merely the uniform intersection upper bound.
+
+The extension to all extremizers of the exact maximum is
+recorded in the following declarations:
+\begin{verbatim}
+ACZ.zero_equality_iff
+ACZ.dense_equality_boundary
+ACZ.dense_equality_iff
+ACZ.exactMaximum_equality_iff
+\end{verbatim}
+The dense induction is performed directly on exact intersection
+families, deleting one common coordinate. Equality in its finite
+average forces attainment in every smaller-ground slice, and
+the same singleton-full side in every slice (unless the
+intersection is the entire ground, which is immediate).
+The original checked equivalence records the full-cube model for
+$0<\ell$ and $2\ell\leq n$, and the singleton-full extremizers
+for $0<\ell$ and $n<2\ell$. We now also verify the explicit block
+language of Theorem~\ref{thm:equality}, and the exact three cases of
+Corollary~\ref{cor:allEquality}, with the following further declarations:
+\begin{verbatim}
+ACZ.equalityForm_iff_blockPartition
+ACZ.acz_block_equality_iff
+ACZ.BlockPartitionForm.boundary_degenerates
+IndependentACZBlockEquality.literal_theorem3
+IndependentACZBlockEquality.literal_exact_maximum
+\end{verbatim}
+The last two statements express an existential partition of the actual
+finite ground into disjoint singleton or pair blocks and two free sets,
+with exact cardinality and membership conditions on both families.
+They do not use the internal affine-model or block-form predicates.
+The forward translation handles every exceptional orientation, and
+the reverse implication proves exactness and counts the actual
+finite families. The boundary lemma proves that $n=2\ell-1$
+forces only singleton blocks and empty free sets, so the final literal
+corollary places it in the same case as the ordinary statement.
+All feasible $0\leq\ell\leq n$ are covered with no additional
+hypothesis on the families.
+The internal \texttt{ExceptionalOneSizes} does not normalize the
+orientation of the complementary coordinate sets; it includes
+$(1,2)$ as well as $(2,1)$ and $(2,2)$. The verified bridge handles
+all three directly, including family exchange.
+For $\ell>n$ the maximum is zero because two nonempty families
+are impossible; the equality classification here concerns the
+feasible range $0\leq\ell\leq n$.
+
+\paragraph{Reproducibility.}
+The integrated target \texttt{lake build +ACZ.CompleteLiteralAll}
+completed 3645 jobs in Lean 4.36.0, with Mathlib pinned to
+revision \texttt{fc4f59e}. The development comprises 55 Lean
+source files including the root (8848 lines). Its 173 printed
+axiom reports (154 distinct named declarations) use only subsets
+of the standard foundations \texttt{propext},
+\texttt{Classical.choice}, and \texttt{Quot.sound}, with
+no \texttt{sorryAx}.
+Exports of 23 selected final declarations were accepted
+by two independent Lean-compatible kernels: strict Nanoda checked
+18,681 declarations with no type-checking errors (one unrelated
+pretty-printer warning about displaying axioms), and con-ron in
+verified mode checked 17,547 declarations. Both checks exited
+successfully. The 103,997,658-byte export and full source and
+verification records accompany the manuscript.
+Machine verification does not establish scholarly priority or
+substitute for mathematical refereeing. This is a research preprint, not a submitted or peer-reviewed article.
+
+\paragraph{Acknowledgments and AI contribution.}
+This project was initiated and organized by Shaohang Ni as an
+experiment in AI-assisted mathematics. GPT-6.2 Astra agents, coordinated
+by OpenAI's ChatGPT Dot (nicknamed Seed), were the primary contributors to the mathematical proof,
+Lean formalization, independent AI review and manuscript preparation.
+GPT-6.3 Astra in Codex was used for senior mathematical review;
+Gemini deep research assisted the literature investigation; Gemini Neon supplied an independent proof and formal-statement audit before public release.
+The human project lead provided direction, computing resources and
+review coordination. No independent human verification of the
+complete mathematical argument is claimed.
+
+\begin{thebibliography}{9}
+\bibitem{ACZ}
+R.~Ahlswede, N.~Cai, and Z.~Zhang.
+A general 4-words inequality with consequences for 2-way communication complexity.
+\emph{Advances in Applied Mathematics}, 10 (1989), 75--94.
+\href{https://noah.nrw/ubbihs/download/pdf/5110281}{Primary copy}.
+
+\bibitem{FR}
+P.~Frankl and V.~R\"odl.
+Forbidden intersections.
+\emph{Transactions of the American Mathematical Society},
+300 (1987), no.~1, 259--286.
+
+\bibitem{AL}
+N.~Alon and E.~Lubetzky.
+Uniformly cross intersecting families.
+\emph{Combinatorica}, 29 (2009), no.~4, 389--431.
+\href{https://doi.org/10.1007/s00493-009-2332-6}{DOI: 10.1007/s00493-009-2332-6}.
+\href{https://web.math.princeton.edu/~nalon/PDFS/unixinter.pdf}{Author-hosted text}.
+
+\bibitem{GS}
+A.~Gir\~ao and R.~Snyder.
+Disjoint pairs in set systems with restricted intersection.
+\emph{European Journal of Combinatorics}, 83 (2020), 102998.
+\href{https://doi.org/10.1016/j.ejc.2019.102998}{DOI: 10.1016/j.ejc.2019.102998}.
+\href{https://arxiv.org/abs/1706.06994}{arXiv:1706.06994}.
+
+\bibitem{KS}
+P.~Keevash and B.~Sudakov.
+On a restricted cross-intersection problem.
+\emph{Journal of Combinatorial Theory, Series A}, 113 (2006), no.~8, 1536--1542.
+\href{https://doi.org/10.1016/j.jcta.2005.10.008}{DOI: 10.1016/j.jcta.2005.10.008}.
+\href{https://people.maths.ox.ac.uk/keevash/papers/x-pairs-journal.pdf}{Author-hosted text}.
+
+\bibitem{Lubell}
+D.~Lubell.
+A short proof of Sperner's theorem.
+\emph{Journal of Combinatorial Theory}, 1 (1966), 299.
+\end{thebibliography}
+
+\end{document}
+
+
+
+
