@@ -1,0 +1,239 @@
+Source declarations in export order
+Transcribed by direct source extraction. Local namespace, section and
+variable bindings apply in each cited file. This is not Lean output.
+For elaborated statements run tools/Audit.lean as described in REPLAY.md.
+
+01  ACZ.acz_product
+    lean/ACZ/Upper.lean, line 134
+theorem acz_product {α : Type*} [Fintype α] [DecidableEq α]
+    {l : ℕ} (hl : 0 < l) (A B : Finset (Finset α)) (h : ExactCross l A B) :
+    A.card * B.card * 4 ^ l ≤ Nat.choose (2*l) l * 2 ^ Fintype.card α
+
+02  acz_independent_exact
+    lean/ACZ/IndependentExact.lean, line 8
+theorem acz_independent_exact :
+    ∀ (α : Type u) [Fintype α] [DecidableEq α]
+      (ℓ : ℕ) (hℓ : 1≤ℓ) (A B : Finset (Finset α)),
+      (∀ a∈A, ∀ b∈B, (a∩b).card=ℓ) →
+      A.card * B.card * 4^ℓ ≤ Nat.choose (2*ℓ) ℓ * 2^Fintype.card α
+
+03  ACZ.acz_attains
+    lean/ACZ/Sharpness.lean, line 95
+theorem acz_attains {α : Type*} [Fintype α] [DecidableEq α]
+    {l : ℕ} (hl : 0 < l) (hn : 2*l-1 ≤ Fintype.card α) :
+    ∃ A B : Finset (Finset α), A.Nonempty ∧ B.Nonempty ∧ ExactCross l A B ∧
+      A.card * B.card * 4 ^ l = Nat.choose (2*l) l * 2 ^ Fintype.card α
+
+04  ACZ.acz_equality_iff
+    lean/ACZ/EqualityConverse.lean, line 203
+theorem acz_equality_iff {l : ℕ} (hl : 0<l) (A B : Finset (Finset α)) :
+    (ExactCross l A B ∧
+      A.card * B.card * 4^l = Nat.choose (2*l) l * 2^Fintype.card α) ↔
+    (Nonempty (EqualityForm l A B) ∨ Nonempty (EqualityForm l B A))
+
+05  ACZ.acz_full_exact_upper
+    lean/ACZ/IndependentFull.lean, line 10
+theorem acz_full_exact_upper (α : Type u) [Fintype α] [DecidableEq α]
+    (l : ℕ) (A B : Finset (Finset α))
+    (h : ∀ a ∈ A, ∀ b ∈ B, (a∩b).card=l) :
+    A.card*B.card ≤
+      if Fintype.card α ≤ 2*l then Nat.choose (Fintype.card α) l
+      else Nat.choose (2*l) l * 2^(Fintype.card α-2*l)
+
+06  ACZ.acz_full_exact_attained
+    lean/ACZ/IndependentFull.lean, line 20
+theorem acz_full_exact_attained (α : Type u) [Fintype α] [DecidableEq α]
+    (l : ℕ) :
+    ∃ A B : Finset (Finset α),
+      (∀ a∈A, ∀ b∈B, (a∩b).card=l) ∧
+      A.card*B.card =
+        if Fintype.card α ≤ 2*l then Nat.choose (Fintype.card α) l
+        else Nat.choose (2*l) l * 2^(Fintype.card α-2*l)
+
+07  ACZ.acz_full_union_upper
+    lean/ACZ/IndependentFull.lean, line 97
+theorem acz_full_union_upper (α : Type u) [Fintype α] [DecidableEq α]
+    (δ : ℕ) (A B : Finset (Finset α))
+    (hδ : δ≤Fintype.card α)
+    (h : ∀ a∈A, ∀ b∈B, (a∪b).card=δ) :
+    A.card*B.card ≤
+      if 2*δ≤Fintype.card α then Nat.choose (Fintype.card α) δ
+      else Nat.choose (2*(Fintype.card α-δ)) (Fintype.card α-δ) *
+          2^(2*δ-Fintype.card α)
+
+08  ACZ.acz_full_union_attained
+    lean/ACZ/IndependentFull.lean, line 110
+theorem acz_full_union_attained (α : Type u) [Fintype α] [DecidableEq α]
+    (δ : ℕ) (hδ : δ≤Fintype.card α) :
+    ∃ A B : Finset (Finset α),
+      (∀ a∈A, ∀ b∈B, (a∪b).card=δ) ∧
+      A.card*B.card =
+        if 2*δ≤Fintype.card α then Nat.choose (Fintype.card α) δ
+        else Nat.choose (2*(Fintype.card α-δ)) (Fintype.card α-δ) *
+            2^(2*δ-Fintype.card α)
+
+09  ACZ.acz_union_impossible
+    lean/ACZ/IndependentFull.lean, line 128
+theorem acz_union_impossible (α : Type u) [Fintype α] [DecidableEq α]
+    (δ : ℕ) (A B : Finset (Finset α))
+    (hδ : Fintype.card α < δ)
+    (h : ∀ a∈A, ∀ b∈B, (a∪b).card=δ) :
+    A.card*B.card=0
+
+10  ACZ.exactMaximum_union_block_upper
+    lean/ACZ/IndependentFull.lean, line 170
+theorem exactMaximum_union_block_upper {n δ m : ℕ} (hδ : δ≤n) (hm : m≤δ) :
+    2^m * Nat.choose (n-m) (δ-m) ≤
+      if 2*δ≤n then Nat.choose n δ
+      else Nat.choose (2*(n-δ)) (n-δ) * 2^(2*δ-n)
+
+11  ACZ.exactMaximum_union_block_attained
+    lean/ACZ/IndependentFull.lean, line 182
+theorem exactMaximum_union_block_attained {n δ : ℕ} (hδ : δ≤n) :
+    ∃ m≤δ, 2^m * Nat.choose (n-m) (δ-m) =
+      if 2*δ≤n then Nat.choose n δ
+      else Nat.choose (2*(n-δ)) (n-δ) * 2^(2*δ-n)
+
+12  ACZ.zero_equality_iff
+    lean/ACZ/ZeroEquality.lean, line 8
+theorem zero_equality_iff {α : Type u} [Fintype α] [DecidableEq α]
+    {A B : Finset (Finset α)} (h : ExactCross 0 A B) :
+    A.card * B.card = 2 ^ Fintype.card α ↔
+      ∃ P Q : Finset α, Disjoint P Q ∧ P ∪ Q = Finset.univ ∧
+        A = P.powerset ∧ B = Q.powerset
+
+13  ACZ.dense_equality_iff
+    lean/ACZ/DenseEquality.lean, line 202
+theorem dense_equality_iff {α : Type u} [Fintype α] [DecidableEq α]
+    {l : ℕ} {A B : Finset (Finset α)} (hl : 0 < l)
+    (hln : l ≤ Fintype.card α) (hn : Fintype.card α ≤ 2*l-1)
+    (h : ExactCross l A B) :
+    A.card * B.card = Nat.choose (Fintype.card α) l ↔ DenseEqualityForm l A B
+
+14  ACZ.exactMaximum_equality_iff
+    lean/ACZ/ExactMaximumEquality.lean, line 37
+theorem exactMaximum_equality_iff {α : Type u} [Fintype α] [DecidableEq α]
+    {l : ℕ} (hln : l ≤ Fintype.card α) (A B : Finset (Finset α)) :
+    (ExactCross l A B ∧ A.card * B.card = exactMaximum (Fintype.card α) l) ↔
+    (l = 0 ∧ ∃ P Q : Finset α, Disjoint P Q ∧ P ∪ Q = Finset.univ ∧
+      A = P.powerset ∧ B = Q.powerset) ∨
+    (0 < l ∧ Fintype.card α < 2*l ∧ DenseEqualityForm l A B) ∨
+    (0 < l ∧ 2*l ≤ Fintype.card α ∧
+      (Nonempty (EqualityForm l A B) ∨ Nonempty (EqualityForm l B A)))
+
+15  IndependentACZEquality.literal_zero
+    lean/ACZ/IndependentEqualityAll.lean, line 7
+theorem literal_zero (α : Type u) [Fintype α] [DecidableEq α]
+    (A B : Finset (Finset α)) :
+    ((∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = 0) ∧
+      A.card * B.card = 2^Fintype.card α) ↔
+    ∃ P Q : Finset α, Disjoint P Q ∧ P ∪ Q = Finset.univ ∧
+      A = P.powerset ∧ B = Q.powerset
+
+16  IndependentACZEquality.literal_dense
+    lean/ACZ/IndependentEqualityAll.lean, line 21
+theorem literal_dense (α : Type u) [Fintype α] [DecidableEq α]
+    (l : ℕ) (hl : 0 < l) (hln : l ≤ Fintype.card α)
+    (hn : Fintype.card α < 2*l) (A B : Finset (Finset α)) :
+    ((∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = l) ∧
+      A.card * B.card = Nat.choose (Fintype.card α) l) ↔
+    (A = {(Finset.univ : Finset α)} ∧
+       B = (Finset.univ : Finset α).powersetCard l) ∨
+    (B = {(Finset.univ : Finset α)} ∧
+       A = (Finset.univ : Finset α).powersetCard l)
+
+17  IndependentACZEquality.literal_exact_maximum
+    lean/ACZ/IndependentEqualityAll.lean, line 37
+theorem literal_exact_maximum (α : Type u) [Fintype α] [DecidableEq α]
+    (l : ℕ) (hln : l ≤ Fintype.card α) (A B : Finset (Finset α)) :
+    ((∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = l) ∧
+      A.card * B.card =
+        (if Fintype.card α ≤ 2*l then Nat.choose (Fintype.card α) l
+         else Nat.choose (2*l) l * 2^(Fintype.card α-2*l))) ↔
+    (l = 0 ∧ ∃ P Q : Finset α, Disjoint P Q ∧
+      P ∪ Q = Finset.univ ∧ A = P.powerset ∧ B = Q.powerset) ∨
+    (0 < l ∧ Fintype.card α < 2*l ∧
+      ((A = {(Finset.univ : Finset α)} ∧ B = (Finset.univ : Finset α).powersetCard l) ∨
+       (B = {(Finset.univ : Finset α)} ∧ A = (Finset.univ : Finset α).powersetCard l))) ∨
+    (0 < l ∧ 2*l ≤ Fintype.card α ∧
+      (Nonempty (ACZ.EqualityForm l A B) ∨ Nonempty (ACZ.EqualityForm l B A)))
+
+18  ACZ.equalityForm_iff_blockPartition
+    lean/ACZ/BlockLiteral.lean, line 13
+theorem equalityForm_iff_blockPartition (hl:0<l) :
+    (Nonempty (EqualityForm l A B) ∨ Nonempty (EqualityForm l B A)) ↔
+      (Nonempty (BlockPartitionForm l A B) ∨ Nonempty (BlockPartitionForm l B A))
+
+19  ACZ.acz_block_equality_iff
+    lean/ACZ/BlockLiteral.lean, line 31
+theorem acz_block_equality_iff (hl:0<l) (A B : Finset (Finset α)) :
+    (ExactCross l A B ∧ A.card*B.card*4^l=Nat.choose (2*l) l*2^Fintype.card α) ↔
+      (Nonempty (BlockPartitionForm l A B) ∨ Nonempty (BlockPartitionForm l B A))
+
+20  ACZ.acz_exactMaximum_block_equality_iff
+    lean/ACZ/BlockLiteral.lean, line 68
+theorem acz_exactMaximum_block_equality_iff (hln:l≤Fintype.card α)
+    (A B : Finset (Finset α)) :
+    (ExactCross l A B ∧ A.card*B.card=
+      (if Fintype.card α≤2*l then Nat.choose (Fintype.card α) l
+       else Nat.choose (2*l) l*2^(Fintype.card α-2*l))) ↔
+    (l=0 ∧ ∃ P Q : Finset α,Disjoint P Q ∧ P∪Q=Finset.univ ∧
+      A=P.powerset ∧ B=Q.powerset) ∨
+    (0<l ∧ Fintype.card α<2*l-1 ∧
+      ((A={(Finset.univ:Finset α)} ∧ B=(Finset.univ:Finset α).powersetCard l) ∨
+       (B={(Finset.univ:Finset α)} ∧ A=(Finset.univ:Finset α).powersetCard l))) ∨
+    (0<l ∧ 2*l-1≤Fintype.card α ∧
+      (Nonempty (BlockPartitionForm l A B) ∨ Nonempty (BlockPartitionForm l B A)))
+
+21  ACZ.BlockPartitionForm.boundary_degenerates
+    lean/ACZ/BlockBoundary.lean, line 11
+theorem BlockPartitionForm.boundary_degenerates (E : BlockPartitionForm l A B)
+    (hl:0<l) (hn:Fintype.card α=2*l-1) :
+    E.blocks=Finset.univ.image (fun t:α=>({t}:Finset α)) ∧
+    E.freeA=∅ ∧ E.freeB=∅ ∧
+    A={(Finset.univ:Finset α)} ∧ B=(Finset.univ:Finset α).powersetCard l
+
+22  IndependentACZBlockEquality.literal_theorem3
+    lean/ACZ/BlockLiteral.lean, line 143
+theorem literal_theorem3 (α : Type u) [Fintype α] [DecidableEq α]
+    (l : ℕ) (hl:0<l) (A B : Finset (Finset α)) :
+    ((∀ a∈A,∀ b∈B,(a∩b).card=l) ∧
+      A.card*B.card*4^l=Nat.choose (2*l) l*2^Fintype.card α) ↔
+    ∃ K : Finset (Finset α), ∃ X Y : Finset α,
+      (K.card=2*l-1∨K.card=2*l) ∧
+      (∀ S∈K,S.card=1∨S.card=2) ∧
+      (∀ S∈K,∀ T∈K,S≠T→Disjoint S T) ∧
+      Disjoint X Y ∧ Disjoint (K.biUnion id) X ∧ Disjoint (K.biUnion id) Y ∧
+      K.biUnion id∪X∪Y=Finset.univ ∧
+      (((∀ a : Finset α,a∈A↔a⊆K.biUnion id∪X ∧ ∀ S∈K,(a∩S).card=1) ∧
+        (∀ b : Finset α,b∈B↔b⊆K.biUnion id∪Y ∧
+          (∀ S∈K,Disjoint b S∨S⊆b) ∧ (K.filter fun S=>S⊆b).card=l)) ∨
+       ((∀ a : Finset α,a∈B↔a⊆K.biUnion id∪X ∧ ∀ S∈K,(a∩S).card=1) ∧
+        (∀ b : Finset α,b∈A↔b⊆K.biUnion id∪Y ∧
+          (∀ S∈K,Disjoint b S∨S⊆b) ∧ (K.filter fun S=>S⊆b).card=l)))
+
+23  IndependentACZBlockEquality.literal_exact_maximum
+    lean/ACZ/BlockLiteral.lean, line 163
+theorem literal_exact_maximum (α : Type u) [Fintype α] [DecidableEq α]
+    (l : ℕ) (hln:l≤Fintype.card α) (A B : Finset (Finset α)) :
+    ((∀ a∈A,∀ b∈B,(a∩b).card=l) ∧
+      A.card*B.card=(if Fintype.card α≤2*l then Nat.choose (Fintype.card α) l
+        else Nat.choose (2*l) l*2^(Fintype.card α-2*l))) ↔
+    (l=0 ∧ ∃ P Q : Finset α,Disjoint P Q ∧ P∪Q=Finset.univ ∧
+      A=P.powerset ∧ B=Q.powerset) ∨
+    (0<l ∧ Fintype.card α<2*l-1 ∧
+      ((A={(Finset.univ:Finset α)} ∧ B=(Finset.univ:Finset α).powersetCard l) ∨
+       (B={(Finset.univ:Finset α)} ∧ A=(Finset.univ:Finset α).powersetCard l))) ∨
+    (0<l ∧ 2*l-1≤Fintype.card α ∧
+      ∃ K : Finset (Finset α),∃ X Y : Finset α,
+        (K.card=2*l-1∨K.card=2*l) ∧
+        (∀ S∈K,S.card=1∨S.card=2) ∧
+        (∀ S∈K,∀ T∈K,S≠T→Disjoint S T) ∧
+        Disjoint X Y ∧ Disjoint (K.biUnion id) X ∧ Disjoint (K.biUnion id) Y ∧
+        K.biUnion id∪X∪Y=Finset.univ ∧
+        (((∀ a : Finset α,a∈A↔a⊆K.biUnion id∪X ∧ ∀ S∈K,(a∩S).card=1) ∧
+          (∀ b : Finset α,b∈B↔b⊆K.biUnion id∪Y ∧
+            (∀ S∈K,Disjoint b S∨S⊆b) ∧ (K.filter fun S=>S⊆b).card=l)) ∨
+         ((∀ a : Finset α,a∈B↔a⊆K.biUnion id∪X ∧ ∀ S∈K,(a∩S).card=1) ∧
+          (∀ b : Finset α,b∈A↔b⊆K.biUnion id∪Y ∧
+            (∀ S∈K,Disjoint b S∨S⊆b) ∧ (K.filter fun S=>S⊆b).card=l))))

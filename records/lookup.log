@@ -1,0 +1,35 @@
+01 ACZ.acz_product                                     Upper.lean:134
+02 acz_independent_exact                               IndependentExact.lean:8
+03 ACZ.acz_attains                                     Sharpness.lean:95
+04 ACZ.acz_equality_iff                                EqualityConverse.lean:203
+05 ACZ.acz_full_exact_upper                            IndependentFull.lean:10
+06 ACZ.acz_full_exact_attained                         IndependentFull.lean:20
+07 ACZ.acz_full_union_upper                            IndependentFull.lean:97
+08 ACZ.acz_full_union_attained                         IndependentFull.lean:110
+09 ACZ.acz_union_impossible                            IndependentFull.lean:128
+10 ACZ.exactMaximum_union_block_upper                  IndependentFull.lean:170
+11 ACZ.exactMaximum_union_block_attained               IndependentFull.lean:182
+12 ACZ.zero_equality_iff                               ZeroEquality.lean:8
+13 ACZ.dense_equality_iff                              DenseEquality.lean:202
+14 ACZ.exactMaximum_equality_iff                       ExactMaximumEquality.lean:37
+15 IndependentACZEquality.literal_zero                 IndependentEqualityAll.lean:7
+16 IndependentACZEquality.literal_dense                IndependentEqualityAll.lean:21
+17 IndependentACZEquality.literal_exact_maximum        IndependentEqualityAll.lean:37
+18 ACZ.equalityForm_iff_blockPartition                 BlockLiteral.lean:13
+19 ACZ.acz_block_equality_iff                          BlockLiteral.lean:31
+20 ACZ.acz_exactMaximum_block_equality_iff             BlockLiteral.lean:68
+21 ACZ.BlockPartitionForm.boundary_degenerates         BlockBoundary.lean:11
+22 IndependentACZBlockEquality.literal_theorem3        BlockLiteral.lean:143
+23 IndependentACZBlockEquality.literal_exact_maximum   BlockLiteral.lean:163
+55 Lean files, 8848 lines
+173 #print axioms, 160 unique strings
+Packages pinned in lake-manifest.json
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703

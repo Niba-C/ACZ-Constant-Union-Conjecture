@@ -1,0 +1,2781 @@
+✔ [4/16] Built Batteries.Util.LibraryNote (419ms)
+✔ [6/16] Built Batteries.CodeAction.Deprecated (616ms)
+✔ [8/16] Built Batteries.Tactic.Alias (1.2s)
+✔ [10/16] Built Batteries.Tactic.HelpCmd (1.4s)
+✔ [12/16] Built Batteries.Logic (325ms)
+✔ [16/40] Built ImportGraph.Lean.Syntax (324ms)
+✔ [18/40] Built ImportGraph.Lean.PHashSet (290ms)
+✔ [20/66] Built ImportGraph.Lean.MessageData (342ms)
+✔ [22/66] Built ImportGraph.Lean.EnvExtension (390ms)
+✔ [23/66] Built ImportGraph.Lean.List (340ms)
+✔ [25/70] Built ImportGraph.Shake.Core (698ms)
+✔ [28/70] Built ImportGraph.Lean.Environment (341ms)
+✔ [29/74] Built ImportGraph.Util.Modules (423ms)
+✔ [31/74] Built ImportGraph.Imports.ImportGraph (416ms)
+✔ [34/76] Built ImportGraph.Lean.Json (678ms)
+✔ [36/76] Built ImportGraph.Graph.TransitiveClosure (296ms)
+✔ [38/76] Built ImportGraph.Shake.EnvExtension (443ms)
+✔ [40/76] Built ImportGraph.Widget.Collapsible (519ms)
+✔ [42/76] Built ImportGraph.Widget.Copy (547ms)
+✔ [43/80] Built ImportGraph.Imports.Pretty (1.3s)
+✔ [46/84] Built ImportGraph.Widget.GoToModule (820ms)
+✔ [48/118] Built ImportGraph.Shake.Basic (968ms)
+✔ [50/118] Built ImportGraph.WorkspaceModel.Base (734ms)
+✔ [52/118] Built ImportGraph.Imports.RequiredModules (780ms)
+✔ [54/118] Built ImportGraph.Tools.ImportDiff (659ms)
+✔ [56/118] Built ImportGraph.Imports.FromSource (484ms)
+✔ [58/136] Built ImportGraph.Imports.Redundant (387ms)
+✔ [60/160] Built Batteries.Lean.Position (334ms)
+✔ [62/166] Built ImportGraph.Shake.Algebra (751ms)
+✔ [64/166] Built ImportGraph.WorkspaceModel.Summary.Core (631ms)
+✔ [66/168] Built ImportGraph.WorkspaceModel.Model (786ms)
+✔ [68/168] Built Mathlib.Tactic.Linter.DirectoryDependency (917ms)
+✔ [70/184] Built ImportGraph.WorkspaceModel.Summary.Cache (331ms)
+✔ [71/184] Built Batteries.Tactic.Lint.Basic (897ms)
+✔ [73/184] Built Batteries.Util.ExtendedBinder (765ms)
+✔ [75/184] Built Batteries.Tactic.Unreachable (422ms)
+✔ [76/184] Built Batteries.Lean.Meta.Inaccessible (370ms)
+✔ [78/188] Built Batteries.Tactic.Lint.TypeClass (501ms)
+✔ [82/190] Built ImportGraph.WorkspaceModel.Summary.Get (458ms)
+✔ [83/190] Built Mathlib.Tactic.Linter.Header (1.2s)
+✔ [85/190] Built Batteries.Tactic.Lint.Simp (987ms)
+✔ [86/190] Built Batteries.Tactic.Lint.Misc (924ms)
+✔ [87/190] Built Mathlib.Tactic.TypeStar (416ms)
+✔ [88/190] Built Mathlib.Tactic.Linter.TacticDocumentation (453ms)
+✔ [89/190] Built Mathlib.Util.CodeActions.BinderPlicity (544ms)
+✔ [90/190] Built Mathlib.Util.ParseCommand (633ms)
+✔ [91/190] Built Batteries.Tactic.Lint.Frontend (1.0s)
+✔ [92/190] Built Mathlib.Lean.Elab.Tactic.Meta (782ms)
+✔ [93/190] Built Mathlib.Tactic.MinImports (1.1s)
+✔ [94/190] Built ImportGraph.Shake.DeclNeeds (3.1s)
+✔ [95/190] Built Mathlib.Tactic.Linter.PrivateModule (626ms)
+✔ [96/190] Built Mathlib.Tactic.Linter.Whitespace (1.3s)
+✔ [97/190] Built Mathlib.Tactic.Linter.SyntaxBased (1.0s)
+✔ [98/190] Built Mathlib.Tactic.Linter.Multigoal (564ms)
+✔ [99/190] Built Mathlib.Tactic.DeclarationNames (464ms)
+✔ [100/190] Built Mathlib.Tactic.Linter.InternalConstructor (514ms)
+✔ [101/190] Built Mathlib.Tactic.Linter.HaveILetI (618ms)
+✔ [102/190] Built Mathlib.Tactic.Linter.HashCommandLinter (606ms)
+✔ [103/190] Built Mathlib.Tactic.Linter.UnusedTactic (1.8s)
+✔ [104/190] Built Mathlib.Tactic.Linter.EmptyLine (765ms)
+✔ [105/190] Built Mathlib.Lean.Environment (420ms)
+✔ [106/190] Built Mathlib.Tactic.Linter.DeprecatedSyntaxLinter (751ms)
+✔ [111/198] Built Mathlib.Tactic.Linter.DocPrime (1.1s)
+✔ [113/198] Built Mathlib.Tactic.Linter.DocString (1.2s)
+✔ [134/198] Built Mathlib.Lean.Expr.Basic (915ms)
+✔ [135/200] Built ImportGraph.WorkspaceModel.Summary (315ms)
+✔ [136/200] Built Mathlib.Lean.Linter (438ms)
+✔ [137/200] Built Mathlib.Tactic.Lemma (467ms)
+✔ [138/200] Built Mathlib.Tactic.Linter.FlexibleLinter (1.9s)
+✔ [139/200] Built Mathlib.Tactic.AdaptationNote (722ms)
+✔ [140/200] Built Batteries.Tactic.Lint (358ms)
+✔ [141/200] Built Mathlib.Util.CodeActions (386ms)
+✔ [149/200] Built Mathlib.Lean.ContextInfo (606ms)
+✔ [152/204] Built Mathlib.Lean.Elab.InfoTree (683ms)
+✔ [154/204] Built Mathlib.Tactic.ExtractGoal (991ms)
+✔ [155/204] Built ImportGraph.Shake.Environment (1.1s)
+✔ [156/206] Built Mathlib.Tactic.Linter.Style (1.2s)
+✔ [157/206] Built ImportGraph.WorkspaceModel.Build (944ms)
+✔ [159/206] Built Mathlib.Tactic.Linter.UnusedInstancesInType (1.1s)
+✔ [161/206] Built Mathlib.Tactic.Linter.Lint (719ms)
+✔ [166/206] Built Batteries.Tactic.Trans (1.6s)
+✔ [167/206] Built Batteries.Util.ProofWanted (2.6s)
+✔ [168/206] Built Mathlib.Tactic.TacticAnalysis (978ms)
+✔ [172/212] Built Batteries.Lean.NameMapAttribute (496ms)
+✔ [174/224] Built ImportGraph.Tools.NormImports (650ms)
+✔ [176/224] Built ImportGraph.Tools.ShowImports (820ms)
+✔ [178/250] Built ImportGraph.Tools.MinImports (1.0s)
+✔ [180/260] Built Mathlib.Util.VersoRoles (1.2s)
+✔ [182/274] Built ImportGraph.Tools.RedundantImports (671ms)
+✔ [184/292] Built ImportGraph.Shake.Workspace (1.4s)
+✔ [186/292] Built Mathlib.Tactic.Linter.OverlappingInstances (1.9s)
+✔ [188/292] Built Batteries.Linter.UnreachableTactic (828ms)
+✔ [190/292] Built Batteries.Lean.TagAttribute (353ms)
+✔ [192/292] Built Batteries.Lean.AttributeExtra (403ms)
+✔ [194/298] Built Batteries.Tactic.SeqFocus (609ms)
+✔ [196/318] Built Mathlib.Tactic.Linter.DeclType (756ms)
+✔ [198/318] Built Batteries.Tactic.Init (1.0s)
+✔ [200/326] Built Batteries.Data.Nat.Basic (398ms)
+✔ [202/330] Built Batteries.Classes.RatCast (285ms)
+✔ [204/330] Built Batteries.Lean.Expr (564ms)
+✔ [206/330] Built Batteries.Linter.UnnecessarySeqFocus (952ms)
+✔ [208/330] Built Batteries.Data.Nat.Lemmas (533ms)
+✔ [210/330] Built Mathlib.Tactic.TacticAnalysis.Declarations (2.8s)
+✔ [212/330] Built ImportGraph.Tools.FindHome (1.8s)
+✔ [214/330] Built Batteries.Linter (394ms)
+✔ [216/330] Built ImportGraph.Tools (556ms)
+✔ [218/330] Built Batteries.Tactic.Basic (529ms)
+✔ [220/330] Built Mathlib.Init (657ms)
+✔ [222/330] Built Batteries.Classes.Order (661ms)
+✔ [224/330] Built Batteries.Data.Char.Basic (968ms)
+✔ [225/330] Built Mathlib.Basic.IsEmpty.Defs (1.0s)
+✔ [226/330] Built Mathlib.Basic.Nonempty (976ms)
+✔ [227/330] Built Mathlib.Lean.PrettyPrinter.Delaborator (1.0s)
+✔ [230/330] Built Mathlib.Basic.ExistsUnique (1.3s)
+✔ [233/330] Built Mathlib.Tactic.OfNat (689ms)
+✔ [234/330] Built Mathlib.Data.Int.Notation (756ms)
+✔ [235/330] Built Mathlib.Tactic.Spread (1.1s)
+✔ [236/330] Built Mathlib.Tactic.Core (1.1s)
+✔ [238/330] Built Mathlib.Tactic.Attr.Register (1.2s)
+✔ [240/330] Built Mathlib.Data.Nat.Notation (732ms)
+✔ [241/330] Built Mathlib.Tactic.Push.Attr (1.2s)
+✔ [242/330] Built Mathlib.Data.Nat.BinaryRec (832ms)
+✔ [243/330] Built Mathlib.Lean.Meta (786ms)
+✔ [244/330] Built Mathlib.Tactic.Simps.NotationClass (1.1s)
+✔ [245/330] Built Mathlib.Util.AddRelatedDecl (1.4s)
+✔ [246/330] Built Mathlib.Tactic.Eqns (668ms)
+✔ [248/330] Built Mathlib.Data.String.Defs (718ms)
+✔ [261/330] Built Mathlib.Tactic.Translate.Attributes (689ms)
+✔ [264/330] Built Mathlib.Tactic.Translate.UnfoldBoundary (1.9s)
+✔ [265/330] Built Mathlib.Lean.Name (950ms)
+✔ [266/330] Built Mathlib.Lean.Meta.Simp (1.0s)
+✔ [267/330] Built Batteries.Data.Char.AsciiCasing (924ms)
+✔ [268/330] Built Mathlib.Tactic.SplitIfs (1.2s)
+✔ [271/330] Built Mathlib.Tactic.Translate.Reorder (2.6s)
+✔ [276/332] Built Mathlib.Basic.Nontrivial.Defs (804ms)
+✔ [277/332] Built Mathlib.Data.Rat.Init (839ms)
+✔ [278/332] Built Mathlib.Logic.Function.Defs (1.3s)
+✔ [280/334] Built Mathlib.Data.Nat.Init (1.6s)
+✔ [284/338] Built Batteries.Data.Char (539ms)
+✔ [286/340] Built Mathlib.Tactic.Translate.GuessName (1.2s)
+✔ [288/342] Built Qq.ForLean.ReduceEval (653ms)
+✔ [290/342] Built Qq.ForLean.ToExpr (459ms)
+✔ [292/344] Built Qq.Typ (775ms)
+✔ [294/348] Built Mathlib.Tactic.MkIffOfInductiveProp (2.1s)
+✔ [296/352] Built Mathlib.Basic.Logic.Basic (2.0s)
+✔ [298/386] Built Qq.ForLean.Do (518ms)
+✔ [300/386] Built Qq.SortLocalDecls (516ms)
+✔ [302/390] Built Mathlib.Tactic.ExtendDoc (767ms)
+✔ [304/396] Built Mathlib.Tactic.Inhabit (762ms)
+✔ [306/396] Built Mathlib.Tactic.CrossRefAttribute (2.2s)
+✔ [308/398] Built Mathlib.Tactic.Translate.Expr (2.4s)
+✔ [310/400] Built Mathlib.Logic.Relator (719ms)
+✔ [312/400] Built Batteries.Lean.Syntax (247ms)
+✔ [313/414] Built Mathlib.Tactic.SimpRw (890ms)
+✔ [316/428] Built Mathlib.Tactic.Use (1.1s)
+✔ [318/428] Built Mathlib.Lean.Elab.Term (506ms)
+✔ [320/430] Built Mathlib.Tactic.Simps.Basic (4.7s)
+✔ [322/430] Built Mathlib.Util.WithWeakNamespace (554ms)
+✔ [324/430] Built Mathlib.Data.Ordering.Basic (544ms)
+✔ [325/430] Built Mathlib.Tactic.Simps (668ms)
+✔ [328/436] Built Mathlib.Tactic.Relation.Rfl (767ms)
+✔ [330/440] Built Batteries.Data.Except (552ms)
+✔ [332/440] Built Mathlib.Lean.Meta.CongrTheorems (1.5s)
+✔ [334/440] Built Qq.Macro (5.0s)
+✔ [336/440] Built Batteries.Lean.Except (599ms)
+✔ [337/440] Built Mathlib.Tactic.FastInstance (1.9s)
+✔ [339/440] Built Mathlib.Tactic.GCongr.ForwardAttr (936ms)
+✔ [342/448] Built Batteries.Tactic.Exact (456ms)
+✔ [344/448] Built Mathlib.Tactic.ScopedNS (2.2s)
+✔ [346/464] Built Qq.Commands (1.1s)
+✔ [348/464] Built Batteries.Control.Lemmas (427ms)
+✔ [350/466] Built Qq.Delab (1.3s)
+✔ [352/470] Built Batteries.Control.AlternativeMonad (860ms)
+✔ [354/470] Built Mathlib.Tactic.PPWithUniv (1.2s)
+✔ [356/470] Built Mathlib.Tactic.CongrExclamation (3.0s)
+✔ [358/470] Built Mathlib.Algebra.Notation.Bracket (665ms)
+✔ [359/470] Built Qq.MetaM (768ms)
+✔ [362/470] Built Mathlib.Tactic.Translate.Core (6.9s)
+✔ [364/470] Built Batteries.Data.MLList.Basic (883ms)
+✔ [365/470] Built Mathlib.Tactic.Basic (1.1s)
+✔ [366/472] Built Qq.MatchImpl (515ms)
+✔ [370/474] Built Qq.Simp (446ms)
+✔ [371/474] Built Qq.AssertInstancesCommute (1.1s)
+✔ [374/474] Built Mathlib.Tactic.GCongr.Core (4.7s)
+✔ [375/476] Built Mathlib.Tactic.Translate.TagUnfoldBoundary (866ms)
+✔ [378/476] Built Mathlib.Tactic.Convert (2.0s)
+✔ [380/476] Built Batteries.Control.Nondet.Basic (556ms)
+✔ [381/486] Built Mathlib.Tactic.Translate.ToAdditive (885ms)
+✔ [384/488] Built Mathlib.Data.Int.Cast.Pi (619ms)
+✔ [386/488] Built Mathlib.Data.Nat.Cast.Pi (622ms)
+✔ [388/488] Built Mathlib.Tactic.ToAdditive (541ms)
+✔ [390/488] Built Mathlib.Tactic.Hint (981ms)
+✔ [391/488] Built Mathlib.Tactic.Translate.ToDual (1.3s)
+✔ [394/488] Built Mathlib.Algebra.Regular.Defs (577ms)
+✔ [396/488] Built Mathlib.Util.Notation3 (5.9s)
+✔ [398/488] Built Mathlib.Tactic.GCongr (580ms)
+✔ [400/488] Built Mathlib.Algebra.Notation.Defs (966ms)
+✔ [402/488] Built Mathlib.Tactic.ToDual (685ms)
+✔ [404/488] Built Mathlib.Algebra.Notation.Pi.Defs (834ms)
+✔ [406/488] Built Mathlib.Order.Defs.Prop (570ms)
+✔ [408/488] Built Mathlib.Algebra.Group.Semigroup (1.3s)
+✔ [410/488] Built Qq.Match (3.3s)
+✔ [412/488] Built Qq (259ms)
+✔ [414/488] Built Mathlib.Order.Defs.PartialOrder (1.0s)
+✔ [416/488] Built Mathlib.Order.Notation (1.1s)
+✔ [418/488] Built Mathlib.Order.Defs.LinearOrder (989ms)
+✔ [420/488] Built Mathlib.Algebra.Group.Monoid (1.8s)
+✔ [422/488] Built Mathlib.Data.Nat.Cast.Defs (789ms)
+✔ [424/488] Built Mathlib.Algebra.Group.DivInvMonoid (1.0s)
+✔ [426/488] Built Mathlib.Tactic.SetNotationForOrder (1.5s)
+✔ [428/488] Built Mathlib.Algebra.Group.Defs (888ms)
+✔ [430/488] Built Mathlib.Algebra.GroupWithZero.Defs (848ms)
+✔ [432/488] Built Mathlib.Data.Set.Defs (1.3s)
+✔ [434/488] Built Mathlib.Algebra.Group.IsCommutative (509ms)
+✔ [436/488] Built Mathlib.Data.Int.Cast.Defs (533ms)
+✔ [438/488] Built Mathlib.Order.Defs.Unbundled (852ms)
+✔ [440/488] Built Mathlib.Algebra.Group.Semiconj.Defs (791ms)
+✔ [442/488] Built Mathlib.Algebra.Ring.Defs (2.4s)
+✔ [444/488] Built Mathlib.Logic.Function.Basic (1.9s)
+✔ [446/488] Built Mathlib.Logic.Relation (2.1s)
+✔ [452/508] Built Mathlib.Algebra.Ring.Semiconj (1.0s)
+✔ [458/514] Built Mathlib.Algebra.Field.Defs (1.4s)
+✔ [460/514] Built Mathlib.Data.Subtype (1.2s)
+✔ [461/514] Built Mathlib.Logic.Function.Conjugate (1.2s)
+✔ [465/526] Built Mathlib.Basic.Unique (1.2s)
+✔ [468/526] Built Batteries.Lean.Meta.Basic (847ms)
+✔ [469/526] Built Batteries.Lean.MonadBacktrack (293ms)
+✔ [473/526] Built Batteries.Tactic.PermuteGoals (726ms)
+✔ [480/548] Built Batteries.Data.Array.Merge (1.3s)
+✔ [498/614] Built Mathlib.Logic.Function.Iterate (1.1s)
+✔ [540/618] Built Mathlib.Basic.FunLike.Basic (831ms)
+✔ [542/618] Built Batteries.Lean.Meta.SavedState (481ms)
+✔ [561/636] Built Batteries.Lean.Meta.UnusedNames (561ms)
+✔ [569/642] Built Mathlib.Basic.FunLike.Embedding (740ms)
+✔ [575/642] Built Batteries.Data.UInt (929ms)
+✔ [578/644] Built Mathlib.Data.Quot (1.7s)
+✔ [580/644] Built Batteries.Lean.Meta.Expr (377ms)
+✔ [584/652] Built Batteries.Lean.PersistentHashMap (321ms)
+✔ [586/652] Built Batteries.Lean.Meta.InstantiateMVars (332ms)
+✔ [588/668] Built Mathlib.Algebra.Group.IsApply (1.1s)
+✔ [590/668] Built Batteries.Lean.PersistentHashSet (352ms)
+✔ [596/718] Built Batteries.Lean.Meta.DiscrTree (366ms)
+✔ [614/792] Built Batteries.Lean.HashSet (352ms)
+✔ [624/792] Built Mathlib.Basic.FunLike.Equiv (622ms)
+✔ [626/796] Built Batteries.Control.ForInStep.Basic (312ms)
+✔ [628/798] Built Mathlib.Order.Basic (3.5s)
+✔ [630/800] Built Batteries.Data.Array.Basic (2.0s)
+✔ [633/806] Built Mathlib.Algebra.Group.Commute.Defs (1.9s)
+✔ [636/806] Built Mathlib.Tactic.Attr.Core (762ms)
+✔ [638/806] Built Mathlib.Logic.Equiv.Defs (3.1s)
+✔ [642/806] Built Mathlib.Tactic.DepRewrite (3.8s)
+✔ [644/808] Built Mathlib.Tactic.Lift (1.0s)
+✔ [645/808] Built Mathlib.Tactic.Subsingleton (1.2s)
+✔ [646/820] Built Mathlib.Order.Lex (923ms)
+✔ [654/820] Built Batteries.Data.BinomialHeap.Basic (4.6s)
+✔ [658/822] Built Mathlib.Order.OrderDual (1.2s)
+✔ [660/822] Built Mathlib.Algebra.Group.Hom.Defs (5.5s)
+✔ [674/828] Built Mathlib.Data.Int.Init (1.6s)
+✔ [676/828] Built Mathlib.Algebra.Group.Units.Defs (2.0s)
+✔ [682/828] Built Mathlib.Tactic.Basify.Attr (1.5s)
+✔ [688/828] Built Mathlib.Tactic.Conv (1.6s)
+✔ [710/844] Built Mathlib.Algebra.Notation.Pi.Basic (1.1s)
+✔ [726/846] Built Mathlib.Algebra.NeZero (801ms)
+✔ [728/846] Built Mathlib.Data.Sum.Basic (970ms)
+✔ [734/846] Built Mathlib.Algebra.Group.InjSurj (2.7s)
+✔ [738/846] Built Mathlib.Algebra.Group.PowIterate (747ms)
+✔ [756/852] Built Mathlib.Algebra.GroupWithZero.NeZero (820ms)
+✔ [759/854] Built Mathlib.Algebra.Group.Equiv.Defs (3.1s)
+✔ [778/866] Built Batteries.Control.ForInStep.Lemmas (321ms)
+✔ [801/868] Built Mathlib.Algebra.Opposites (1.5s)
+✔ [803/868] Built Mathlib.Util.AtomM (964ms)
+✔ [806/868] Built Mathlib.Data.List.TFAE (650ms)
+✔ [807/880] Built Mathlib.Algebra.Order.Group.Synonym (3.1s)
+✔ [820/880] Built Mathlib.Logic.Pairwise (846ms)
+✔ [822/888] Built Mathlib.Data.Nat.Basic (896ms)
+✔ [824/908] Built Mathlib.Algebra.Group.Pi.Basic (2.1s)
+✔ [826/908] Built Mathlib.Algebra.GroupWithZero.InjSurj (1.2s)
+✔ [828/914] Built Mathlib.Algebra.Order.Ring.Synonym (1.3s)
+✔ [830/920] Built Mathlib.Util.AtLocation (992ms)
+✔ [832/924] Built Batteries.Data.List.Basic (3.0s)
+✔ [834/924] Built Mathlib.Algebra.Group.Invertible.Defs (1.0s)
+✔ [836/924] Built Mathlib.Data.Prod.Basic (1.1s)
+✔ [837/930] Built Batteries.Data.List.Pairwise (336ms)
+✔ [840/930] Built Mathlib.Tactic.CasesM (1.1s)
+✔ [842/930] Built Mathlib.Control.EquivFunctor (827ms)
+✔ [844/932] Built Mathlib.Control.Combinators (729ms)
+✔ [846/932] Built Mathlib.Data.Option.Defs (768ms)
+✔ [848/936] Built Mathlib.Basic.Nontrivial.Basic (1.1s)
+✔ [849/948] Built Mathlib.Tactic.Push (2.9s)
+✔ [852/948] Built Mathlib.Data.Option.Basic (1.3s)
+✔ [854/948] Built Mathlib.Data.Sigma.Basic (1.5s)
+✔ [855/948] Built Mathlib.Tactic.Coe (1.0s)
+✔ [856/948] Built Mathlib.Tactic.Tauto (3.2s)
+✔ [860/948] Built Mathlib.Tactic.Nontriviality.Core (1.4s)
+✔ [862/964] Built Mathlib.Util.CompileInductive (2.2s)
+✔ [864/964] Built Mathlib.Tactic.Nontriviality (714ms)
+✔ [865/970] Built Mathlib.Tactic.Contrapose (1.3s)
+✔ [868/970] Built Mathlib.Logic.Equiv.Option (1.2s)
+✔ [869/970] Built Mathlib.Algebra.Group.Basic (7.3s)
+✔ [872/976] Built Mathlib.Tactic.ToExpr (827ms)
+✔ [874/976] Built Mathlib.Data.Set.CoeSort (694ms)
+✔ [875/976] Built Mathlib.Data.Int.Order.Basic (874ms)
+✔ [876/976] Built Mathlib.Data.Int.Cast.Basic (984ms)
+✔ [877/976] Built Mathlib.Algebra.Notation.Prod (1.3s)
+✔ [878/976] Built Mathlib.Algebra.Group.Semiconj.Basic (1.0s)
+✔ [881/976] Built Batteries.Data.List.Lemmas (7.1s)
+✔ [886/976] Built Mathlib.Tactic.Bound.Init (452ms)
+✔ [887/976] Built Mathlib.Logic.Equiv.Prod (2.1s)
+✔ [890/976] Built Mathlib.Algebra.Group.SelfInv (1.0s)
+✔ [891/976] Built Mathlib.Tactic.Monotonicity.Attr (576ms)
+✔ [892/976] Built Mathlib.Algebra.Order.ZeroLEOne (595ms)
+✔ [893/978] Built Mathlib.Algebra.Group.Hom.Basic (1.9s)
+✔ [896/978] Built Mathlib.Tactic.FBinop (1.5s)
+✔ [900/978] Built Mathlib.Algebra.Ring.GrindInstances (896ms)
+✔ [901/978] Built Mathlib.Algebra.Group.Units.Basic (2.2s)
+✔ [904/978] Built Mathlib.Algebra.Group.Commute.Basic (1.3s)
+✔ [906/978] Built Mathlib.Tactic.Bound.Attribute (1.6s)
+✔ [908/978] Built Batteries.Tactic.Congr (982ms)
+✔ [910/978] Built Mathlib.Algebra.GroupWithZero.Basic (1.5s)
+✔ [912/978] Built Mathlib.Logic.Equiv.Sum (1.7s)
+✔ [914/978] Built Mathlib.Data.List.Pairwise (2.3s)
+✔ [916/978] Built Mathlib.Basic.SProd (849ms)
+✔ [917/978] Built Mathlib.Algebra.Ring.InjSurj (3.8s)
+✔ [919/978] Built Mathlib.Algebra.Group.Semiconj.Units (1.0s)
+✔ [922/980] Built Mathlib.Algebra.Group.Torsion (1.3s)
+✔ [923/980] Built Mathlib.Algebra.Group.Units.Hom (1.0s)
+✔ [925/980] Built Mathlib.Algebra.GroupWithZero.Hom (1.6s)
+✔ [928/984] Built Mathlib.Algebra.GroupWithZero.Units.Basic (1.9s)
+✔ [930/986] Built Mathlib.Data.Set.Operations (1.6s)
+✔ [932/990] Built Mathlib.Algebra.Group.Pi.Torsion (901ms)
+✔ [934/990] Built Mathlib.Algebra.Group.Commute.Units (1.5s)
+✔ [936/990] Built Mathlib.Algebra.GroupWithZero.Semiconj (723ms)
+✔ [937/990] Built Mathlib.Order.Max (1.5s)
+✔ [940/990] Built Mathlib.Logic.Function.ULift (635ms)
+✔ [941/990] Built Mathlib.Tactic.TFAE (3.0s)
+✔ [944/992] Built Mathlib.Tactic.ByCases (735ms)
+✔ [946/992] Built Mathlib.Tactic.Finiteness.Attr (647ms)
+✔ [948/992] Built Mathlib.Logic.Equiv.Basic (3.6s)
+✔ [950/992] Built Mathlib.Order.Monotone.Defs (1.7s)
+✔ [952/992] Built Mathlib.Algebra.Group.Invertible.Basic (1.2s)
+✔ [954/1000] Built Mathlib.Algebra.GroupWithZero.Commute (941ms)
+✔ [956/1000] Built Mathlib.Order.ULift (860ms)
+✔ [957/1000] Built Mathlib.Data.Bool.Basic (798ms)
+✔ [958/1002] Built Mathlib.Algebra.Group.FunLike (1.0s)
+✔ [962/1002] Built Mathlib.Algebra.GroupWithZero.Invertible (893ms)
+✔ [964/1002] Built Mathlib.Algebra.GroupWithZero.Units.Lemmas (986ms)
+✔ [966/1006] Built Mathlib.Algebra.Order.Monoid.Unbundled.Defs (1.3s)
+✔ [968/1022] Built Mathlib.Algebra.Group.Equiv.Basic (2.0s)
+✔ [970/1022] Built Mathlib.Order.Compare (801ms)
+✔ [971/1022] Built Mathlib.Order.BoundedOrder.Basic (1.8s)
+✔ [973/1022] Built Mathlib.Algebra.Ring.Invertible (1.2s)
+✔ [976/1024] Built Mathlib.Basic.IsEmpty.Basic (683ms)
+✔ [978/1030] Built Mathlib.Tactic.GRewrite.Core (2.9s)
+✔ [980/1030] Built Mathlib.Algebra.Order.GroupWithZero.Defs (1.5s)
+✔ [981/1034] Built Mathlib.Algebra.Group.Hom.Instances (2.4s)
+✔ [984/1034] Built Mathlib.Algebra.Group.Units.Equiv (1.7s)
+✔ [986/1034] Built Mathlib.Tactic.Choose (1.4s)
+✔ [987/1034] Built Mathlib.Order.RelClasses (1.4s)
+✔ [990/1034] Built Mathlib.Tactic.GrindAttrs (942ms)
+✔ [992/1052] Built Mathlib.Tactic.ByContra (691ms)
+✔ [994/1056] Built Mathlib.Tactic.GRewrite.Elab (1.7s)
+✔ [996/1062] Built Mathlib.Algebra.GroupWithZero.Units.Equiv (1.0s)
+✔ [998/1072] Built Mathlib.Algebra.Ring.Basic (1.3s)
+✔ [1000/1072] Built Mathlib.Tactic.Simproc.ExistsAndEq (1.7s)
+✔ [1002/1072] Built Mathlib.Tactic.GRewrite (663ms)
+✔ [1004/1072] Built Mathlib.Data.Prod.PProd (572ms)
+✔ [1006/1092] Built Mathlib.Logic.OpClass (723ms)
+✔ [1008/1092] Built Mathlib.Order.GaloisConnection.Defs (1.5s)
+✔ [1010/1104] Built Mathlib.Order.Monotone.Basic (2.5s)
+✔ [1012/1106] Built Mathlib.Order.Defs.Lattice (1.6s)
+✔ [1014/1106] Built Mathlib.Logic.Embedding.Basic (1.6s)
+✔ [1016/1110] Built Mathlib.Algebra.Group.Opposite (1.9s)
+✔ [1018/1110] Built Mathlib.Algebra.Order.Monoid.Unbundled.OrderDual (1.1s)
+✔ [1020/1116] Built Mathlib.Algebra.Ring.Hom.Defs (2.5s)
+✔ [1022/1118] Built Mathlib.Algebra.CharZero.Defs (830ms)
+✔ [1024/1124] Built Mathlib.Algebra.Group.TypeTags.Basic (2.2s)
+✔ [1026/1126] Built Mathlib.Algebra.Ring.Units (1.2s)
+✔ [1028/1126] Built Mathlib.Algebra.Group.Int.Defs (768ms)
+✔ [1030/1126] Built Mathlib.Algebra.Group.Nat.Defs (696ms)
+✔ [1032/1126] Built Mathlib.Data.Nat.Sqrt (810ms)
+✔ [1034/1126] Built Mathlib.Algebra.Group.Equiv.Opposite (2.1s)
+✔ [1036/1126] Built Mathlib.Algebra.Ring.Commute (1.1s)
+✔ [1038/1126] Built Mathlib.Order.Lattice (3.5s)
+✔ [1040/1126] Built Mathlib.Order.RelIso.Basic (3.0s)
+✔ [1042/1126] Built Mathlib.Algebra.Group.Even (1.2s)
+✔ [1044/1126] Built Mathlib.Order.BoundedOrder.Lattice (865ms)
+✔ [1046/1126] Built Mathlib.Order.MinMax (1.2s)
+✔ [1050/1144] Built Mathlib.Algebra.Group.Nat.Even (1.1s)
+✔ [1052/1156] Built Mathlib.Algebra.Field.Basic (2.2s)
+✔ [1054/1160] Built Mathlib.Algebra.Order.IsBotOne (1.1s)
+✔ [1056/1160] Built Plausible.Random (572ms)
+✔ [1058/1160] Built Plausible.Shrinkable (501ms)
+✔ [1060/1160] Built Plausible.Attr (332ms)
+✔ [1062/1162] Built Batteries.CodeAction.Attr (632ms)
+✔ [1064/1168] Built Mathlib.Order.Disjoint (1.0s)
+✔ [1066/1168] Built Batteries.Tactic.Case (1.2s)
+✔ [1067/1168] Built Plausible.DeriveShrinkable (1.3s)
+✔ [1068/1168] Built Plausible.Gen (763ms)
+✔ [1071/1168] Built Batteries.CodeAction.Basic (646ms)
+✔ [1073/1168] Built Batteries.Tactic.GeneralizeProofs (2.2s)
+✔ [1076/1168] Built Mathlib.Order.PropInstances (841ms)
+✔ [1078/1168] Built Plausible.Arbitrary (501ms)
+✔ [1080/1168] Built Batteries.CodeAction.Misc (1.0s)
+✔ [1082/1168] Built Plausible.ArbitraryFueled (281ms)
+✔ [1083/1168] Built Mathlib.Algebra.Order.Monoid.Unbundled.Basic (3.7s)
+✔ [1085/1168] Built Plausible.Sampleable (674ms)
+✔ [1089/1168] Built Mathlib.Data.Set.Basic (2.1s)
+✔ [1090/1168] Built Batteries.CodeAction.Match (1.2s)
+✔ [1091/1168] Built Plausible.DeriveArbitrary (1.4s)
+✔ [1092/1168] Built Mathlib.Algebra.Order.Monoid.Unbundled.ExistsOfLE (905ms)
+✔ [1093/1168] Built Mathlib.Algebra.Order.Monoid.NatCast (874ms)
+✔ [1094/1168] Built Mathlib.Algebra.Order.Monoid.Unbundled.MinMax (1.4s)
+✔ [1095/1168] Built Mathlib.Order.Hom.Basic (4.0s)
+✔ [1101/1168] Built Plausible.Functions (545ms)
+✔ [1106/1168] Built Mathlib.Algebra.Order.Sub.Defs (1.1s)
+✔ [1107/1168] Built Mathlib.Algebra.Order.Monoid.Defs (1.4s)
+✔ [1110/1170] Built Mathlib.Algebra.Order.Monoid.Unbundled.Pow (2.2s)
+✔ [1112/1178] Built Mathlib.Data.Set.Disjoint (1.0s)
+✔ [1114/1178] Built Batteries.CodeAction (463ms)
+✔ [1116/1184] Built Mathlib.Data.Set.Inclusion (779ms)
+✔ [1118/1184] Built Mathlib.Order.Heyting.Basic (5.1s)
+✔ [1120/1186] Built LeanSearchClient.Basic (272ms)
+✔ [1122/1186] Built Plausible.Testable (1.7s)
+✔ [1124/1188] Built Mathlib.Lean.Meta.Basic (717ms)
+✔ [1126/1188] Built Mathlib.Tactic.ApplyCongr (802ms)
+✔ [1127/1190] Built Mathlib.Order.BooleanAlgebra.Defs (1.1s)
+✔ [1130/1190] Built Mathlib.Tactic.ApplyWith (935ms)
+✔ [1131/1190] Built Mathlib.Data.Set.Insert (1.9s)
+✔ [1133/1192] Built Plausible.Tactic (688ms)
+✔ [1136/1192] Built Mathlib.Tactic.ClearExclamation (554ms)
+✔ [1137/1192] Built Mathlib.Tactic.Check (1.2s)
+✔ [1140/1192] Built Mathlib.Tactic.ApplyAt (714ms)
+✔ [1141/1192] Built Mathlib.Tactic.ClearExcept (624ms)
+✔ [1142/1192] Built LeanSearchClient.Syntax (1.0s)
+✔ [1146/1196] Built Plausible (494ms)
+✔ [1148/1196] Built Mathlib.Tactic.Clear_ (786ms)
+✔ [1149/1202] Built Mathlib.Algebra.Order.Group.Unbundled.Basic (3.8s)
+✔ [1151/1202] Built Mathlib.Lean.GoalsLocation (651ms)
+✔ [1153/1208] Built Mathlib.Data.Set.Subsingleton (1.4s)
+✔ [1156/1208] Built Mathlib.Lean.Meta.KAbstractPositions (769ms)
+✔ [1157/1216] Built LeanSearchClient.LoogleSyntax (1.3s)
+✔ [1160/1216] Built Mathlib.Lean.FoldEnvironment (969ms)
+✔ [1166/1216] Built Mathlib.Order.BooleanAlgebra.Basic (2.7s)
+✔ [1167/1216] Built Mathlib.Lean.Meta.RefinedDiscrTree.Basic (1.2s)
+✔ [1172/1216] Built Mathlib.Algebra.Order.Group.OrderIso (1.4s)
+✔ [1173/1216] Built LeanSearchClient (454ms)
+✔ [1175/1216] Built Mathlib.Algebra.Order.Group.Defs (1.2s)
+✔ [1178/1216] Built Mathlib.Lean.Meta.RefinedDiscrTree.Encode (1.1s)
+✔ [1180/1216] Built Mathlib.Lean.Meta.RefinedDiscrTree.Initialize (1.4s)
+✔ [1182/1216] Built Mathlib.Algebra.Order.Group.Lattice (1.1s)
+✔ [1184/1216] Built Mathlib.Order.BooleanAlgebra.Set (2.1s)
+✔ [1186/1240] Built Mathlib.Order.SymmDiff (2.1s)
+✔ [1190/1250] Built Mathlib.Lean.Meta.RefinedDiscrTree.Lookup (1.4s)
+✔ [1192/1258] Built ProofWidgets.Compat (304ms)
+✔ [1194/1260] Built ProofWidgets.Util (416ms)
+✔ [1196/1266] Built Mathlib.Tactic.NthRewrite (607ms)
+✔ [1198/1272] Built Mathlib.Data.Set.SymmDiff (774ms)
+✔ [1200/1272] Built Mathlib.Lean.Meta.RefinedDiscrTree (566ms)
+✔ [1202/1276] Built ProofWidgets.Component.Basic (760ms)
+✔ [1204/1278] Built Mathlib.Control.Basic (680ms)
+✔ [1206/1278] Built ProofWidgets.Cancellable (757ms)
+✔ [1207/1278] Built Mathlib.Tactic.Constructor (627ms)
+✔ [1208/1278] Built ProofWidgets.Data.Html.Basic (558ms)
+✔ [1209/1280] Built ProofWidgets.Component.MakeEditLink (534ms)
+✔ [1214/1282] Built ProofWidgets.Component.Panel.Basic (671ms)
+✔ [1216/1282] Built Mathlib.Algebra.Order.Group.Unbundled.Abs (2.8s)
+✔ [1217/1284] Built Mathlib.Lean.MessageData.Trace (684ms)
+✔ [1219/1284] Built Mathlib.Tactic.TermCongr (2.5s)
+✔ [1222/1286] Built Mathlib.Tactic.DeprecateTo (1.6s)
+✔ [1224/1286] Built Mathlib.Tactic.DefEqTransformations (1.8s)
+✔ [1225/1288] Built ProofWidgets.Data.Html.Elab (1.8s)
+✔ [1227/1288] Built Mathlib.Tactic.DSimpPercent (845ms)
+✔ [1228/1288] Built Mathlib.Data.Set.Image (3.3s)
+✔ [1232/1288] Built ProofWidgets.Data.Html.Jsx (2.2s)
+✔ [1234/1292] Built Mathlib.Tactic.CongrM (621ms)
+✔ [1236/1292] Built Mathlib.Tactic.ErwQuestion (1.2s)
+✔ [1237/1292] Built Mathlib.Tactic.ExistsI (528ms)
+✔ [1238/1292] Built ProofWidgets.Data.Html (369ms)
+✔ [1242/1294] Built Mathlib.Tactic.FailIfNoProgress (881ms)
+✔ [1244/1294] Built Mathlib.Tactic.DefEqAbuse (1.5s)
+✔ [1245/1296] Built Mathlib.Data.Set.Restrict (1.2s)
+✔ [1246/1296] Built Batteries.Util.Cache (682ms)
+✔ [1248/1300] Built Mathlib.Algebra.Order.Group.Abs (2.6s)
+✔ [1252/1300] Built ProofWidgets.Component.FilterDetails (687ms)
+✔ [1254/1306] Built ProofWidgets.Component.RefreshComponent (1.2s)
+✔ [1256/1306] Built ProofWidgets.Component.OfRpcMethod (822ms)
+✔ [1258/1316] Built Mathlib.Tactic.FunProp.Decl (1.4s)
+✔ [1260/1318] Built Mathlib.Tactic.FunProp.Mor (1.2s)
+✔ [1262/1320] Built Mathlib.Tactic.Find (1.1s)
+✔ [1264/1320] Built Mathlib.Tactic.InferParam (920ms)
+✔ [1266/1324] Built Mathlib.Data.Set.Prod (3.2s)
+✔ [1268/1328] Built Mathlib.Tactic.FunProp.ToBatteries (1.5s)
+✔ [1270/1328] Built Mathlib.Tactic.GuardGoalNums (535ms)
+✔ [1272/1328] Built Mathlib.Tactic.GuardHypNums (538ms)
+✔ [1274/1330] Built Mathlib.Tactic.HigherOrder (1.0s)
+✔ [1276/1334] Built Mathlib.Util.TermReduce (841ms)
+✔ [1278/1336] Built Mathlib.Tactic.Linter.HaveLetLinter (704ms)
+✔ [1280/1336] Built Mathlib.Tactic.FunProp.FunctionData (1.3s)
+✔ [1281/1338] Built Mathlib.Tactic.ClickSuggestions.Util (2.9s)
+✔ [1284/1340] Built Mathlib.Tactic.Linter.MinImports (1.2s)
+✔ [1286/1340] Built Mathlib.Tactic.Linter.PPRoundtrip (1.1s)
+✔ [1287/1340] Built Mathlib.Tactic.Linter.UpstreamableDecl (798ms)
+✔ [1288/1340] Built Mathlib.Tactic.IrreducibleDef (1.5s)
+✔ [1292/1342] Built Mathlib.Tactic.Observe (1.1s)
+✔ [1294/1342] Built Mathlib.Data.Set.Function (2.9s)
+✔ [1296/1346] Built Mathlib.Tactic.ClickSuggestions.SectionState (1.1s)
+✔ [1298/1346] Built Mathlib.Tactic.FunProp.Types (1.1s)
+✔ [1300/1348] Built Mathlib.Tactic.ClickSuggestions.Unfold (855ms)
+✔ [1302/1348] Built Mathlib.Tactic.RSuffices (607ms)
+✔ [1303/1350] Built Mathlib.Tactic.Linter (456ms)
+✔ [1304/1350] Built Mathlib.Tactic.Recover (875ms)
+✔ [1305/1350] Built Mathlib.Util.Tactic (450ms)
+✔ [1306/1350] Built Mathlib.Tactic.Rename (728ms)
+✔ [1307/1350] Built Mathlib.Tactic.ClickSuggestions.ApplyAt (1.1s)
+✔ [1310/1350] Built Mathlib.Tactic.ClickSuggestions.Apply (1.2s)
+✔ [1316/1354] Built Mathlib.Tactic.FunProp.Theorems (1.6s)
+✔ [1318/1356] Built Mathlib.Tactic.ClickSuggestions.Rewrite (1.2s)
+✔ [1320/1356] Built Mathlib.Tactic.ClickSuggestions.GRewrite (1.6s)
+✔ [1321/1356] Built Mathlib.Tactic.RenameBVar (688ms)
+✔ [1324/1358] Built Mathlib.Tactic.Says (862ms)
+✔ [1326/1360] Built Mathlib.Tactic.Set (997ms)
+✔ [1328/1362] Built Mathlib.Tactic.FunProp.Attr (898ms)
+✔ [1330/1362] Built Mathlib.Lean.Elab.Tactic.Basic (681ms)
+✔ [1332/1364] Built Mathlib.Tactic.SimpIntro (1.2s)
+✔ [1333/1364] Built Mathlib.Tactic.Substs (541ms)
+✔ [1335/1368] Built Mathlib.Algebra.Order.GroupWithZero.Basic (3.6s)
+✔ [1338/1368] Built Mathlib.Tactic.SuccessIfFailWithMsg (586ms)
+✔ [1340/1368] Built Mathlib.Tactic.ClickSuggestions.FindPremises (1.4s)
+✔ [1342/1370] Built Mathlib.Tactic.SudoSetOption (580ms)
+✔ [1343/1370] Built Mathlib.Tactic.SwapVar (557ms)
+✔ [1346/1372] Built Mathlib.Tactic.ToFun (641ms)
+✔ [1348/1374] Built Mathlib.Tactic.Setm (865ms)
+✔ [1350/1374] Built Mathlib.Tactic.ToLevel (397ms)
+✔ [1351/1382] Built Mathlib.Algebra.Order.GroupWithZero.OrderIso (820ms)
+✔ [1354/1382] Built Mathlib.Tactic.Trace (716ms)
+✔ [1356/1390] Built Mathlib.Tactic.UnsetOption (492ms)
+✔ [1358/1392] Built Mathlib.Tactic.FunProp.Core (3.4s)
+✔ [1360/1394] Built Mathlib.Tactic.Widget.SelectInsertParamsClass (580ms)
+✔ [1362/1394] Built Mathlib.Algebra.Order.Ring.Unbundled.Basic (2.2s)
+✔ [1364/1394] Built Mathlib.Tactic.WLOG (1.3s)
+✔ [1366/1402] Built Mathlib.Tactic.Variable (1.5s)
+✔ [1367/1402] Built Mathlib.Tactic.FunProp.Elab (988ms)
+✔ [1370/1402] Built Mathlib.Tactic.ClickSuggestions.TryPremises (2.2s)
+✔ [1372/1402] Built Mathlib.Util.CountHeartbeats (1.5s)
+✔ [1374/1406] Built Mathlib.Util.TransImports (577ms)
+✔ [1376/1410] Built Mathlib.Tactic.Widget.SelectPanelUtils (719ms)
+✔ [1378/1410] Built Mathlib.Util.PrintSorries (918ms)
+✔ [1379/1410] Built Mathlib.Tactic.FunProp (449ms)
+✔ [1380/1410] Built Mathlib.Util.WhatsNew (748ms)
+✔ [1381/1410] Built Mathlib.Algebra.Order.Ring.Defs (904ms)
+✔ [1385/1418] Built Mathlib.Tactic.Widget.CongrM (703ms)
+✔ [1388/1422] Built Mathlib.Tactic.ClickSuggestions (1.3s)
+✔ [1390/1424] Built Mathlib.Algebra.GroupWithZero.Nat (555ms)
+✔ [1392/1424] Built Mathlib.Algebra.Group.TypeTags.Hom (1.1s)
+✔ [1393/1428] Built Mathlib.Tactic.Widget.Calc (1.5s)
+✔ [1396/1428] Built Mathlib.Algebra.Ring.Nat (537ms)
+✔ [1397/1444] Built Mathlib.Tactic.Widget.Conv (1.0s)
+✔ [1400/1444] Built Mathlib.Data.Nat.Cast.Commute (775ms)
+✔ [1402/1450] Built Mathlib.Algebra.Order.Group.Int (632ms)
+✔ [1404/1462] Built Mathlib.Order.Bounds.Defs (607ms)
+✔ [1406/1462] Built Mathlib.Data.Nat.Cast.NeZero (575ms)
+✔ [1408/1462] Built Mathlib.Algebra.Group.Nat.Units (511ms)
+✔ [1410/1466] Built Mathlib.Tactic.Widget.LibraryRewrite (2.7s)
+✔ [1412/1466] Built Mathlib.Algebra.Group.Nat.Hom (879ms)
+✔ [1413/1466] Built Mathlib.Data.Int.Basic (763ms)
+✔ [1416/1466] Built Mathlib.Algebra.GroupWithZero.Regular (602ms)
+✔ [1418/1466] Built Mathlib.Data.Option.NAry (764ms)
+✔ [1419/1478] Built Mathlib.Algebra.Group.Int.Units (798ms)
+✔ [1422/1478] Built Mathlib.Algebra.GroupWithZero.Equiv (784ms)
+✔ [1424/1484] Built Mathlib.Tactic.Common (887ms)
+✔ [1426/1484] Built Mathlib.Algebra.Order.Monoid.Canonical.Defs (1.2s)
+✔ [1427/1484] Built Mathlib.Algebra.Ring.Int.Defs (850ms)
+✔ [1428/1484] Built Mathlib.Order.TypeTags (615ms)
+✔ [1429/1484] Built Mathlib.Algebra.Order.Group.Unbundled.Int (1.0s)
+✔ [1434/1492] Built Mathlib.Algebra.Regular.Basic (1.3s)
+✔ [1436/1492] Built Mathlib.Data.Int.Sqrt (905ms)
+✔ [1437/1492] Built Mathlib.Algebra.Divisibility.Basic (1.3s)
+✔ [1440/1500] Built Mathlib.Algebra.Group.WithOne.Defs (1.6s)
+✔ [1442/1500] Built Mathlib.Algebra.Order.Monoid.Units (1.2s)
+✔ [1443/1500] Built Mathlib.Algebra.Order.Monoid.OrderDual (869ms)
+✔ [1445/1502] Built Mathlib.Algebra.Order.Group.Nat (759ms)
+✔ [1446/1502] Built Mathlib.Algebra.Ring.Int.Units (642ms)
+✔ [1449/1502] Built Mathlib.Algebra.Order.Monoid.Unbundled.TypeTags (1.0s)
+✔ [1450/1502] Built Mathlib.Algebra.Divisibility.Hom (1.1s)
+✔ [1454/1502] Built Mathlib.Algebra.Group.Int.Even (1.5s)
+✔ [1455/1502] Built Mathlib.Algebra.Group.WithOne.Map (1.1s)
+✔ [1458/1504] Built Mathlib.Data.Int.GCD (1.7s)
+✔ [1459/1504] Built Mathlib.Algebra.Order.Sub.Unbundled.Basic (1.1s)
+✔ [1461/1504] Built Mathlib.Algebra.Order.Group.Units (805ms)
+✔ [1463/1504] Built Mathlib.Algebra.Order.Monoid.TypeTags (841ms)
+✔ [1466/1506] Built Mathlib.Data.Set.Monotone (1.1s)
+✔ [1468/1508] Built Mathlib.Data.Nat.Cast.Basic (1.2s)
+✔ [1470/1508] Built Mathlib.Algebra.Ring.Divisibility.Basic (1.4s)
+✔ [1472/1508] Built Mathlib.Algebra.Order.Sub.Basic (1.3s)
+✔ [1473/1508] Built Mathlib.Data.Set.NAry (1.6s)
+✔ [1476/1514] Built Mathlib.Order.BoundedOrder.Monotone (885ms)
+✔ [1478/1524] Built Mathlib.Algebra.GroupWithZero.WithZero (2.8s)
+✔ [1480/1524] Built Mathlib.Util.PPOptions (605ms)
+✔ [1482/1526] Built Mathlib.Data.Nat.Cast.Order.Basic (1.3s)
+✔ [1484/1532] Built Mathlib.Order.Antisymmetrization (1.9s)
+✔ [1486/1532] Built Mathlib.Order.Interval.Set.Defs (1.1s)
+✔ [1488/1534] Built Mathlib.Algebra.Ring.Parity (2.7s)
+✔ [1490/1534] Built Mathlib.Order.WellFounded (1.7s)
+✔ [1492/1536] Built Mathlib.Logic.Equiv.Set (2.4s)
+✔ [1493/1538] Built Mathlib.Util.Delaborators (2.7s)
+✔ [1496/1538] Built Mathlib.Order.SetNotation (3.3s)
+✔ [1497/1538] Built Mathlib.Order.WithBot (9.1s)
+✔ [1500/1542] Built Mathlib.Tactic.HaveI (795ms)
+✔ [1502/1542] Built Mathlib.Algebra.Order.Ring.Basic (1.5s)
+✔ [1504/1550] Built Mathlib.Algebra.Ring.Int.Parity (2.3s)
+✔ [1506/1550] Built Mathlib.Lean.Expr.Rat (513ms)
+✔ [1508/1550] Built Mathlib.Util.Qq (954ms)
+✔ [1509/1556] Built Mathlib.Order.Directed (1.7s)
+✔ [1512/1562] Built Mathlib.Order.Hom.Set (2.8s)
+✔ [1514/1566] Built Mathlib.Order.Interval.Set.Basic (4.5s)
+✔ [1516/1572] Built Mathlib.Data.Ineq (624ms)
+✔ [1518/1572] Built Mathlib.Util.SynthesizeUsing (623ms)
+✔ [1520/1574] Built Mathlib.Tactic.NormNum.Result (2.1s)
+✔ [1522/1574] Built Mathlib.Algebra.Order.Ring.Int (1.4s)
+✔ [1524/1582] Built Mathlib.Tactic.Ineq (708ms)
+✔ [1526/1582] Built Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm.Datatypes (901ms)
+✔ [1528/1586] Built Mathlib.Lean.Meta.Tactic.Rewrite (665ms)
+✔ [1530/1586] Built Mathlib.Data.Tree.Basic (813ms)
+✔ [1531/1586] Built Mathlib.Algebra.Order.Monoid.Unbundled.WithTop (3.8s)
+✔ [1534/1590] Built Mathlib.Tactic.Zify (965ms)
+✔ [1536/1598] Built Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm.SimplexAlgorithm (856ms)
+✔ [1538/1600] Built Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm.Gauss (724ms)
+✔ [1540/1600] Built Mathlib.Tactic.NormNum.Core (2.2s)
+✔ [1542/1600] Built Mathlib.Algebra.Order.Monoid.WithTop (892ms)
+✔ [1544/1604] Built Mathlib.Data.Rat.Defs (1.1s)
+✔ [1545/1604] Built Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm.PositiveVector (729ms)
+✔ [1548/1604] Built Mathlib.Algebra.Order.Nonneg.Basic (2.1s)
+✔ [1549/1610] Built Mathlib.Data.Int.Cast.Lemmas (1.0s)
+✔ [1550/1610] Built Mathlib.Algebra.Order.AddGroupWithTop (1.6s)
+✔ [1552/1610] Built Mathlib.Order.Bounds.Basic (5.1s)
+✔ [1556/1620] Built Mathlib.Data.PNat.Notation (634ms)
+✔ [1558/1626] Built Mathlib.Tactic.CancelDenoms.Core (2.9s)
+✔ [1560/1626] Built Mathlib.Algebra.Divisibility.Units (1.3s)
+✔ [1562/1626] Built Mathlib.Algebra.Ring.Rat (1.2s)
+✔ [1564/1630] Built Mathlib.Data.Nat.Find (1.0s)
+✔ [1566/1630] Built Mathlib.Data.PNat.Defs (917ms)
+✔ [1568/1630] Built Mathlib.Order.Nat (761ms)
+✔ [1569/1630] Built Mathlib.Order.Bounds.Image (2.4s)
+✔ [1571/1630] Built Mathlib.Algebra.GroupWithZero.Divisibility (1.1s)
+✔ [1574/1634] Built Mathlib.Algebra.Order.Ring.Unbundled.Rat (3.2s)
+✔ [1576/1634] Built Mathlib.Util.ElabWithoutMVars (530ms)
+✔ [1578/1634] Built Mathlib.Tactic.NormNum.Basic (5.1s)
+✔ [1580/1638] Built Mathlib.Order.Bounds.OrderIso (735ms)
+✔ [1582/1638] Built Mathlib.Data.Rat.Lemmas (1.5s)
+✔ [1584/1648] Built Mathlib.Algebra.Order.Ring.Canonical (1.3s)
+✔ [1586/1656] Built Mathlib.Data.Bool.Set (1.3s)
+✔ [1588/1658] Built Mathlib.Data.NNRat.Defs (1.9s)
+✔ [1590/1664] Built Mathlib.Control.ULift (674ms)
+✔ [1591/1664] Built Mathlib.Data.Nat.Set (1.0s)
+✔ [1594/1664] Built Mathlib.Algebra.Order.GroupWithZero.Canonical (4.9s)
+✔ [1596/1664] Built Mathlib.Tactic.NormNum.Pow (2.8s)
+✔ [1598/1678] Built Mathlib.Data.ULift (692ms)
+✔ [1600/1678] Built Mathlib.Order.ConditionallyCompleteLattice.Defs (1.2s)
+✔ [1602/1678] Built Mathlib.Order.ConditionallyCompletePartialOrder.Defs (828ms)
+✔ [1604/1678] Built Mathlib.Algebra.Field.Rat (1.2s)
+✔ [1606/1678] Built Mathlib.Order.CompleteLattice.Defs (1.8s)
+✔ [1608/1680] Built Mathlib.Tactic.SetLike (567ms)
+✔ [1610/1680] Built Mathlib.Lean.Expr.ExtraRecognizers (608ms)
+✔ [1611/1682] Built Mathlib.Algebra.Order.Field.Canonical (1.1s)
+✔ [1614/1690] Built Mathlib.Algebra.Order.Ring.Nat (1.0s)
+✔ [1616/1696] Built Mathlib.Order.ConditionallyCompletePartialOrder.Basic (1.3s)
+✔ [1618/1696] Built Mathlib.Data.Set.Pairwise.Basic (1.8s)
+✔ [1619/1696] Built Mathlib.Data.Rat.Cast.Defs (1.7s)
+✔ [1622/1696] Built Mathlib.Basic.SetLike.Basic (1.5s)
+✔ [1623/1696] Built Mathlib.Data.Set.Order (1.5s)
+✔ [1626/1702] Built Mathlib.Data.Set.Notation (865ms)
+✔ [1628/1706] Built Mathlib.Data.Nat.Cast.Order.Ring (1.1s)
+✔ [1630/1706] Built Mathlib.Data.Rat.Cast.CharZero (1.4s)
+✔ [1632/1706] Built Mathlib.Order.Interval.Set.Image (2.3s)
+✔ [1634/1706] Built Mathlib.Algebra.Order.Monoid.Basic (1.2s)
+✔ [1635/1714] Built Mathlib.Order.LatticeIntervals (2.3s)
+✔ [1636/1714] Built Mathlib.Algebra.Order.Positive.Ring (1.3s)
+✔ [1637/1714] Built Mathlib.Order.Interval.Set.LinearOrder (3.6s)
+✔ [1638/1716] Built Mathlib.Algebra.Order.Ring.Cast (1.4s)
+✔ [1639/1716] Built Mathlib.Order.Preorder.Chain (1.7s)
+✔ [1646/1716] Built Mathlib.Order.CompleteLattice.Basic (5.6s)
+✔ [1647/1716] Built Mathlib.Algebra.Order.Ring.Abs (1.9s)
+✔ [1649/1716] Built Mathlib.Tactic.Linarith.Lemmas (1.2s)
+✔ [1650/1716] Built Mathlib.Algebra.Order.Invertible (1.0s)
+✔ [1654/1722] Built Mathlib.Algebra.Order.Ring.Rat (1.1s)
+✔ [1656/1722] Built Mathlib.Algebra.Order.Ring.InjSurj (1.0s)
+✔ [1658/1722] Built Mathlib.Tactic.NormNum.Abs (1.4s)
+✔ [1660/1722] Built Mathlib.Order.Antichain (1.7s)
+✔ [1661/1722] Built Mathlib.Tactic.NormNum.Inv (2.8s)
+✔ [1663/1722] Built Mathlib.Order.CompleteLattice.Lemmas (1.7s)
+✔ [1666/1728] Built Mathlib.Order.Interval.Set.UnorderedInterval (2.3s)
+✔ [1668/1728] Built Mathlib.Tactic.Linarith.Datatypes (1.7s)
+✔ [1670/1734] Built Mathlib.Order.GaloisConnection.Basic (2.9s)
+✔ [1672/1734] Built Mathlib.Algebra.Notation (850ms)
+✔ [1674/1734] Built Mathlib.Tactic.NormNum.Eq (1.7s)
+✔ [1675/1734] Built Mathlib.Order.Interval.Set.OrderEmbedding (1.2s)
+✔ [1676/1734] Built Mathlib.Algebra.Order.Hom.Basic (904ms)
+✔ [1677/1734] Built Mathlib.Tactic.Linarith.Parsing (1.5s)
+✔ [1678/1744] Built Mathlib.Tactic.Linarith.Preprocessing (2.4s)
+✔ [1682/1744] Built Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm (1.0s)
+✔ [1685/1744] Built Mathlib.Tactic.Positivity.Core (4.8s)
+✔ [1688/1744] Built Mathlib.Algebra.Notation.Support (2.1s)
+✔ [1689/1744] Built Mathlib.Data.Int.Cast.Field (780ms)
+✔ [1690/1744] Built Mathlib.Order.Interval.Set.OrdConnected (1.7s)
+✔ [1694/1744] Built Mathlib.Data.Nat.Factorial.Basic (2.0s)
+✔ [1696/1744] Built Mathlib.Algebra.Order.Group.PosPart (3.0s)
+✔ [1698/1744] Built Mathlib.Tactic.NormNum.Ineq (2.0s)
+✔ [1700/1744] Built Mathlib.Tactic.Ring.Common (7.9s)
+✔ [1702/1744] Built Mathlib.Data.Int.CharZero (1.0s)
+✔ [1704/1744] Built Mathlib.Order.CompleteBooleanAlgebra (6.1s)
+✔ [1706/1752] Built Mathlib.Tactic.Linarith.Verification (1.9s)
+✔ [1708/1752] Built Mathlib.Data.Set.BooleanAlgebra (1.2s)
+✔ [1710/1754] Built Mathlib.Control.Functor (1.2s)
+✔ [1712/1756] Built Mathlib.Tactic.NormNum.DivMod (2.5s)
+✔ [1714/1756] Built Mathlib.Data.List.Monad (1.1s)
+✔ [1715/1766] Built Mathlib.Algebra.Order.Field.Basic (5.1s)
+✔ [1717/1766] Built Mathlib.Data.Set.Lattice.Indexed (2.3s)
+✔ [1720/1766] Built Mathlib.Data.List.Defs (2.1s)
+✔ [1722/1766] Built Batteries.Data.List.Perm (1.6s)
+✔ [1723/1768] Built Mathlib.Tactic.Ring.Basic (5.6s)
+✔ [1726/1768] Built Mathlib.Data.List.InsertIdx (1.6s)
+✔ [1727/1778] Built Mathlib.Data.List.Forall2 (2.2s)
+✔ [1730/1784] Built Mathlib.Data.List.Count (1.8s)
+✔ [1732/1786] Built Mathlib.Data.Set.List (977ms)
+✔ [1734/1818] Built Mathlib.Order.ConditionallyCompleteLattice.Basic (4.5s)
+✔ [1736/1818] Built Mathlib.Data.List.Perm.Basic (2.3s)
+✔ [1738/1820] Built Mathlib.Data.List.Basic (4.4s)
+✔ [1740/1820] Built Mathlib.Data.Finset.Attr (612ms)
+✔ [1741/1820] Built Mathlib.Tactic.Linarith.Frontend (4.1s)
+✔ [1742/1820] Built Mathlib.Data.List.Induction (1.4s)
+✔ [1745/1842] Built Mathlib.Data.List.Lattice (1.0s)
+✔ [1748/1846] Built Mathlib.Order.CompleteLatticeIntervals (2.8s)
+✔ [1750/1846] Built Mathlib.Data.List.Perm.Subperm (1.4s)
+✔ [1752/1850] Built Mathlib.Data.List.TakeDrop (3.2s)
+✔ [1754/1852] Built Mathlib.Basic.Finite.Defs (901ms)
+✔ [1756/1854] Built Mathlib.Data.List.Nodup (2.6s)
+✔ [1758/1854] Built Mathlib.Algebra.Order.Nonneg.Lattice (1.1s)
+✔ [1760/1854] Built Mathlib.Data.Multiset.Defs (1.5s)
+✔ [1761/1854] Built Mathlib.Algebra.BigOperators.Group.List.Defs (957ms)
+✔ [1762/1854] Built Mathlib.Tactic.Positivity.Basic (12s)
+✔ [1766/1860] Built Mathlib.Data.List.Infix (1.5s)
+✔ [1768/1860] Built Mathlib.Data.List.Flatten (1.1s)
+✔ [1769/1864] Built Mathlib.Data.List.Dedup (1.1s)
+✔ [1771/1864] Built Mathlib.Data.List.Perm.Lattice (1.3s)
+✔ [1774/1864] Built Mathlib.Data.List.ProdSigma (1.0s)
+✔ [1776/1866] Built Mathlib.Algebra.Order.Nonneg.Ring (1.4s)
+✔ [1778/1868] Built Mathlib.Data.Finset.Defs (1.6s)
+✔ [1780/1872] Built Mathlib.Tactic.NormNum.OfScientific (1.5s)
+✔ [1782/1872] Built Mathlib.Data.List.Lex (1.5s)
+✔ [1784/1878] Built Mathlib.Data.Multiset.ZeroCons (2.2s)
+✔ [1786/1878] Built Mathlib.Algebra.Order.Ring.NNRat (1.2s)
+✔ [1788/1880] Built Mathlib.Data.List.Rotate (1.8s)
+✔ [1789/1880] Built Mathlib.Data.Finset.Empty (1.5s)
+✔ [1790/1884] Built Mathlib.Data.Multiset.Count (1.5s)
+✔ [1794/1884] Built Mathlib.Algebra.Order.Nonneg.Field (2.3s)
+✔ [1796/1892] Built Mathlib.Algebra.BigOperators.Group.List.Basic (3.9s)
+✔ [1798/1892] Built Mathlib.Data.List.Chain (2.4s)
+✔ [1800/1898] Built Mathlib.Data.List.Enum (714ms)
+✔ [1802/1898] Built Mathlib.Data.Multiset.Basic (1.1s)
+✔ [1804/1898] Built Mathlib.Algebra.Order.Field.Rat (1.1s)
+✔ [1806/1900] Built Mathlib.Data.Multiset.AddSub (1.5s)
+✔ [1808/1908] Built Mathlib.Algebra.Group.Prod (4.2s)
+✔ [1810/1910] Built Mathlib.Data.List.Range (1.3s)
+✔ [1812/1910] Built Mathlib.Data.Nat.Choose.Basic (1.0s)
+✔ [1814/1912] Built Mathlib.Data.Multiset.Replicate (1.2s)
+✔ [1816/1912] Built Mathlib.Data.List.OffDiag (1.7s)
+✔ [1818/1922] Built Mathlib.Data.Set.Sigma (1.9s)
+✔ [1820/1928] Built Mathlib.Data.Rat.Cast.Order (3.2s)
+✔ [1822/1928] Built Mathlib.Algebra.BigOperators.Group.List.Lemmas (1.8s)
+✔ [1824/1930] Built Mathlib.Order.Hom.Bounded (2.8s)
+✔ [1826/1930] Built Mathlib.Order.Hom.Lattice (2.7s)
+✔ [1828/1930] Built Mathlib.Data.Multiset.MapFold (2.2s)
+✔ [1830/1930] Built Mathlib.Tactic.NormNum (855ms)
+✔ [1832/1930] Built Mathlib.Data.Finset.Attach (1.2s)
+✔ [1834/1934] Built Mathlib.Data.Set.Lattice.Bounded (2.2s)
+✔ [1836/1934] Built Mathlib.Algebra.Order.BigOperators.Group.List (2.1s)
+✔ [1837/1934] Built Mathlib.Data.Multiset.Filter (1.8s)
+✔ [1840/1934] Built Mathlib.Tactic.Linarith (1.0s)
+✔ [1841/1934] Built Batteries.Data.Fin.Basic (730ms)
+✔ [1842/1934] Built Mathlib.Data.List.MinMax (3.4s)
+✔ [1844/1950] Built Mathlib.Order.Hom.BoundedLattice (3.5s)
+✔ [1848/1950] Built Mathlib.Data.Finset.Erase (1.3s)
+✔ [1850/1964] Built Mathlib.Algebra.BigOperators.Group.Multiset.Defs (1.7s)
+✔ [1852/1970] Built Mathlib.Data.Finset.Filter (1.8s)
+✔ [1854/1970] Built Mathlib.Data.Int.DivMod (709ms)
+✔ [1856/1970] Built Mathlib.Data.Set.Lattice.Image (2.9s)
+✔ [1858/1976] Built Batteries.Data.Fin.Lemmas (1.3s)
+✔ [1860/1978] Built Mathlib.Data.Multiset.UnionInter (2.2s)
+✔ [1862/1986] Built Mathlib.Data.List.Sublists (1.8s)
+✔ [1864/1986] Built Mathlib.Data.List.Zip (1.5s)
+✔ [1866/1986] Built Mathlib.Data.PNat.Equiv (811ms)
+✔ [1867/1986] Built Mathlib.Data.Fintype.Defs (2.4s)
+✔ [1870/1998] Built Mathlib.Data.Multiset.Dedup (1.1s)
+✔ [1872/1998] Built Mathlib.Data.Multiset.Range (991ms)
+✔ [1874/1998] Built Mathlib.Util.AtomM.Recurse (919ms)
+✔ [1876/1998] Built Mathlib.Data.Fin.Basic (2.3s)
+✔ [1877/1998] Built Mathlib.Tactic.TryThis (767ms)
+✔ [1878/1998] Built Mathlib.Algebra.GroupWithZero.Opposite (843ms)
+✔ [1879/2004] Built Mathlib.Data.Finset.Dedup (1.1s)
+✔ [1884/2004] Built Mathlib.Data.Multiset.Fold (1.2s)
+✔ [1885/2004] Built Mathlib.Algebra.Order.Group.Multiset (1.4s)
+✔ [1887/2004] Built Mathlib.Data.PNat.Basic (1.6s)
+✔ [1889/2014] Built Mathlib.Data.Multiset.FinsetOps (1.3s)
+✔ [1892/2014] Built Mathlib.Algebra.Group.Action.Defs (2.8s)
+✔ [1893/2014] Built Mathlib.Tactic.Ring.PNat (1.3s)
+✔ [1894/2014] Built Mathlib.Algebra.Order.BigOperators.Group.Multiset (2.0s)
+✔ [1895/2014] Built Mathlib.Algebra.Order.Monoid.Multiset (855ms)
+✔ [1896/2014] Built Mathlib.Tactic.Ring.RingNF (2.4s)
+✔ [1897/2018] Built Mathlib.Data.Multiset.Sum (1.1s)
+✔ [1901/2018] Built Mathlib.Data.Fin.SuccPred (2.7s)
+✔ [1905/2018] Built Mathlib.Algebra.BigOperators.Group.Multiset.Basic (2.2s)
+✔ [1907/2024] Built Mathlib.Data.Multiset.Lattice (1.3s)
+✔ [1910/2024] Built Mathlib.Algebra.Group.Action.TypeTags (959ms)
+✔ [1912/2024] Built Mathlib.Algebra.Group.Action.Faithful (967ms)
+✔ [1914/2024] Built Mathlib.Data.Finset.Lattice.Basic (1.4s)
+✔ [1915/2024] Built Mathlib.Data.Finset.Insert (2.1s)
+✔ [1916/2024] Built Mathlib.Data.Fin.Rev (998ms)
+✔ [1917/2024] Built Mathlib.Tactic.Ring (1.0s)
+✔ [1918/2024] Built Mathlib.Algebra.Group.Action.Opposite (1.6s)
+✔ [1921/2024] Built Mathlib.Data.Fin.Embedding (1.1s)
+✔ [1926/2034] Built Mathlib.Logic.Function.CompTypeclasses (558ms)
+✔ [1928/2034] Built Mathlib.Algebra.Group.Action.Pretransitive (989ms)
+✔ [1929/2034] Built Mathlib.Algebra.Group.Action.Units (1.4s)
+✔ [1930/2034] Built Mathlib.Data.Multiset.Bind (1.7s)
+✔ [1931/2034] Built Mathlib.Algebra.Regular.SMul (1.4s)
+✔ [1932/2034] Built Mathlib.Data.Finset.Lattice.Lemmas (1.3s)
+✔ [1933/2034] Built Mathlib.Data.Finset.SDiff (1.5s)
+✔ [1940/2034] Built Mathlib.Data.Finset.Range (1.3s)
+✔ [1942/2034] Built Mathlib.Algebra.Ring.Equiv (3.7s)
+✔ [1943/2034] Built Mathlib.Data.Finset.Disjoint (1.4s)
+✔ [1945/2034] Built Mathlib.Algebra.Group.Hom.CompTypeclasses (885ms)
+✔ [1948/2040] Built Mathlib.Algebra.GroupWithZero.Action.Defs (1.0s)
+✔ [1949/2040] Built Mathlib.Algebra.Group.Action.Hom (1.2s)
+✔ [1950/2042] Built Mathlib.Order.Fin.Basic (2.0s)
+✔ [1954/2046] Built Mathlib.Algebra.Group.Action.Basic (1.7s)
+✔ [1956/2046] Built Mathlib.Data.Multiset.Powerset (1.7s)
+✔ [1957/2046] Built Mathlib.Algebra.Ring.CompTypeclasses (1.2s)
+✔ [1958/2046] Built Mathlib.Algebra.GroupWithZero.Action.Units (1.2s)
+✔ [1960/2046] Built Mathlib.Algebra.Module.Defs (1.8s)
+✔ [1964/2046] Built Mathlib.Algebra.Group.Equiv.TypeTags (2.4s)
+✔ [1966/2046] Built Mathlib.Algebra.Group.Action.Prod (1.8s)
+✔ [1967/2050] Built Mathlib.Data.Finset.Basic (2.8s)
+✔ [1969/2052] Built Mathlib.Data.Finset.Image (3.1s)
+✔ [1972/2052] Built Mathlib.Algebra.GroupWithZero.Action.End (1.0s)
+✔ [1974/2052] Built Mathlib.Algebra.GroupWithZero.Prod (1.1s)
+✔ [1975/2052] Built Mathlib.Algebra.Group.Hom.End (1.1s)
+✔ [1976/2052] Built Mathlib.Algebra.Module.NatInt (2.1s)
+✔ [1977/2052] Built Mathlib.Data.Finset.BooleanAlgebra (1.8s)
+✔ [1979/2052] Built Mathlib.Data.Finset.Fold (1.7s)
+✔ [1981/2052] Built Mathlib.Data.Fin.Tuple.Basic (3.6s)
+✔ [1986/2052] Built Mathlib.Data.Fintype.OfMap (1.2s)
+✔ [1988/2054] Built Mathlib.Algebra.Ring.Action.Basic (1.0s)
+✔ [1990/2054] Built Mathlib.Data.Finset.SymmDiff (1.3s)
+✔ [1991/2054] Built Mathlib.Algebra.Group.End (3.9s)
+✔ [1992/2058] Built Mathlib.Algebra.Module.RingHom (1.2s)
+✔ [1995/2058] Built Mathlib.Algebra.Module.End (1.4s)
+✔ [1996/2064] Built Mathlib.Data.List.OfFn (1.2s)
+✔ [1999/2064] Built Mathlib.Data.List.FinRange (1.4s)
+✔ [2002/2064] Built Mathlib.Algebra.Ring.Opposite (3.4s)
+✔ [2003/2064] Built Mathlib.Algebra.Group.Pi.Hom (1.6s)
+✔ [2005/2064] Built Mathlib.Data.Set.Piecewise (1.5s)
+✔ [2006/2064] Built Mathlib.Data.Finset.Card (5.6s)
+✔ [2008/2064] Built Mathlib.Data.Finset.Union (2.8s)
+✔ [2011/2066] Built Mathlib.Data.Fintype.Sets (1.9s)
+✔ [2014/2066] Built Mathlib.Algebra.GroupWithZero.Action.Hom (1.2s)
+✔ [2015/2070] Built Mathlib.Algebra.Group.Action.End (1.8s)
+✔ [2016/2070] Built Mathlib.Data.Finset.Sum (1.8s)
+✔ [2017/2070] Built Mathlib.Data.Finset.Option (1.5s)
+✔ [2020/2074] Built Mathlib.Data.Finset.Prod (2.2s)
+✔ [2024/2074] Built Mathlib.Data.Fintype.Basic (2.0s)
+✔ [2026/2074] Built Mathlib.Algebra.Group.Pi.Lemmas (3.6s)
+✔ [2027/2074] Built Mathlib.Algebra.Group.Action.Pi (1.2s)
+✔ [2030/2078] Built Mathlib.Algebra.GroupWithZero.Pi (766ms)
+✔ [2032/2078] Built Mathlib.Algebra.GroupWithZero.Action.Basic (1.2s)
+✔ [2033/2086] Built Mathlib.Data.Fintype.Card (1.5s)
+✔ [2035/2086] Built Mathlib.Order.CompleteLattice.Finset (2.6s)
+✔ [2036/2086] Built Mathlib.Algebra.BigOperators.Group.Finset.Defs (5.1s)
+✔ [2040/2086] Built Mathlib.Algebra.GroupWithZero.Action.Pi (1.5s)
+✔ [2042/2088] Built Mathlib.GroupTheory.GroupAction.DomAct.Basic (2.4s)
+✔ [2044/2088] Built Mathlib.Algebra.Regular.Opposite (779ms)
+✔ [2046/2088] Built Mathlib.Algebra.GroupWithZero.Action.Opposite (916ms)
+✔ [2047/2094] Built Mathlib.GroupTheory.GroupAction.Hom (10s)
+✔ [2050/2094] Built Mathlib.Algebra.Ring.Pi (2.7s)
+✔ [2052/2100] Built Mathlib.Data.Finset.Lattice.Fold (6.2s)
+✔ [2054/2100] Built Mathlib.Algebra.Module.Opposite (892ms)
+✔ [2056/2100] Built Mathlib.Algebra.Module.Hom (1.8s)
+✔ [2057/2100] Built Mathlib.Data.Finset.Density (3.7s)
+✔ [2060/2102] Built Mathlib.Algebra.GroupWithZero.Action.Prod (1.2s)
+✔ [2062/2110] Built Mathlib.Data.Finset.Sigma (1.8s)
+✔ [2064/2110] Built Mathlib.Algebra.Module.Prod (800ms)
+✔ [2066/2112] Built Mathlib.Algebra.Module.Torsion.Free (1.6s)
+✔ [2068/2124] Built Mathlib.Algebra.Group.Center (5.6s)
+✔ [2070/2124] Built Mathlib.Algebra.Group.Support (1.1s)
+✔ [2072/2124] Built Mathlib.Algebra.Group.Subsemigroup.Defs (2.1s)
+✔ [2074/2124] Built Mathlib.Algebra.Group.Commute.Hom (707ms)
+✔ [2076/2138] Built Mathlib.Algebra.Group.Conj (2.1s)
+✔ [2078/2146] Built Mathlib.Algebra.Group.Subsemigroup.Basic (1.7s)
+✔ [2080/2150] Built Mathlib.Algebra.Group.Submonoid.Defs (2.3s)
+✔ [2082/2150] Built Mathlib.GroupTheory.Subsemigroup.Center (821ms)
+✔ [2083/2150] Built Mathlib.Algebra.Module.LinearMap.Defs (6.9s)
+✔ [2084/2150] Built Mathlib.Algebra.BigOperators.Group.Finset.Basic (9.1s)
+✔ [2087/2160] Built Mathlib.Tactic.ApplyFun (1.4s)
+✔ [2090/2160] Built Mathlib.Algebra.Group.Submonoid.MulAction (1.2s)
+✔ [2091/2160] Built Mathlib.Algebra.Group.Pointwise.Set.Scalar (1.9s)
+✔ [2092/2160] Built Mathlib.Algebra.Group.Submonoid.Basic (2.4s)
+✔ [2093/2160] Built Mathlib.Algebra.Module.Pi (1.6s)
+✔ [2097/2160] Built Mathlib.Algebra.Group.Subgroup.Defs (3.9s)
+✔ [2100/2160] Built Mathlib.Algebra.Group.Pointwise.Set.Basic (8.8s)
+✔ [2102/2160] Built Mathlib.Algebra.BigOperators.Group.Finset.Sigma (1.5s)
+✔ [2103/2162] Built Mathlib.Algebra.Algebra.Defs (2.2s)
+✔ [2104/2162] Built Mathlib.Logic.Function.Const (1.3s)
+✔ [2107/2164] Built Mathlib.Algebra.Group.Submonoid.DistribMulAction (1.0s)
+✔ [2110/2164] Built Mathlib.Data.Finset.NoncommProd (2.8s)
+✔ [2111/2164] Built Mathlib.Algebra.Module.Torsion.Pi (1.1s)
+✔ [2113/2164] Built Mathlib.Order.Setoid.Basic (1.8s)
+✔ [2115/2168] Built Mathlib.Algebra.Module.Equiv.Defs (7.2s)
+✔ [2118/2168] Built Mathlib.Algebra.FreeMonoid.Basic (2.8s)
+✔ [2119/2168] Built Mathlib.Algebra.Group.Idempotent (921ms)
+✔ [2120/2168] Built Mathlib.GroupTheory.GroupAction.Defs (3.3s)
+✔ [2122/2178] Built Mathlib.Algebra.Group.Submonoid.BigOperators (1.8s)
+✔ [2126/2178] Built Mathlib.Algebra.Module.Equiv.Opposite (1.2s)
+✔ [2128/2186] Built Mathlib.Algebra.Module.LinearMap.Basic (1.9s)
+✔ [2130/2186] Built Mathlib.Algebra.Group.Subsemigroup.MulOpposite (1.6s)
+✔ [2132/2190] Built Mathlib.Algebra.Order.BigOperators.Group.Finset (4.9s)
+✔ [2134/2190] Built Mathlib.Data.List.Duplicate (990ms)
+✔ [2136/2196] Built Mathlib.Algebra.Group.PUnit (757ms)
+✔ [2138/2196] Built Mathlib.Algebra.Ring.PUnit (1.1s)
+✔ [2140/2196] Built Mathlib.Algebra.Group.Submonoid.MulOpposite (2.3s)
+✔ [2142/2204] Built Mathlib.Algebra.Group.Submonoid.Operations (8.1s)
+✔ [2144/2204] Built Mathlib.Data.List.Sort (3.3s)
+✔ [2145/2206] Built Mathlib.Algebra.Module.LinearMap.End (3.4s)
+✔ [2148/2206] Built Mathlib.Algebra.Module.PUnit (1.0s)
+✔ [2150/2206] Built Mathlib.Tactic.Positivity.Finset (3.7s)
+✔ [2151/2206] Built Mathlib.Algebra.Group.ULift (1.6s)
+✔ [2153/2206] Built Mathlib.Data.List.NodupEquivFin (1.5s)
+✔ [2156/2206] Built Mathlib.Order.Hom.CompleteLattice (2.9s)
+✔ [2157/2210] Built Mathlib.Algebra.Ring.CharZero (1.3s)
+✔ [2158/2210] Built Mathlib.GroupTheory.Submonoid.Center (2.3s)
+✔ [2159/2214] Built Mathlib.Tactic.Positivity (909ms)
+✔ [2164/2214] Built Mathlib.Algebra.GroupWithZero.ULift (827ms)
+✔ [2166/2216] Built Mathlib.Algebra.Ring.ULift (2.0s)
+✔ [2168/2216] Built Mathlib.Data.Fintype.EquivFin (1.6s)
+✔ [2170/2220] Built Mathlib.Algebra.Group.Subgroup.Lattice (5.2s)
+✔ [2172/2220] Built Mathlib.RingTheory.NonUnitalSubsemiring.Defs (2.2s)
+✔ [2174/2220] Built Mathlib.Algebra.Ring.Action.Subobjects (1.3s)
+✔ [2175/2222] Built Mathlib.Algebra.Module.ULift (1.8s)
+✔ [2178/2222] Built Mathlib.GroupTheory.Subsemigroup.Centralizer (934ms)
+⚠ [2179/2224] Built ACZ.UpperArithmetic (4.1s)
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Algebra.Order.Ring.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ACZ/UpperArithmetic.lean:78:0: 'ACZ.large_deficit_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2180/2224] Ran ACZ.UpperArithmetic:irArts
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Algebra.Order.Ring.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [2182/2226] Built Mathlib.RingTheory.NonUnitalSubring.Defs (2.1s)
+✔ [2184/2226] Built Mathlib.Algebra.Ring.Subsemiring.Defs (2.6s)
+✔ [2185/2228] Built Mathlib.Algebra.Group.Submonoid.Membership (4.5s)
+✔ [2188/2230] Built Mathlib.Algebra.Group.Subsemigroup.Membership (1.9s)
+✔ [2190/2230] Built Mathlib.GroupTheory.Submonoid.Centralizer (1.5s)
+✔ [2191/2230] Built Mathlib.Algebra.Group.Subgroup.Map (4.7s)
+✔ [2194/2238] Built Mathlib.Algebra.Module.Equiv.Basic (8.4s)
+✔ [2196/2238] Built Mathlib.Algebra.GroupWithZero.Center (696ms)
+✔ [2198/2242] Built Mathlib.Algebra.Ring.Center (1.0s)
+✔ [2200/2242] Built Mathlib.Algebra.Ring.Centralizer (885ms)
+✔ [2202/2258] Built Mathlib.Data.Nat.Cast.Prod (808ms)
+✔ [2204/2258] Built Mathlib.Data.Int.Cast.Prod (946ms)
+✔ [2206/2258] Built Mathlib.Algebra.Ring.Submonoid.Basic (1.1s)
+✔ [2208/2264] Built Mathlib.Algebra.Ring.Subring.Defs (2.5s)
+✔ [2210/2266] Built Mathlib.Algebra.Ring.Hom.InjSurj (815ms)
+✔ [2212/2274] Built Mathlib.Data.Set.Finite.Basic (2.7s)
+✔ [2214/2274] Built Mathlib.Logic.Small.Defs (1.1s)
+✔ [2216/2294] Built Mathlib.Algebra.Group.Subsemigroup.Operations (4.7s)
+✔ [2218/2294] Built Mathlib.Algebra.Group.TransferInstance (1.9s)
+✔ [2220/2294] Built Mathlib.Algebra.Ring.Prod (2.8s)
+✔ [2222/2296] Built Mathlib.Algebra.NoZeroSMulDivisors.Defs (1.1s)
+✔ [2223/2296] Built Mathlib.Algebra.Group.Irreducible.Defs (959ms)
+✔ [2225/2296] Built Mathlib.Data.Set.Finite.Range (1.9s)
+✔ [2228/2298] Built Mathlib.Algebra.Group.Action.TransferInstance (1.5s)
+✔ [2230/2298] Built Mathlib.Algebra.GroupWithZero.Action.Regular (986ms)
+✔ [2232/2298] Built Mathlib.Algebra.Group.Subgroup.Ker (5.9s)
+✔ [2233/2298] Built Mathlib.Algebra.Prime.Defs (1.1s)
+✔ [2235/2300] Built Mathlib.Algebra.Group.Irreducible.Lemmas (1.1s)
+✔ [2238/2300] Built Mathlib.Algebra.GroupWithZero.Action.TransferInstance (1.2s)
+✔ [2240/2300] Built Mathlib.Algebra.Group.Pointwise.Set.Lattice (1.8s)
+✔ [2242/2302] Built Mathlib.Algebra.Group.Shrink (1.7s)
+✔ [2244/2310] Built Mathlib.Algebra.Group.Subgroup.MulOpposite (1.9s)
+✔ [2246/2312] Built Mathlib.Basic.Countable.Defs (937ms)
+✔ [2248/2312] Built Mathlib.RingTheory.NonUnitalSubsemiring.Basic (2.9s)
+✔ [2250/2314] Built Mathlib.Algebra.Prime.Lemmas (1.6s)
+✔ [2252/2314] Built Mathlib.Data.Nat.Bits (1.0s)
+✔ [2254/2314] Built Mathlib.Algebra.Module.TransferInstance (1.4s)
+✔ [2256/2316] Built Mathlib.Data.Nat.Pairing (1.1s)
+✔ [2258/2320] Built Mathlib.Algebra.Group.Subgroup.ZPowers.Basic (1.6s)
+✔ [2259/2322] Built Mathlib.Algebra.Module.Shrink (1.4s)
+✔ [2261/2322] Built Mathlib.Algebra.GroupWithZero.Associated (2.6s)
+✔ [2264/2322] Built Mathlib.Algebra.Group.Action.Pointwise.Set.Basic (3.3s)
+✔ [2266/2322] Built Mathlib.Order.Prod.Lex.Basic (3.1s)
+✔ [2267/2322] Built Mathlib.Logic.Equiv.Nat (1.1s)
+✔ [2270/2326] Built Mathlib.Algebra.Ring.Subsemiring.Basic (4.7s)
+✔ [2272/2328] Built Mathlib.Logic.Embedding.Set (1.6s)
+✔ [2274/2328] Built Mathlib.Order.Sigma.Lex (810ms)
+✔ [2276/2330] Built Mathlib.Data.Nat.Order.Lemmas (887ms)
+✔ [2278/2342] Built Mathlib.Order.RelIso.Set (1.1s)
+✔ [2280/2342] Built Mathlib.Logic.Encodable.Basic (1.9s)
+✔ [2282/2348] Built Mathlib.Algebra.GroupWithZero.NonZeroDivisors (2.4s)
+✔ [2284/2348] Built Mathlib.Algebra.Group.Subgroup.Basic (9.1s)
+✔ [2286/2350] Built Mathlib.Data.Finset.Lattice.Union (1.2s)
+✔ [2288/2350] Built Mathlib.Data.Set.Lattice.Disjoint (993ms)
+✔ [2289/2350] Built Mathlib.Data.Fintype.Option (1.2s)
+✔ [2290/2350] Built Mathlib.Basic.Denumerable (1.6s)
+✔ [2293/2354] Built Mathlib.Algebra.Group.Subgroup.MulOppositeLemmas (1.5s)
+✔ [2296/2354] Built Mathlib.Data.Finset.Max (3.5s)
+✔ [2298/2354] Built Mathlib.Order.ConditionallyCompletePartialOrder.Indexed (1.7s)
+✔ [2300/2362] Built Mathlib.Algebra.Group.Embedding (872ms)
+✔ [2302/2366] Built Mathlib.GroupTheory.Subgroup.Center (1.8s)
+✔ [2304/2366] Built Mathlib.Data.Set.Pairwise.Lattice (1.6s)
+✔ [2306/2366] Built Mathlib.Logic.Function.DependsOn (1.1s)
+✔ [2307/2386] Built Mathlib.Data.Multiset.Pi (1.3s)
+✔ [2310/2386] Built Mathlib.RingTheory.NonUnitalSubring.Basic (3.5s)
+✔ [2311/2386] Built Mathlib.Order.Interval.Set.WithBotTop (2.0s)
+✔ [2313/2386] Built Mathlib.Algebra.Group.Subgroup.Actions (1.4s)
+✔ [2316/2394] Built Mathlib.Data.Finset.Powerset (1.9s)
+✔ [2318/2394] Built Mathlib.Data.Finset.Pi (1.8s)
+✔ [2319/2394] Built Mathlib.Order.ConditionallyCompleteLattice.Indexed (4.5s)
+✔ [2322/2394] Built Mathlib.Order.Hom.WithTopBot (3.0s)
+✔ [2324/2394] Built Mathlib.Algebra.Group.Commutator (616ms)
+✔ [2326/2402] Built Mathlib.Order.Minimal (3.4s)
+✔ [2328/2406] Built Mathlib.Data.Set.Finite.Powerset (1.1s)
+✔ [2330/2406] Built Mathlib.Data.Finset.Preimage (1.9s)
+✔ [2332/2408] Built Mathlib.Order.Preorder.Finite (1.0s)
+✔ [2334/2408] Built Mathlib.Order.Cover (4.8s)
+✔ [2336/2408] Built Mathlib.GroupTheory.Subgroup.Centralizer (2.5s)
+✔ [2338/2408] Built Mathlib.Algebra.GroupWithZero.Pointwise.Set.Basic (1.2s)
+✔ [2340/2410] Built Mathlib.Algebra.Order.Group.Action (1.1s)
+✔ [2341/2412] Built Mathlib.GroupTheory.GroupAction.SubMulAction (5.6s)
+✔ [2344/2414] Built Mathlib.Control.Monad.Basic (717ms)
+✔ [2346/2424] Built Mathlib.Algebra.Ring.Subring.Basic (6.0s)
+✔ [2348/2424] Built Mathlib.GroupTheory.GroupAction.ConjAct (2.2s)
+✔ [2350/2424] Built Mathlib.Algebra.GroupWithZero.Action.Pointwise.Set (1.8s)
+✔ [2352/2424] Built Mathlib.Data.Set.Finite.Lattice (3.5s)
+✔ [2354/2426] Built Mathlib.Dynamics.FixedPoints.Defs (655ms)
+✔ [2356/2428] Built Mathlib.Order.Iterate (1.2s)
+✔ [2358/2430] Built Mathlib.Order.ScottContinuity (1.8s)
+✔ [2360/2430] Built Mathlib.Algebra.Module.Submodule.Defs (2.7s)
+✔ [2362/2432] Built Mathlib.Basic.Finite.Set (1.1s)
+✔ [2364/2436] Built Mathlib.Data.Part (2.4s)
+✔ [2365/2436] Built Mathlib.Order.Interval.Finset.Defs (5.3s)
+✔ [2367/2436] Built Mathlib.Data.Finset.Order (766ms)
+✔ [2370/2438] Built Mathlib.Data.Set.Lattice.Order (1.0s)
+✔ [2372/2438] Built Mathlib.Order.ConditionallyCompleteLattice.Finset (3.1s)
+✔ [2373/2438] Built Mathlib.Algebra.Module.Submodule.Basic (1.3s)
+✔ [2375/2438] Built Mathlib.Algebra.Module.Submodule.LinearMap (2.1s)
+✔ [2378/2444] Built Mathlib.Order.Part (932ms)
+✔ [2380/2444] Built Mathlib.Algebra.Module.Submodule.Lattice (2.4s)
+✔ [2382/2444] Built Mathlib.Order.ModularLattice (3.2s)
+✔ [2384/2448] Built Mathlib.Order.Interval.Set.OrderIso (1.6s)
+✔ [2386/2448] Built Mathlib.Order.Closure (1.0s)
+✔ [2387/2448] Built Mathlib.Order.SuccPred.Basic (4.0s)
+✔ [2388/2448] Built Mathlib.Data.Finset.Lattice.Prod (2.1s)
+✔ [2389/2456] Built Mathlib.Order.OmegaCompletePartialOrder (3.5s)
+✔ [2394/2462] Built Mathlib.Order.Interval.Finset.Basic (4.5s)
+✔ [2395/2462] Built Mathlib.Order.CompleteLattice.Chain (994ms)
+✔ [2396/2462] Built Mathlib.Tactic.FinCases (1.3s)
+✔ [2398/2462] Built Mathlib.LinearAlgebra.Span.Defs (3.5s)
+✔ [2402/2468] Built Mathlib.Algebra.Module.Submodule.RestrictScalars (2.0s)
+✔ [2404/2468] Built Mathlib.Order.BourbakiWitt (1.4s)
+✔ [2405/2468] Built Mathlib.Algebra.Module.Torsion.Field (909ms)
+✔ [2406/2476] Built Mathlib.Algebra.Module.Submodule.Map (5.2s)
+✔ [2410/2476] Built Mathlib.Order.Interval.Multiset (1.5s)
+✔ [2412/2476] Built Mathlib.Order.Zorn (1.7s)
+✔ [2413/2476] Built Mathlib.Order.SupClosed (4.7s)
+✔ [2416/2484] Built Mathlib.Order.SupIndep (3.5s)
+✔ [2418/2486] Built Mathlib.Order.Atoms (6.7s)
+✔ [2420/2494] Built Mathlib.Algebra.Module.Submodule.Ker (2.8s)
+✔ [2422/2498] Built Mathlib.GroupTheory.Congruence.Defs (4.4s)
+✔ [2424/2498] Built Mathlib.Algebra.Ring.Aut (1.5s)
+✔ [2425/2498] Built Mathlib.Tactic.Abel (4.5s)
+✔ [2426/2498] Built Mathlib.Order.Interval.Finset.Nat (2.3s)
+✔ [2430/2498] Built Mathlib.Data.Fintype.Pi (1.7s)
+✔ [2432/2498] Built Mathlib.Data.Fintype.Prod (1.5s)
+✔ [2434/2504] Built Mathlib.Algebra.Module.Submodule.EqLocus (1.3s)
+✔ [2436/2504] Built Mathlib.Algebra.Group.Pointwise.Set.ListOfFn (1.2s)
+✔ [2438/2504] Built Mathlib.Algebra.Ring.Action.Group (1.5s)
+✔ [2439/2504] Built Mathlib.Algebra.Module.Submodule.Range (2.9s)
+✔ [2442/2512] Built Mathlib.Order.Lattice.Nat (1.0s)
+✔ [2444/2512] Built Mathlib.GroupTheory.Congruence.Hom (2.2s)
+✔ [2446/2512] Built Mathlib.Basic.Finite.Prod (1.7s)
+✔ [2448/2516] Built Mathlib.Data.Finset.Piecewise (1.3s)
+✔ [2450/2516] Built Mathlib.Algebra.Algebra.Basic (3.7s)
+✔ [2451/2516] Built Mathlib.Algebra.BigOperators.Group.Finset.Lemmas (1.3s)
+✔ [2452/2516] Built Mathlib.Order.OrderIsoNat (1.8s)
+✔ [2456/2516] Built Mathlib.Algebra.Notation.Indicator (2.1s)
+✔ [2458/2516] Built Mathlib.Algebra.FiniteSupport.Defs (1.2s)
+✔ [2459/2516] Built Mathlib.Algebra.Module.Submodule.Equiv (2.8s)
+✔ [2461/2522] Built Mathlib.Algebra.Group.Pointwise.Set.Finite (1.0s)
+✔ [2463/2522] Built Mathlib.Data.Finset.NAry (2.2s)
+✔ [2466/2522] Built Mathlib.Order.WellQuasiOrder (1.6s)
+✔ [2467/2522] Built Mathlib.Algebra.Notation.FiniteSupport (1.3s)
+✔ [2468/2526] Built Mathlib.Algebra.BigOperators.GroupWithZero.Finset (1.5s)
+✔ [2470/2526] Built Mathlib.Order.CompactlyGenerated.Basic (3.4s)
+✔ [2472/2526] Built Mathlib.Algebra.BigOperators.Group.Finset.Piecewise (4.0s)
+✔ [2476/2526] Built Mathlib.Algebra.Algebra.Hom (3.6s)
+✔ [2478/2528] Built Mathlib.Algebra.Group.Indicator (2.3s)
+✔ [2480/2528] Built Mathlib.Algebra.GroupWithZero.Indicator (1.2s)
+✔ [2482/2528] Built Mathlib.Algebra.Module.Basic (1.6s)
+✔ [2484/2528] Built Mathlib.Order.WellFoundedSet (3.3s)
+✔ [2485/2528] Built Mathlib.Algebra.BigOperators.Pi (3.1s)
+✔ [2486/2528] Built Mathlib.Algebra.Group.Pointwise.Set.BigOperators (2.4s)
+✔ [2490/2532] Built Mathlib.Algebra.BigOperators.Group.Finset.Pi (1.5s)
+✔ [2492/2532] Built Mathlib.Algebra.Order.Group.Indicator (2.1s)
+✔ [2493/2536] Built Mathlib.LinearAlgebra.BilinearMap (8.2s)
+✔ [2496/2540] Built Mathlib.Algebra.BigOperators.Ring.List (1.1s)
+✔ [2498/2540] Built Mathlib.Algebra.Group.Pointwise.Finset.Basic (9.1s)
+✔ [2500/2540] Built Mathlib.Data.Multiset.Antidiagonal (1.1s)
+✔ [2502/2548] Built Mathlib.Algebra.Algebra.NonUnitalHom (4.3s)
+✔ [2504/2548] Built Mathlib.Algebra.Algebra.Equiv (6.1s)
+✔ [2506/2548] Built Mathlib.Algebra.Group.Submonoid.Pointwise (2.0s)
+✔ [2508/2548] Built Mathlib.Data.Multiset.Sections (1.1s)
+✔ [2509/2548] Built Mathlib.Data.Fintype.Powerset (972ms)
+✔ [2511/2562] Built Mathlib.Algebra.FiniteSupport.Basic (1.0s)
+✔ [2514/2562] Built Mathlib.Algebra.Order.Hom.GroupNorm (1.1s)
+✔ [2516/2562] Built Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset (1.7s)
+✔ [2518/2562] Built Mathlib.Algebra.Order.BigOperators.GroupWithZero.List (1.2s)
+✔ [2519/2562] Built Mathlib.Algebra.GroupWithZero.Submonoid.Pointwise (1.5s)
+✔ [2520/2562] Built Mathlib.Algebra.BigOperators.Ring.Multiset (1.3s)
+✔ [2524/2578] Built Mathlib.Algebra.Algebra.Opposite (2.8s)
+✔ [2526/2584] Built Mathlib.Algebra.Order.Hom.RingNorm (917ms)
+✔ [2528/2584] Built Mathlib.Algebra.Order.BigOperators.Ring.List (974ms)
+✔ [2529/2596] Built Mathlib.Algebra.Order.BigOperators.GroupWithZero.Multiset (1.0s)
+✔ [2532/2596] Built Mathlib.Data.List.Find (1.0s)
+✔ [2534/2600] Built Mathlib.Algebra.BigOperators.Group.Finset.Preimage (1.4s)
+✔ [2536/2600] Built Mathlib.Data.Rat.BigOperators (1.3s)
+✔ [2537/2600] Built Mathlib.Algebra.Group.Subgroup.Pointwise (3.0s)
+✔ [2540/2608] Built Mathlib.Algebra.BigOperators.Ring.Finset (2.8s)
+✔ [2542/2608] Built Mathlib.Algebra.Order.BigOperators.Ring.Multiset (1.5s)
+✔ [2544/2608] Built Mathlib.Algebra.Order.AbsoluteValue.Basic (2.4s)
+✔ [2546/2612] Built Mathlib.Algebra.Ring.NonZeroDivisors (1.2s)
+✔ [2548/2612] Built Mathlib.Data.Multiset.Find (1.5s)
+✔ [2550/2612] Built Mathlib.Algebra.GroupWithZero.Subgroup (1.6s)
+✔ [2552/2612] Built Mathlib.Algebra.Ring.Submonoid.Pointwise (1.8s)
+✔ [2554/2614] Built Mathlib.GroupTheory.GroupAction.SubMulAction.Pointwise (1.0s)
+✔ [2556/2628] Built Mathlib.Data.Set.UnionLift (1.5s)
+✔ [2558/2636] Built Mathlib.Algebra.Order.Kleene (2.7s)
+✔ [2560/2636] Built Mathlib.GroupTheory.Congruence.Opposite (1.2s)
+✔ [2562/2638] Built Mathlib.Algebra.Order.BigOperators.Ring.Finset (3.0s)
+✔ [2564/2638] Built Mathlib.Data.Finsupp.Defs (3.2s)
+✔ [2566/2642] Built Mathlib.Algebra.Module.Submodule.Pointwise (3.3s)
+✔ [2568/2642] Built Mathlib.GroupTheory.Congruence.Basic (2.5s)
+✔ [2569/2644] Built Mathlib.Data.Set.Semiring (2.4s)
+✔ [2572/2644] Built Mathlib.RingTheory.Congruence.Defs (3.1s)
+✔ [2574/2644] Built Mathlib.Algebra.BigOperators.Option (1.2s)
+✔ [2576/2646] Built Mathlib.Data.Finsupp.Single (2.1s)
+✔ [2578/2646] Built Mathlib.Data.Fintype.Sum (1.7s)
+✔ [2579/2648] Built Mathlib.Data.Fintype.Sigma (1.9s)
+✔ [2582/2660] Built Mathlib.Data.Finsupp.Indicator (2.0s)
+✔ [2584/2660] Built Mathlib.Control.Applicative (1.4s)
+✔ [2586/2660] Built Mathlib.RingTheory.Congruence.Basic (3.1s)
+✔ [2588/2666] Built Mathlib.LinearAlgebra.Span.Basic (4.7s)
+✔ [2590/2666] Built Mathlib.Control.Traversable.Basic (1.2s)
+✔ [2591/2666] Built Mathlib.RingTheory.Congruence.Opposite (1.5s)
+✔ [2594/2666] Built Mathlib.Data.Vector.Defs (1.8s)
+✔ [2596/2674] Built Mathlib.Algebra.Group.Finsupp (3.9s)
+✔ [2598/2674] Built Mathlib.Algebra.Module.Submodule.Bilinear (2.8s)
+✔ [2599/2674] Built Mathlib.Data.Finsupp.SMulWithZero (1.6s)
+✔ [2602/2674] Built Mathlib.RingTheory.TwoSidedIdeal.Basic (2.9s)
+✔ [2604/2680] Built Mathlib.Data.Vector.Basic (3.3s)
+✔ [2605/2682] Built Mathlib.Data.Finsupp.Ext (1.7s)
+✔ [2607/2682] Built Mathlib.Data.Finset.Fin (1.3s)
+✔ [2610/2682] Built Mathlib.RingTheory.TwoSidedIdeal.Lattice (1.0s)
+✔ [2611/2690] Built Mathlib.Algebra.BigOperators.Finprod (12s)
+✔ [2614/2694] Built Mathlib.Order.Interval.Set.Fin (3.2s)
+✔ [2616/2694] Built Mathlib.Data.Fin.VecNotation (3.3s)
+✔ [2617/2694] Built Mathlib.RingTheory.TwoSidedIdeal.Kernel (1.8s)
+✔ [2618/2694] Built Mathlib.RingTheory.SimpleRing.Defs (1.4s)
+✔ [2621/2694] Built Mathlib.Data.Sym.Basic (2.9s)
+✔ [2624/2696] Built Mathlib.LinearAlgebra.TensorProduct.Defs (5.1s)
+✔ [2626/2696] Built Mathlib.Algebra.Algebra.NonUnitalSubalgebra (9.7s)
+✔ [2628/2702] Built Mathlib.Logic.Small.Basic (915ms)
+✔ [2629/2702] Built Mathlib.Algebra.BigOperators.GroupWithZero.Action (1.8s)
+✔ [2630/2702] Built Mathlib.Algebra.Group.Fin.Basic (1.6s)
+✔ [2633/2702] Built Mathlib.Logic.Equiv.Fin.Basic (2.2s)
+✔ [2635/2702] Built Mathlib.Algebra.BigOperators.Finsupp.Basic (5.2s)
+✔ [2638/2704] Built Mathlib.Data.Fintype.Vector (2.1s)
+✔ [2640/2704] Built Mathlib.RingTheory.SimpleRing.Basic (2.4s)
+✔ [2642/2704] Built Mathlib.Order.Interval.Finset.Fin (3.5s)
+✔ [2644/2704] Built Mathlib.Algebra.Algebra.Prod (2.6s)
+✔ [2646/2704] Built Mathlib.Logic.Equiv.Fin.Rotate (1.1s)
+✔ [2647/2706] Built Mathlib.Data.Fintype.BigOperators (2.3s)
+✔ [2650/2706] Built Mathlib.Data.Fintype.Fin (1.8s)
+✔ [2652/2706] Built Mathlib.Algebra.Group.Graph (3.7s)
+✔ [2654/2706] Built Mathlib.LinearAlgebra.TensorProduct.Basic (4.0s)
+✔ [2656/2706] Built Mathlib.Data.Finsupp.Fintype (1.3s)
+✔ [2658/2708] Built Mathlib.Algebra.Algebra.Tower (2.9s)
+✔ [2660/2714] Built Mathlib.Data.Finsupp.Basic (7.1s)
+✔ [2662/2716] Built Mathlib.Algebra.Algebra.Subalgebra.Basic (8.5s)
+✔ [2663/2716] Built Mathlib.Data.Finsupp.Option (2.3s)
+✔ [2666/2716] Built Mathlib.LinearAlgebra.Prod (6.2s)
+✔ [2668/2730] Built Mathlib.Algebra.Order.Ring.WithTop (4.8s)
+✔ [2670/2730] Built Mathlib.Algebra.Order.Sub.WithTop (856ms)
+✔ [2672/2738] Built Mathlib.Data.Finsupp.SMul (1.7s)
+✔ [2674/2738] Built Mathlib.Data.ENat.Defs (640ms)
+✔ [2676/2738] Built Mathlib.Order.SuccPred.WithBot (1.4s)
+✔ [2678/2738] Built Mathlib.Data.ENat.Basic (1.6s)
+✔ [2680/2738] Built Mathlib.Order.SuccPred.Archimedean (2.2s)
+✔ [2682/2738] Built Mathlib.Algebra.Group.ModEq (1.6s)
+✔ [2684/2738] Built Mathlib.LinearAlgebra.TensorProduct.Map (8.7s)
+✔ [2686/2744] Built Mathlib.Algebra.BigOperators.Fin (10s)
+✔ [2688/2744] Built Mathlib.LinearAlgebra.Finsupp.SumProd (1.4s)
+✔ [2690/2748] Built Mathlib.Data.Nat.GCD.Basic (1.5s)
+✔ [2692/2748] Built Mathlib.Data.ENat.Monoid (1.9s)
+✔ [2694/2748] Built Mathlib.Basic.Countable.Small (839ms)
+✔ [2696/2754] Built Mathlib.Data.Nat.ModEq (2.0s)
+✔ [2698/2754] Built Mathlib.Basic.UnivLE (787ms)
+✔ [2700/2756] Built Mathlib.Algebra.Algebra.Bilinear (3.2s)
+✔ [2702/2756] Built Mathlib.LinearAlgebra.Finsupp.Defs (3.9s)
+✔ [2704/2756] Built Mathlib.Basic.Countable.Basic (1.2s)
+✔ [2706/2760] Built Mathlib.Order.SuccPred.Limit (4.7s)
+✔ [2708/2764] Built Mathlib.Logic.Small.Set (1.2s)
+✔ [2710/2766] Built Mathlib.Logic.Equiv.List (1.4s)
+✔ [2712/2768] Built Mathlib.Data.ZMod.Defs (1.7s)
+✔ [2714/2768] Built Mathlib.Algebra.Order.Hom.Monoid (4.6s)
+✔ [2716/2768] Built Mathlib.Data.Set.Countable (1.8s)
+✔ [2718/2768] Built Mathlib.Algebra.Order.SuccPred (2.3s)
+✔ [2720/2790] Built Mathlib.Order.SuccPred.CompleteLinearOrder (2.4s)
+✔ [2722/2792] Built Mathlib.LinearAlgebra.Finsupp.LSum (3.4s)
+✔ [2724/2792] Built Mathlib.SetTheory.Cardinal.Defs (1.3s)
+✔ [2726/2792] Built Mathlib.Order.Sum.Order (3.8s)
+✔ [2728/2798] Built Mathlib.Order.UpperLower.Basic (3.7s)
+✔ [2730/2798] Built Mathlib.Order.SuccPred.Nat (1.3s)
+✔ [2732/2798] Built Mathlib.Algebra.Order.Hom.MonoidWithZero (2.0s)
+✔ [2734/2804] Built Mathlib.Order.Hom.Order (1.3s)
+✔ [2736/2810] Built Mathlib.Algebra.Group.Submonoid.Finite (1.1s)
+✔ [2738/2812] Built Mathlib.Order.SuccPred.ENat (1.2s)
+✔ [2740/2812] Built Mathlib.LinearAlgebra.Finsupp.Supported (1.8s)
+✔ [2742/2812] Built Mathlib.Order.Hom.Lex (2.0s)
+✔ [2744/2812] Built Mathlib.Algebra.Order.Hom.Ring (2.0s)
+✔ [2746/2812] Built Mathlib.Algebra.Quotient (1.1s)
+✔ [2748/2812] Built Mathlib.Order.FixedPoints (1.7s)
+✔ [2750/2812] Built Mathlib.Data.ENat.Pow (1.3s)
+✔ [2752/2818] Built Mathlib.Algebra.Field.IsField (1.4s)
+✔ [2754/2818] Built Mathlib.Algebra.Module.Submodule.Finsupp (1.7s)
+✔ [2756/2822] Built Mathlib.SetTheory.Cardinal.SchroederBernstein (1.5s)
+✔ [2758/2830] Built Mathlib.GroupTheory.Coset.Defs (2.4s)
+✔ [2760/2830] Built Mathlib.Order.Interval.Set.SuccPred (1.8s)
+✔ [2761/2830] Built Mathlib.Order.InitialSeg (2.7s)
+✔ [2762/2836] Built Mathlib.LinearAlgebra.Finsupp.LinearCombination (3.4s)
+✔ [2766/2836] Built Mathlib.Data.Fintype.Order (1.9s)
+✔ [2767/2836] Built Mathlib.Data.Fintype.Pigeonhole (1.2s)
+✔ [2768/2836] Built Mathlib.Algebra.Order.Interval.Set.Monoid (1.1s)
+✔ [2769/2836] Built Mathlib.Order.Interval.Finset.SuccPred (1.8s)
+✔ [2770/2836] Built Mathlib.SetTheory.Cardinal.Order (2.6s)
+✔ [2776/2836] Built Mathlib.GroupTheory.Coset.Basic (4.9s)
+✔ [2777/2836] Built Mathlib.GroupTheory.QuotientGroup.Defs (4.9s)
+✔ [2778/2836] Built Mathlib.Algebra.Algebra.Operations (6.2s)
+✔ [2779/2836] Built Mathlib.Order.PartialSups (2.4s)
+✔ [2784/2838] Built Mathlib.Algebra.Order.Interval.Finset.Basic (1.7s)
+✔ [2786/2838] Built Mathlib.LinearAlgebra.Basis.Defs (4.6s)
+✔ [2788/2848] Built Mathlib.LinearAlgebra.LinearIndependent.Defs (4.9s)
+✔ [2790/2848] Built Mathlib.Order.SuccPred.LinearLocallyFinite (2.3s)
+✔ [2792/2848] Built Mathlib.Algebra.Order.Interval.Finset.SuccPred (2.1s)
+✔ [2794/2848] Built Mathlib.Data.List.NatAntidiagonal (1.2s)
+✔ [2795/2848] Built Mathlib.Algebra.Order.Antidiag.Prod (2.9s)
+✔ [2798/2854] Built Mathlib.Order.Disjointed (2.2s)
+✔ [2800/2854] Built Mathlib.SetTheory.Cardinal.Basic (3.6s)
+✔ [2802/2864] Built Mathlib.Data.Multiset.NatAntidiagonal (1.4s)
+✔ [2804/2864] Built Mathlib.RingTheory.Ideal.Defs (1.6s)
+✔ [2805/2864] Built Mathlib.Algebra.Order.BigOperators.Group.LocallyFinite (2.4s)
+✔ [2808/2868] Built Mathlib.Algebra.GroupWithZero.Idempotent (827ms)
+✔ [2810/2868] Built Mathlib.LinearAlgebra.LinearIndependent.Basic (4.7s)
+✔ [2811/2868] Built Mathlib.Algebra.Algebra.Subalgebra.Lattice (6.0s)
+✔ [2812/2868] Built Mathlib.SetTheory.Cardinal.ENat (2.3s)
+✔ [2816/2876] Built Mathlib.Data.Finset.NatAntidiagonal (1.7s)
+✔ [2818/2876] Built Mathlib.GroupTheory.QuotientGroup.Basic (6.4s)
+✔ [2819/2876] Built Mathlib.RingTheory.Ideal.Lattice (1.3s)
+✔ [2822/2876] Built Mathlib.Algebra.Ring.Idempotent (1.1s)
+✔ [2823/2878] Built Mathlib.SetTheory.Cardinal.ToNat (1.5s)
+✔ [2825/2878] Built Mathlib.LinearAlgebra.Quotient.Defs (2.3s)
+✔ [2826/2882] Built Mathlib.LinearAlgebra.Basis.Basic (2.2s)
+✔ [2829/2882] Built Mathlib.Algebra.BigOperators.NatAntidiagonal (1.4s)
+✔ [2832/2882] Built Mathlib.Algebra.Group.Fin.Tuple (1.4s)
+✔ [2833/2882] Built Mathlib.Algebra.BigOperators.Intervals (3.7s)
+✔ [2834/2882] Built Mathlib.RingTheory.Ideal.Prime (2.1s)
+✔ [2835/2882] Built Mathlib.Algebra.Module.Submodule.IterateMapComap (1.5s)
+✔ [2838/2884] Built Mathlib.RingTheory.Ideal.Span (2.2s)
+✔ [2842/2884] Built Mathlib.SetTheory.Cardinal.Finite (2.1s)
+✔ [2843/2884] Built Mathlib.RingTheory.Ideal.Quotient.Defs (2.4s)
+✔ [2844/2884] Built Mathlib.Algebra.Order.SuccPred.PartialSups (1.6s)
+✔ [2845/2884] Built Mathlib.LinearAlgebra.FreeModule.Basic (1.9s)
+✔ [2850/2884] Built Mathlib.LinearAlgebra.Basis.Submodule (2.4s)
+✔ [2852/2888] Built Mathlib.RingTheory.Ideal.Maximal (1.8s)
+✔ [2854/2888] Built Mathlib.Data.Nat.Choose.Sum (2.1s)
+✔ [2856/2892] Built Mathlib.Algebra.Module.Congruence.Defs (2.3s)
+✔ [2858/2896] Built Mathlib.Order.Cofinal (1.2s)
+✔ [2859/2904] Built Mathlib.LinearAlgebra.Basis.Prod (1.8s)
+✔ [2862/2908] Built Mathlib.RingTheory.Ideal.Basic (2.4s)
+✔ [2863/2908] Built Mathlib.LinearAlgebra.Pi (5.1s)
+✔ [2866/2908] Built Mathlib.Order.DirSupClosed (1.9s)
+✔ [2868/2908] Built Mathlib.Order.OrdContinuous (1.7s)
+✔ [2870/2910] Built Mathlib.Order.SuccPred.InitialSeg (1.6s)
+✔ [2872/2912] Built Mathlib.Order.Shrink (1.4s)
+✔ [2874/2928] Built Mathlib.SetTheory.Cardinal.Cofinality.Basic (1.9s)
+✔ [2876/2936] Built Mathlib.Data.Set.Card (5.9s)
+✔ [2878/2940] Built Mathlib.Order.IsNormal (2.4s)
+✔ [2880/2940] Built Mathlib.Logic.Small.List (1.3s)
+✔ [2882/2940] Built Mathlib.LinearAlgebra.Finsupp.Pi (3.1s)
+✔ [2884/2942] Built Mathlib.Data.Nat.Log (1.9s)
+✔ [2886/2942] Built Mathlib.LinearAlgebra.Quotient.Card (1.2s)
+✔ [2888/2954] Built Mathlib.SetTheory.Cardinal.NatCard (1.7s)
+✔ [2890/2954] Built Mathlib.LinearAlgebra.Quotient.Basic (3.8s)
+✔ [2892/2954] Built Mathlib.LinearAlgebra.Dimension.Basic (2.5s)
+✔ [2894/2956] Built Mathlib.Algebra.Algebra.Pi (2.5s)
+✔ [2896/2960] Built Mathlib.Algebra.Group.Subgroup.Finite (2.3s)
+✔ [2898/2960] Built Mathlib.LinearAlgebra.Isomorphisms (2.3s)
+✔ [2900/2960] Built Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic (1.2s)
+✔ [2902/2964] Built Mathlib.LinearAlgebra.Dimension.Subsingleton (1.3s)
+✔ [2903/2964] Built Mathlib.LinearAlgebra.Dimension.Finrank (1.2s)
+✔ [2906/2968] Built Mathlib.Algebra.Module.BigOperators (1.3s)
+✔ [2908/2974] Built Mathlib.GroupTheory.QuotientGroup.Finite (1.4s)
+✔ [2910/2974] Built Mathlib.SetTheory.Ordinal.Basic (4.6s)
+✔ [2912/2974] Built Mathlib.Data.List.Pi (1.0s)
+✔ [2914/2980] Built Mathlib.SetTheory.Ordinal.Univ (1.7s)
+✔ [2915/2980] Built Mathlib.RingTheory.Ideal.Quotient.Basic (2.9s)
+✔ [2918/2984] Built Mathlib.GroupTheory.Commutator.Basic (6.8s)
+✔ [2920/2986] Built Mathlib.Data.DFinsupp.Defs (3.8s)
+✔ [2922/2986] Built Mathlib.Data.Fintype.Quotient (1.2s)
+✔ [2924/2986] Built Mathlib.Data.DFinsupp.Ext (1.2s)
+✔ [2925/2986] Built Mathlib.Data.Fin.Tuple.Reflection (2.2s)
+✔ [2926/2998] Built Mathlib.SetTheory.Ordinal.Arithmetic (3.5s)
+✔ [2930/2998] Built Mathlib.GroupTheory.FreeGroup.Basic (6.8s)
+✔ [2931/2998] Built Mathlib.Data.DFinsupp.Module (1.7s)
+✔ [2932/3000] Built Mathlib.SetTheory.Ordinal.Family (1.5s)
+✔ [2936/3000] Built Mathlib.GroupTheory.Abelianization.Defs (5.8s)
+✔ [2938/3000] Built Mathlib.Tactic.Algebra.Lemmas (1.8s)
+✔ [2940/3000] Built Mathlib.LinearAlgebra.Dual.Defs (3.4s)
+✔ [2941/3000] Built Mathlib.Data.Finsupp.ToDFinsupp (1.9s)
+✔ [2942/3000] Built Mathlib.Algebra.MonoidAlgebra.Defs (11s)
+✔ [2943/3000] Built Mathlib.LinearAlgebra.Finsupp.Span (2.1s)
+✔ [2945/3000] Built Mathlib.Data.DFinsupp.Sigma (1.7s)
+✔ [2950/3004] Built Mathlib.Data.DFinsupp.BigOperators (4.9s)
+✔ [2951/3012] Built Mathlib.SetTheory.Cardinal.Cofinality.Enum (1.9s)
+✔ [2952/3012] Built Mathlib.SetTheory.Ordinal.Enum (1.8s)
+✔ [2955/3012] Built Mathlib.SetTheory.Ordinal.Exponential (2.2s)
+✔ [2958/3012] Built Mathlib.Algebra.MonoidAlgebra.Lift (1.7s)
+✔ [2959/3012] Built Mathlib.GroupTheory.FreeAbelianGroup (3.5s)
+✔ [2962/3012] Built Mathlib.Tactic.Algebra.Basic (4.8s)
+✔ [2964/3012] Built Mathlib.Order.Sublattice (2.9s)
+✔ [2966/3012] Built Mathlib.Data.DFinsupp.Submonoid (1.6s)
+✔ [2968/3014] Built Mathlib.LinearAlgebra.GeneralLinearGroup.Basic (1.7s)
+✔ [2970/3024] Built Mathlib.Algebra.FreeAbelianGroup.Finsupp (1.3s)
+✔ [2972/3024] Built Mathlib.SetTheory.Ordinal.FixedPoint (1.8s)
+✔ [2974/3026] Built Mathlib.Algebra.Module.Submodule.Invariant (1.8s)
+✔ [2976/3028] Built Mathlib.Algebra.Order.Group.Basic (1.7s)
+✔ [2978/3028] Built Mathlib.Algebra.Order.Group.Action.Synonym (1.2s)
+✔ [2980/3036] Built Mathlib.Algebra.Order.GroupWithZero.Synonym (853ms)
+✔ [2982/3036] Built Mathlib.Data.Set.Finite.Lemmas (1.4s)
+✔ [2984/3040] Built Mathlib.SetTheory.Ordinal.Principal (2.0s)
+✔ [2986/3040] Built Mathlib.Tactic.Module (12s)
+✔ [2988/3040] Built Mathlib.Algebra.MonoidAlgebra.MapDomain (8.5s)
+✔ [2989/3040] Built Mathlib.Algebra.Order.GroupWithZero.Action.Synonym (1.5s)
+✔ [2992/3042] Built Mathlib.Tactic.Algebraize (2.6s)
+✔ [2994/3042] Built Mathlib.Tactic.ModuleNF (1.6s)
+✔ [2996/3042] Built Mathlib.LinearAlgebra.Projection (6.3s)
+✔ [2998/3046] Built Mathlib.SetTheory.Cardinal.Aleph (4.6s)
+✔ [3000/3046] Built Mathlib.Algebra.Order.SuccPred.WithBot (1.5s)
+✔ [3002/3046] Built Mathlib.GroupTheory.Finiteness (7.8s)
+✔ [3003/3052] Built Mathlib.Algebra.Order.Module.Defs (5.2s)
+✔ [3006/3052] Built Mathlib.Algebra.Exact.Basic (7.5s)
+✔ [3007/3052] Built Mathlib.SetTheory.Cardinal.Arithmetic (3.3s)
+✔ [3009/3054] Built Mathlib.Algebra.MonoidAlgebra.Module (6.8s)
+✔ [3012/3058] Built Mathlib.Order.ConditionallyCompleteLattice.WithTop (4.0s)
+✔ [3013/3058] Built Mathlib.RingTheory.Finiteness.Defs (2.7s)
+✔ [3014/3060] Built Mathlib.Algebra.Order.Nonneg.Module (2.3s)
+✔ [3018/3060] Built Mathlib.Data.Fintype.Lattice (2.1s)
+✔ [3020/3060] Built Mathlib.SetTheory.Cardinal.Ordinal (2.3s)
+✔ [3022/3060] Built Mathlib.Basic.Rel (5.2s)
+✔ [3024/3062] Built Mathlib.SetTheory.Cardinal.Cofinality.Ordinal (3.4s)
+✔ [3026/3066] Built Mathlib.LinearAlgebra.LinearIndependent.Lemmas (8.4s)
+✔ [3028/3066] Built Mathlib.RingTheory.Coprime.Basic (2.5s)
+✔ [3030/3066] Built Mathlib.Data.ENat.Lattice (2.5s)
+✔ [3031/3068] Built Mathlib.SetTheory.Ordinal.FundamentalSequence (1.0s)
+✔ [3034/3078] Built Mathlib.RingTheory.Finiteness.Basic (4.4s)
+✔ [3036/3078] Built Mathlib.Tactic.Order.CollectFacts (2.7s)
+✔ [3038/3078] Built Mathlib.RingTheory.Multiplicity (4.3s)
+✔ [3040/3078] Built Mathlib.RingTheory.Coprime.Lemmas (2.7s)
+✔ [3041/3078] Built Mathlib.SetTheory.Cardinal.Regular (2.6s)
+✔ [3043/3088] Built Mathlib.RingTheory.Finiteness.Finsupp (2.6s)
+✔ [3046/3088] Built Mathlib.Tactic.Order.ToInt (2.4s)
+✔ [3048/3088] Built Mathlib.Order.RelSeries (5.7s)
+✔ [3050/3106] Built Mathlib.LinearAlgebra.DFinsupp (5.8s)
+✔ [3052/3106] Built Mathlib.Tactic.Order.Graph.Basic (947ms)
+✔ [3054/3106] Built Mathlib.Tactic.Order.Preprocessing (1.4s)
+✔ [3056/3110] Built Mathlib.SetTheory.Cardinal.Pigeonhole (1.3s)
+✔ [3058/3112] Built Mathlib.Tactic.Order.Graph.Tarjan (1.0s)
+✔ [3060/3112] Built Mathlib.Order.Filter.Defs (3.2s)
+✔ [3062/3114] Built Mathlib.LinearAlgebra.Finsupp.VectorSpace (2.6s)
+✔ [3064/3114] Built Mathlib.Order.Interval.Set.Disjoint (3.0s)
+✔ [3066/3120] Built Mathlib.LinearAlgebra.Basis.Cardinality (2.1s)
+✔ [3068/3124] Built Mathlib.Algebra.EuclideanDomain.Defs (1.8s)
+✔ [3070/3126] Built Mathlib.Algebra.Order.Monoid.Associated (1.1s)
+✔ [3072/3126] Built Mathlib.Algebra.Ring.Associated (1.2s)
+✔ [3073/3126] Built Mathlib.Order.KrullDimension (4.6s)
+✔ [3076/3126] Built Mathlib.Tactic.Order (2.1s)
+✔ [3078/3126] Built Mathlib.Algebra.EuclideanDomain.Field (1.1s)
+✔ [3080/3140] Built Mathlib.LinearAlgebra.StdBasis (2.5s)
+✔ [3082/3140] Built Mathlib.Order.Filter.Basic (3.2s)
+✔ [3084/3140] Built Mathlib.RingTheory.Ideal.Nonunits (1.3s)
+✔ [3086/3140] Built Mathlib.Algebra.EuclideanDomain.Basic (1.8s)
+✔ [3088/3142] Built Mathlib.Algebra.GroupWithZero.Submonoid.Primal (1.2s)
+✔ [3090/3142] Built Mathlib.Order.Filter.AtTopBot.Defs (1.8s)
+✔ [3091/3148] Built Mathlib.RingTheory.Finiteness.Cardinality (2.4s)
+✔ [3094/3148] Built Mathlib.RingTheory.UniqueFactorizationDomain.Defs (2.4s)
+✔ [3095/3160] Built Mathlib.Order.Filter.Map (3.5s)
+✔ [3098/3160] Built Mathlib.Algebra.BigOperators.RingEquiv (1.6s)
+✔ [3100/3160] Built Mathlib.Order.Filter.AtTopBot.Disjoint (1.3s)
+✔ [3102/3160] Built Mathlib.GroupTheory.DedekindFinite (1.1s)
+✔ [3103/3160] Built Mathlib.RingTheory.OrzechProperty (1.9s)
+✔ [3105/3162] Built Mathlib.Algebra.GCDMonoid.Basic (6.3s)
+✔ [3108/3170] Built Mathlib.Order.Filter.Tendsto (1.6s)
+✔ [3110/3170] Built Mathlib.Order.Filter.Bases.Basic (2.6s)
+✔ [3111/3170] Built Mathlib.RingTheory.Ideal.Operations (7.3s)
+✔ [3114/3170] Built Mathlib.LinearAlgebra.Matrix.Defs (2.9s)
+✔ [3115/3170] Built Mathlib.Algebra.GCDMonoid.Nat (1.7s)
+✔ [3118/3170] Built Mathlib.RingTheory.AlgebraTower (2.7s)
+✔ [3119/3170] Built Mathlib.Algebra.GCDMonoid.Multiset (1.4s)
+✔ [3122/3176] Built Mathlib.Order.Filter.AtTopBot.Tendsto (1.4s)
+✔ [3124/3176] Built Mathlib.Algebra.Order.Group.Finset (1.5s)
+✔ [3126/3176] Built Mathlib.Order.Preorder.Finsupp (1.4s)
+✔ [3128/3184] Built Mathlib.RingTheory.UniqueFactorizationDomain.Ideal (1.6s)
+✔ [3130/3194] Built Mathlib.Algebra.GCDMonoid.Finset (1.5s)
+✔ [3132/3194] Built Mathlib.Data.Matrix.Diagonal (1.8s)
+✔ [3134/3196] Built Mathlib.Data.Finsupp.Multiset (2.0s)
+✔ [3136/3196] Built Mathlib.Order.Filter.AtTopBot.Basic (3.1s)
+✔ [3138/3204] Built Mathlib.SetTheory.Cardinal.Finsupp (2.2s)
+✔ [3140/3208] Built Mathlib.Algebra.DirectSum.Basic (4.4s)
+✔ [3142/3208] Built Mathlib.RingTheory.Noetherian.Defs (2.6s)
+✔ [3143/3208] Built Mathlib.Algebra.Field.Opposite (2.2s)
+✔ [3145/3210] Built Mathlib.RingTheory.Ideal.Maps (6.0s)
+✔ [3148/3210] Built Mathlib.Tactic.ContinuousFunctionalCalculus (826ms)
+✔ [3149/3214] Built Mathlib.Data.Matrix.Mul (6.2s)
+✔ [3152/3222] Built Mathlib.Algebra.Star.Basic (3.5s)
+✔ [3154/3222] Built Mathlib.RingTheory.Noetherian.UniqueFactorizationDomain (1.5s)
+✔ [3156/3222] Built Mathlib.RingTheory.Ideal.Prod (2.2s)
+✔ [3157/3222] Built Mathlib.Algebra.Module.Rat (1.6s)
+✔ [3159/3222] Built Mathlib.Algebra.Module.LinearMap.Star (1.4s)
+✔ [3162/3222] Built Mathlib.Algebra.Star.Rat (1.3s)
+✔ [3163/3224] Built Mathlib.LinearAlgebra.TensorProduct.Associator (9.3s)
+✔ [3166/3224] Built Mathlib.Algebra.DirectSum.Module (5.3s)
+✔ [3168/3228] Built Mathlib.Algebra.Star.StarRingHom (2.8s)
+✔ [3170/3228] Built Mathlib.RingTheory.PrincipalIdealDomain (2.7s)
+✔ [3172/3228] Built Mathlib.Algebra.EuclideanDomain.Int (798ms)
+✔ [3173/3228] Built Mathlib.Algebra.DirectSum.Finsupp (1.3s)
+✔ [3174/3228] Built Mathlib.RingTheory.Noetherian.Basic (3.3s)
+✔ [3178/3232] Built Mathlib.Algebra.Star.SelfAdjoint (3.4s)
+✔ [3180/3232] Built Mathlib.Algebra.Group.Subgroup.Finsupp (1.6s)
+✔ [3181/3236] Built Mathlib.RingTheory.Noetherian.Orzech (1.5s)
+✔ [3184/3238] Built Mathlib.Algebra.Star.BigOperators (1.5s)
+✔ [3186/3238] Built Mathlib.Data.Nat.Prime.Defs (2.2s)
+✔ [3187/3238] Built Mathlib.Algebra.Star.Module (3.5s)
+✔ [3189/3238] Built Mathlib.Algebra.Group.Subgroup.ZPowers.Lemmas (2.1s)
+✔ [3192/3240] Built Mathlib.Data.Matrix.Basic (10s)
+✔ [3194/3240] Built Mathlib.Data.Int.ModEq (1.9s)
+✔ [3196/3242] Built Mathlib.Algebra.GroupWithZero.Units.Fintype (1.7s)
+✔ [3198/3242] Built Mathlib.Algebra.CharP.Defs (1.9s)
+✔ [3200/3254] Built Mathlib.LinearAlgebra.InvariantBasisNumber (3.4s)
+✔ [3202/3254] Built Mathlib.Algebra.Star.StarAlgHom (7.5s)
+✔ [3204/3254] Built Mathlib.Data.Nat.Prime.Basic (1.6s)
+✔ [3205/3254] Built Mathlib.Algebra.CharP.Two (2.1s)
+✔ [3208/3256] Built Mathlib.Algebra.CharP.Basic (1.0s)
+✔ [3209/3256] Built Mathlib.Data.List.Permutation (1.9s)
+✔ [3211/3256] Built Mathlib.Data.Matrix.Basis (3.6s)
+✔ [3214/3266] Built Mathlib.Dynamics.FixedPoints.Basic (1.4s)
+✔ [3215/3266] Built Mathlib.Data.Fintype.List (1.4s)
+✔ [3216/3266] Built Mathlib.LinearAlgebra.Dimension.StrongRankCondition (3.4s)
+✔ [3220/3266] Built Mathlib.Logic.Equiv.Sigma (1.1s)
+✔ [3222/3270] Built Mathlib.LinearAlgebra.Matrix.ConjTranspose (2.9s)
+✔ [3224/3270] Built Mathlib.LinearAlgebra.Matrix.StdBasis (1.9s)
+✔ [3226/3270] Built Mathlib.Data.Matrix.Composition (2.6s)
+✔ [3228/3274] Built Mathlib.GroupTheory.Coset.Card (3.6s)
+✔ [3230/3280] Built Mathlib.Basic.Finite.Sigma (936ms)
+✔ [3232/3290] Built Mathlib.Data.Nat.Prime.Pow (1.1s)
+✔ [3234/3290] Built Mathlib.LinearAlgebra.TensorProduct.Tower (16s)
+✔ [3235/3294] Built Mathlib.LinearAlgebra.FreeModule.Finite.Basic (1.4s)
+✔ [3238/3294] Built Mathlib.Data.List.Prime (1.6s)
+✔ [3240/3294] Built Mathlib.Data.Nat.Prime.Infinite (1.5s)
+✔ [3242/3294] Built Mathlib.Algebra.IsPrimePow (1.5s)
+✔ [3243/3294] Built Mathlib.Data.Matrix.Block (3.4s)
+✔ [3245/3296] Built Mathlib.Data.List.Cycle (4.1s)
+✔ [3248/3296] Built Mathlib.Order.Interval.Set.Infinite (1.4s)
+✔ [3250/3296] Built Mathlib.LinearAlgebra.TensorProduct.Lift (1.7s)
+✔ [3252/3296] Built Mathlib.GroupTheory.GroupAction.Basic (4.3s)
+✔ [3254/3304] Built Mathlib.Data.Nat.Factors (1.7s)
+✔ [3256/3304] Built Mathlib.Data.Fintype.Perm (1.7s)
+✔ [3258/3304] Built Mathlib.Algebra.Group.TypeTags.Finite (1.1s)
+✔ [3260/3318] Built Mathlib.LinearAlgebra.Dimension.Free (2.8s)
+✔ [3262/3326] Built Mathlib.LinearAlgebra.DirectSum.TensorProduct (4.0s)
+✔ [3264/3326] Built Mathlib.Data.Nat.PrimeFin (1.3s)
+✔ [3266/3326] Built Mathlib.Data.Sym.Sym2.Init (792ms)
+✔ [3267/3328] Built Mathlib.Dynamics.PeriodicPts.Defs (1.0s)
+✔ [3270/3328] Built Mathlib.Order.PiLex (1.7s)
+✔ [3271/3328] Built Mathlib.Algebra.Group.Pointwise.Finset.Scalar (2.7s)
+✔ [3274/3328] Built Mathlib.Data.Multiset.Sort (1.3s)
+✔ [3276/3332] Built Mathlib.GroupTheory.Perm.Basic (1.2s)
+✔ [3278/3332] Built Mathlib.LinearAlgebra.DirectSum.Finsupp (3.4s)
+✔ [3279/3332] Built Mathlib.Dynamics.PeriodicPts.Lemmas (1.0s)
+✔ [3282/3332] Built Mathlib.Basic.Finite.Sum (979ms)
+✔ [3284/3338] Built Mathlib.GroupTheory.GroupAction.Quotient (3.8s)
+✔ [3286/3340] Built Mathlib.Order.Fin.Tuple (1.9s)
+✔ [3288/3340] Built Mathlib.Data.Sym.Sym2 (5.0s)
+✔ [3290/3340] Built Mathlib.Data.Fintype.Inv (1.2s)
+✔ [3292/3348] Built Mathlib.Data.Finset.Sort (3.1s)
+✔ [3294/3348] Built Mathlib.GroupTheory.Perm.Support (2.2s)
+✔ [3295/3348] Built Mathlib.NumberTheory.Divisors (7.4s)
+✔ [3298/3348] Built Mathlib.LinearAlgebra.TensorProduct.Basis (3.2s)
+✔ [3300/3350] Built Mathlib.Data.Fin.Tuple.NatAntidiagonal (2.3s)
+✔ [3302/3352] Built Mathlib.Logic.Equiv.Fintype (1.0s)
+✔ [3304/3352] Built Mathlib.Data.Int.Order.Units (1.1s)
+✔ [3306/3352] Built Mathlib.Data.List.Sym (2.4s)
+✔ [3308/3356] Built Mathlib.Data.List.Iterate (872ms)
+✔ [3310/3360] Built Mathlib.Data.Set.Pairwise.List (1.2s)
+✔ [3312/3360] Built Mathlib.GroupTheory.Perm.List (2.1s)
+✔ [3314/3364] Built Mathlib.Data.Nat.GCD.BigOperators (1.6s)
+✔ [3316/3368] Built Mathlib.Combinatorics.Enumerative.Composition (4.0s)
+✔ [3318/3370] Built Mathlib.Data.Multiset.Sym (1.7s)
+✔ [3320/3370] Built Mathlib.GroupTheory.Perm.Sign (2.8s)
+✔ [3322/3370] Built Mathlib.LinearAlgebra.Dimension.Constructions (4.1s)
+✔ [3324/3374] Built Mathlib.Tactic.Group (1.3s)
+✔ [3326/3374] Built Mathlib.Algebra.Group.Action.FunLike (847ms)
+✔ [3328/3386] Built Mathlib.Data.Finset.Sym (1.6s)
+✔ [3330/3386] Built Mathlib.GroupTheory.Perm.Option (1.2s)
+✔ [3332/3386] Built Mathlib.Tactic.NormNum.GCD (2.3s)
+✔ [3333/3394] Built Mathlib.GroupTheory.Index (8.5s)
+✔ [3336/3394] Built Mathlib.Algebra.BigOperators.Group.Finset.Powerset (1.4s)
+✔ [3338/3398] Built Mathlib.Algebra.GroupWithZero.Action.FunLike (979ms)
+✔ [3340/3400] Built Mathlib.LinearAlgebra.Dimension.Finite (2.1s)
+✔ [3342/3406] Built Mathlib.Algebra.Module.FunLike (1.3s)
+✔ [3344/3406] Built Mathlib.Algebra.Order.Antidiag.Pi (2.5s)
+✔ [3346/3406] Built Mathlib.LinearAlgebra.Matrix.RowCol (2.2s)
+✔ [3348/3406] Built Mathlib.Algebra.Algebra.Subalgebra.Tower (1.8s)
+✔ [3350/3408] Built Mathlib.Algebra.Module.Projective (1.0s)
+⚠ [3352/3408] Built ACZ.AffineBits (2.3s)
+warning: ACZ/AffineBits.lean: imports `Mathlib.LinearAlgebra.Dimension.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/AffineBits.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/AffineBits.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ACZ/AffineBits.lean:165:0: 'ACZ.dot_bitVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/AffineBits.lean:166:0: 'ACZ.cross_direction_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/AffineBits.lean:167:0: 'ACZ.cross_affine_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3353/3408] Built Mathlib.LinearAlgebra.Basis.Fin (1.9s)
+⚠ [3354/3408] Ran ACZ.AffineBits:irArts
+warning: ACZ/AffineBits.lean: imports `Mathlib.LinearAlgebra.Dimension.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/AffineBits.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/AffineBits.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3355/3408] Built Mathlib.LinearAlgebra.Basis.SMul (2.1s)
+✔ [3356/3408] Built Mathlib.Algebra.Order.Antidiag.Finsupp (1.7s)
+✔ [3360/3412] Built Mathlib.GroupTheory.GroupAction.Ring (846ms)
+✔ [3362/3412] Built Mathlib.Combinatorics.Enumerative.Partition.Basic (2.2s)
+✔ [3364/3422] Built Mathlib.LinearAlgebra.Matrix.SemiringInverse (3.1s)
+✔ [3366/3422] Built Mathlib.Algebra.Notation.Lemmas (826ms)
+✔ [3368/3424] Built Mathlib.Algebra.Regular.Pow (1.1s)
+✔ [3370/3428] Built Mathlib.LinearAlgebra.Matrix.Notation (4.2s)
+✔ [3372/3436] Built Mathlib.Tactic.Polynomial.Core (705ms)
+✔ [3374/3436] Built Mathlib.Algebra.Order.Pi (1.2s)
+✔ [3376/3436] Built Mathlib.Algebra.MonoidAlgebra.Opposite (2.1s)
+✔ [3378/3436] Built Mathlib.LinearAlgebra.Multilinear.Basic (9.5s)
+✔ [3380/3436] Built Mathlib.Algebra.Group.UniqueProds.Basic (4.5s)
+✔ [3382/3436] Built Mathlib.Algebra.MonoidAlgebra.Support (2.6s)
+✔ [3384/3436] Built Mathlib.GroupTheory.OrderOfElement (14s)
+✔ [3386/3436] Built Mathlib.Data.Finsupp.Order (3.0s)
+✔ [3388/3436] Built Mathlib.Algebra.MonoidAlgebra.Basic (10s)
+✔ [3389/3436] Built Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors (2.4s)
+✔ [3391/3444] Built Mathlib.Data.Finsupp.Antidiagonal (2.1s)
+✔ [3394/3444] Built Mathlib.GroupTheory.Perm.Finite (2.3s)
+✔ [3396/3444] Built Mathlib.LinearAlgebra.Multilinear.DFinsupp (5.7s)
+✔ [3398/3444] Built Mathlib.LinearAlgebra.Matrix.ToLin (10s)
+✔ [3400/3448] Built Mathlib.GroupTheory.NoncommPiCoprod (4.4s)
+✔ [3402/3458] Built Mathlib.Algebra.Ring.Action.Rat (929ms)
+✔ [3404/3458] Built Mathlib.Data.ZMod.Basic (3.7s)
+✔ [3406/3458] Built Mathlib.Algebra.Group.AddChar (2.9s)
+✔ [3408/3458] Built Mathlib.Data.Nat.Cast.WithTop (947ms)
+✔ [3410/3460] Built Mathlib.Order.Filter.Extr (3.3s)
+✔ [3412/3460] Built Mathlib.GroupTheory.Perm.Cycle.Basic (4.2s)
+✔ [3414/3460] Built Mathlib.LinearAlgebra.Multilinear.Finsupp (4.0s)
+✔ [3415/3466] Built Mathlib.Data.ZMod.QuotientGroup (4.9s)
+✔ [3418/3466] Built Mathlib.GroupTheory.Perm.Closure (2.5s)
+✔ [3419/3466] Built Mathlib.Algebra.Polynomial.Basic (6.0s)
+✔ [3421/3486] Built Mathlib.Algebra.MvPolynomial.Basic (7.9s)
+✔ [3424/3486] Built Mathlib.Data.Nat.WithBot (1.1s)
+✔ [3425/3486] Built Mathlib.GroupTheory.Perm.Cycle.Factors (4.2s)
+✔ [3427/3490] Built Mathlib.Algebra.MonoidAlgebra.Degree (4.6s)
+✔ [3430/3496] Built Mathlib.LinearAlgebra.Multilinear.Basis (2.1s)
+✔ [3432/3496] Built Mathlib.Algebra.Polynomial.Monomial (1.9s)
+✔ [3433/3496] Built Mathlib.Algebra.Polynomial.Eval.Defs (3.6s)
+✔ [3434/3498] Built Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup (4.3s)
+✔ [3438/3498] Built Mathlib.Algebra.Polynomial.Coeff (3.5s)
+✔ [3440/3498] Built Mathlib.LinearAlgebra.Matrix.Symmetric (2.5s)
+✔ [3441/3498] Built Mathlib.Algebra.Polynomial.Degree.Defs (3.3s)
+✔ [3443/3500] Built Mathlib.GroupTheory.Perm.Cycle.Type (5.1s)
+✔ [3446/3502] Built Mathlib.Algebra.MvPolynomial.Eval (6.1s)
+✔ [3447/3504] Built Mathlib.Data.Finite.Perm (1.5s)
+✔ [3450/3520] Built Mathlib.Tactic.FieldSimp.Attr (862ms)
+✔ [3452/3520] Built Mathlib.Util.DischargerAsTactic (624ms)
+✔ [3454/3522] Built Mathlib.Algebra.Polynomial.Eval.Coeff (2.4s)
+✔ [3456/3522] Built Mathlib.Algebra.Polynomial.Degree.Monomial (1.4s)
+✔ [3458/3522] Built Mathlib.Algebra.Polynomial.Degree.Operations (3.5s)
+✔ [3460/3522] Built Mathlib.Tactic.FieldSimp.Discharger (2.8s)
+✔ [3461/3522] Built Mathlib.Tactic.FieldSimp.Lemmas (3.6s)
+✔ [3462/3522] Built Mathlib.LinearAlgebra.Alternating.Basic (9.1s)
+✔ [3466/3530] Built Mathlib.GroupTheory.Perm.Fin (4.6s)
+✔ [3468/3530] Built Mathlib.Algebra.Polynomial.Degree.Support (1.8s)
+✔ [3470/3530] Built Mathlib.Algebra.Polynomial.Degree.Domain (1.8s)
+✔ [3472/3530] Built Mathlib.Algebra.Polynomial.Degree.SmallDegree (2.0s)
+✔ [3474/3530] Built Mathlib.LinearAlgebra.LinearPMap (10s)
+✔ [3476/3530] Built Mathlib.Order.SuccPred.Int (1.4s)
+✔ [3478/3546] Built Mathlib.Data.Finset.Slice (1.6s)
+✔ [3480/3546] Built Mathlib.Algebra.Polynomial.Degree.TrailingDegree (2.2s)
+✔ [3482/3546] Built Mathlib.Algebra.Polynomial.Degree.Units (1.9s)
+✔ [3484/3546] Built Mathlib.Order.Grade (2.4s)
+✔ [3486/3562] Built Mathlib.Combinatorics.Enumerative.DoubleCounting (1.8s)
+✔ [3487/3562] Built Mathlib.Algebra.Polynomial.Eval.Degree (1.8s)
+✔ [3490/3562] Built Mathlib.Order.Int.LeastGreatest (1.0s)
+✔ [3492/3576] Built Mathlib.Data.Finset.Grade (1.4s)
+✔ [3494/3576] Built Mathlib.Order.UpperLower.CompleteLattice (3.6s)
+✔ [3496/3594] Built Mathlib.LinearAlgebra.Matrix.Determinant.Basic (5.7s)
+⚠ [3498/3594] Built ACZ.RigidityFiber (1.7s)
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Data.Fintype.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Data.Nat.Cast.Order.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ACZ/RigidityFiber.lean:137:0: 'ACZ.RigidityFiber.trace_split_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityFiber.lean:138:0: 'ACZ.RigidityFiber.card_le_fiber_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityFiber.lean:139:0: 'ACZ.RigidityFiber.card_fiber_two_ranks_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3499/3598] Built Mathlib.Order.UpperLower.Principal (1.8s)
+⚠ [3501/3598] Ran ACZ.RigidityFiber:irArts
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Data.Fintype.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Data.Nat.Cast.Order.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3502/3598] Built Mathlib.LinearAlgebra.Matrix.MvPolynomial (1.7s)
+✔ [3503/3598] Built Mathlib.Algebra.Polynomial.Degree.Lemmas (2.7s)
+✔ [3506/3598] Built Mathlib.Algebra.Order.Floor.Defs (2.5s)
+⚠ [3508/3598] Built ACZ.RigidityNormalize (2.2s)
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Data.Fintype.Option` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Data.Finset.SymmDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Algebra.BigOperators.Option` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean:91:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.wNorm_none`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityNormalize.lean:94:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.wNorm_some`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityNormalize.lean:133:8: automatically included section variable(s) unused in theorem `ACZ.Rigidity.mem_negSet`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityNormalize.lean:154:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.normTarget_ge`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityNormalize.lean:206:42: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityNormalize.lean:206:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ACZ/RigidityNormalize.lean:245:26: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityNormalize.lean:245:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ACZ/RigidityNormalize.lean:260:0: 'ACZ.Rigidity.normGraph_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityNormalize.lean:261:0: 'ACZ.Rigidity.normGraph_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityNormalize.lean:262:0: 'ACZ.Rigidity.lift_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3509/3598] Built ACZ.Sharpness (1.0s)
+warning: ACZ/Sharpness.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Sharpness.lean: imports `Mathlib.Data.Nat.Choose.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Sharpness.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Sharpness.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ACZ/Sharpness.lean:123:0: 'ACZ.sharpFamily_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Sharpness.lean:124:0: 'ACZ.sharpFamily_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Sharpness.lean:125:0: 'ACZ.acz_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3510/3606] Built Mathlib.Order.UpperLower.Closure (2.5s)
+⚠ [3512/3606] Ran ACZ.RigidityNormalize:irArts
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Data.Fintype.Option` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Data.Finset.SymmDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Algebra.BigOperators.Option` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3513/3606] Ran ACZ.Sharpness:irArts
+warning: ACZ/Sharpness.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Sharpness.lean: imports `Mathlib.Data.Nat.Choose.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Sharpness.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Sharpness.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3515/3652] Built Mathlib.Tactic.ComputeDegree (2.5s)
+✔ [3517/3652] Built Mathlib.Tactic.FieldSimp (10s)
+✔ [3519/3652] Built Mathlib.LinearAlgebra.Matrix.Nonsingular (4.1s)
+✔ [3521/3652] Built Mathlib.Algebra.Order.Floor.Semiring (1.8s)
+✔ [3523/3652] Built Mathlib.Tactic.Field (1.2s)
+✔ [3525/3652] Built Mathlib.Algebra.Polynomial.EraseLead (2.0s)
+✔ [3527/3652] Built Mathlib.Data.Set.Sups (3.1s)
+⚠ [3529/3652] Built ACZ.Binomial (3.0s)
+warning: ACZ/Binomial.lean: imports `Mathlib.Data.Nat.Choose.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Algebra.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Algebra.Order.Ring.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Order.Monotone.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.Positivity.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean:92:2: Unused tactic linter: `change (t : ℚ) * p t ^ 2 < ((t + 1 : ℕ) : ℚ) * p (t + 1) ^ 2` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/Binomial.lean:252:53: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACZ/Binomial.lean:253:5: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ACZ/Binomial.lean:306:0: 'ACZ.p_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:307:0: 'ACZ.p_sq_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:308:0: 'ACZ.p_sq_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:309:0: 'ACZ.p_sq_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:310:0: 'ACZ.binomProb_le_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:311:0: 'ACZ.binomProb_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:312:0: 'ACZ.binomProb_pascal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:313:0: 'ACZ.p_product_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:314:0: 'ACZ.p_three_sq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:315:0: 'ACZ.p_boundary_sq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3530/3652] Ran ACZ.Binomial:irArts
+warning: ACZ/Binomial.lean: imports `Mathlib.Data.Nat.Choose.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Algebra.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Algebra.Order.Ring.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Order.Monotone.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.Positivity.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3531/3652] Built Mathlib.Algebra.Polynomial.Reverse (2.0s)
+✔ [3533/3652] Built Mathlib.LinearAlgebra.Basis.VectorSpace (2.0s)
+✔ [3535/3652] Built Mathlib.Algebra.Order.Floor.Ring (4.1s)
+✔ [3537/3652] Built Mathlib.Algebra.Polynomial.Monic (2.0s)
+✔ [3539/3652] Built Mathlib.Algebra.Order.Round (1.7s)
+✔ [3541/3652] Built Mathlib.Data.Finset.Sups (4.5s)
+✔ [3543/3652] Built Mathlib.Algebra.Polynomial.BigOperators (1.7s)
+✔ [3545/3652] Built Mathlib.LinearAlgebra.Matrix.Polynomial (1.8s)
+✔ [3547/3652] Built Mathlib.Data.Rat.Floor (2.8s)
+✔ [3549/3652] Built Mathlib.Combinatorics.SetFamily.Shadow (4.8s)
+✔ [3551/3652] Built Mathlib.LinearAlgebra.Matrix.Adjugate (2.8s)
+✔ [3553/3652] Built Mathlib.Combinatorics.SetFamily.LYM (1.6s)
+⚠ [3555/3652] Built ACZ.RowPivots (1.9s)
+warning: ACZ/RowPivots.lean: imports `Mathlib.LinearAlgebra.LinearIndependent.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean: imports `Mathlib.LinearAlgebra.Matrix.Nonsingular` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean: imports `Mathlib.LinearAlgebra.Matrix.Adjugate` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean:58:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACZ/RowPivots.lean:59:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: ACZ/RowPivots.lean:155:0: 'ACZ.exists_max_rowMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RowPivots.lean:156:0: 'ACZ.rowCoeffs_reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RowPivots.lean:157:0: 'ACZ.rowCoeffs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3556/3652] Ran ACZ.RowPivots:irArts
+warning: ACZ/RowPivots.lean: imports `Mathlib.LinearAlgebra.LinearIndependent.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean: imports `Mathlib.LinearAlgebra.Matrix.Nonsingular` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean: imports `Mathlib.LinearAlgebra.Matrix.Adjugate` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3557/3652] Built ACZ.WeightedLevel (1.5s)
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Combinatorics.SetFamily.LYM` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Data.Rat.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean:72:8: automatically included section variable(s) unused in theorem `ACZ.mem_weightedLevel`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/WeightedLevel.lean:76:0: automatically included section variable(s) unused in theorem `ACZ.weightSum_le_card`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/WeightedLevel.lean:83:0: automatically included section variable(s) unused in theorem `ACZ.weightSum_sdiff`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/WeightedLevel.lean:183:0: 'ACZ.antichain_density_le_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/WeightedLevel.lean:184:0: 'ACZ.sperner_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/WeightedLevel.lean:185:0: 'ACZ.weightSum_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/WeightedLevel.lean:186:0: 'ACZ.weighted_level_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/WeightedLevel.lean:187:0: 'ACZ.weighted_level_union_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3558/3652] Ran ACZ.WeightedLevel:irArts
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Combinatorics.SetFamily.LYM` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Data.Rat.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3559/3652] Built ACZ.CoordChart (2.4s)
+warning: ACZ/CoordChart.lean: imports `Mathlib.LinearAlgebra.Basis.VectorSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/CoordChart.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ACZ/CoordChart.lean:151:0: 'ACZ.exists_coordChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/CoordChart.lean:152:0: 'ACZ.complement_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3560/3652] Ran ACZ.CoordChart:irArts
+warning: ACZ/CoordChart.lean: imports `Mathlib.LinearAlgebra.Basis.VectorSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/CoordChart.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3561/3652] Built ACZ.HeavyRank (1.7s)
+warning: ACZ/HeavyRank.lean:19:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/HeavyRank.lean:21:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/HeavyRank.lean:12:0: automatically included section variable(s) unused in theorem `ACZ.WeightFibers.weightSum_heavyRank`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/HeavyRank.lean:63:0: 'ACZ.WeightFibers.weightSum_heavyRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/HeavyRank.lean:64:0: 'ACZ.WeightFibers.weightedHeavyRank_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/HeavyRank.lean:65:0: 'ACZ.WeightFibers.weightedHeavyRank_density_le_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3563/3652] Built ACZ.RigidityProject (1.9s)
+warning: ACZ/RigidityProject.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityProject.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityProject.lean:68:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.project_weight`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityProject.lean:104:8: automatically included section variable(s) unused in theorem `ACZ.Rigidity.mem_supportNorm`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityProject.lean:114:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.norm_weight_le_one`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/RigidityProject.lean:188:0: 'ACZ.Rigidity.density_le_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityProject.lean:189:0: 'ACZ.Rigidity.density_norm_le_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityProject.lean:190:0: 'ACZ.Rigidity.density_le_half_of_nonunit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3564/3652] Ran ACZ.RigidityProject:irArts
+warning: ACZ/RigidityProject.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityProject.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3565/3652] Built ACZ.WeightFibers (1.9s)
+warning: ACZ/WeightFibers.lean:14:8: automatically included section variable(s) unused in theorem `ACZ.WeightFibers.mem_traceOn`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/WeightFibers.lean:32:0: automatically included section variable(s) unused in theorem `ACZ.WeightFibers.weightSum_traceOn`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/WeightFibers.lean:172:8: automatically included section variable(s) unused in theorem `_private.ACZ.WeightFibers.0.ACZ.WeightFibers.fiber_insert_split`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/WeightFibers.lean:261:17: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/WeightFibers.lean:261:21: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/WeightFibers.lean:261:21: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+info: ACZ/WeightFibers.lean:268:0: 'ACZ.WeightFibers.traceOn_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/WeightFibers.lean:269:0: 'ACZ.WeightFibers.weightedHeavyLight_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3567/3652] Built ACZ.PivotGraph (1.0s)
+warning: ACZ/PivotGraph.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/PivotGraph.lean:112:11: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACZ/PivotGraph.lean:112:13: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACZ/PivotGraph.lean:113:12: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACZ/PivotGraph.lean:113:14: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ACZ/PivotGraph.lean:151:0: 'ACZ.CoordChart.model_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/PivotGraph.lean:152:0: 'ACZ.CoordChart.card_projectFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/PivotGraph.lean:153:0: 'ACZ.CoordChart.project_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3568/3652] Ran ACZ.PivotGraph:irArts
+warning: ACZ/PivotGraph.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3569/3652] Built ACZ.FractionalFibers (2.1s)
+warning: ACZ/FractionalFibers.lean:12:0: automatically included section variable(s) unused in theorem `ACZ.WeightFibers.powerset_pair`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/FractionalFibers.lean:12:33: Variable name `hxy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hxy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACZ/FractionalFibers.lean:139:17: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/FractionalFibers.lean:139:17: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ACZ/FractionalFibers.lean:144:0: 'ACZ.WeightFibers.weightedFractional_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3571/3652] Built ACZ.RigidityLayerPair (2.5s)
+warning: ACZ/RigidityLayerPair.lean:17:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.pair_trace_cases`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityLayerPair.lean:50:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.card_layer_split`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityLayerPair.lean:97:78: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityLayerPair.lean:97:78: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ACZ/RigidityLayerPair.lean:225:4: Unused tactic linter: `unfold binomProb at h₀ h₁ h₂` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: ACZ/RigidityLayerPair.lean:235:0: 'ACZ.Rigidity.layer_pair_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerPair.lean:236:0: 'ACZ.Rigidity.layer_pair_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerPair.lean:237:0: 'ACZ.Rigidity.layer_pair_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3573/3652] Built ACZ.FullCube (2.3s)
+warning: ACZ/FullCube.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/FullCube.lean:37:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ACZ/FullCube.lean:64:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: ACZ/FullCube.lean:175:0: 'ACZ.cube_affine_kind' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/FullCube.lean:176:0: 'ACZ.fullCube_model_of_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3574/3652] Ran ACZ.FullCube:irArts
+warning: ACZ/FullCube.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3575/3652] Built ACZ.Pivots (2.9s)
+warning: ACZ/Pivots.lean:116:33: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/Pivots.lean:123:33: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/Pivots.lean:123:37: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/Pivots.lean:123:37: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ACZ/Pivots.lean:116:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ACZ/Pivots.lean:173:0: 'ACZ.exists_pivotCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3577/3652] Built ACZ.RigidityLayerGroups (2.0s)
+warning: ACZ/RigidityLayerGroups.lean:67:15: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ACZ/RigidityLayerGroups.lean:191:0: 'ACZ.Rigidity.eval_layer_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerGroups.lean:192:0: 'ACZ.Rigidity.layer_fiber_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3579/3652] Built ACZ.RigidityFree (2.6s)
+warning: ACZ/RigidityFree.lean:109:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/RigidityFree.lean:111:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/RigidityFree.lean:124:2: Unused tactic linter: `unfold binomProb at hB` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityFree.lean:143:8: automatically included section variable(s) unused in theorem `_private.ACZ.RigidityFree.0.ACZ.Rigidity.bit_of_pair_fiber`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityFree.lean:218:4: Unused tactic linter: `unfold binomProb at hB` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: ACZ/RigidityFree.lean:269:0: 'ACZ.Rigidity.free_pair_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityFree.lean:270:0: 'ACZ.Rigidity.layer_free_pair_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3581/3652] Built ACZ.UpperCoefficients (2.3s)
+warning: ACZ/UpperCoefficients.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperCoefficients.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperCoefficients.lean:53:15: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_zero, Finset.sum_const_zero, add_zero, zero_add, sum_mul_single_rat, sum_single_mul_rat] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/UpperCoefficients.lean:53:68: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zero_mul, mul_zero, Finset.sum_const_zero, add_zero, sum_mul_single_rat, sum_single_mul_rat] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ACZ/UpperCoefficients.lean:65:0: 'ACZ.PivotCertificate.exists_large_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/UpperCoefficients.lean:66:0: 'ACZ.PivotCertificate.singleton_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3582/3652] Ran ACZ.UpperCoefficients:irArts
+warning: ACZ/UpperCoefficients.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperCoefficients.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3583/3652] Built ACZ.RigidityGroupBound (2.9s)
+warning: ACZ/RigidityGroupBound.lean:19:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/RigidityGroupBound.lean:121:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: ACZ/RigidityGroupBound.lean:175:0: 'ACZ.Rigidity.groupLimit_sq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityGroupBound.lean:176:0: 'ACZ.Rigidity.group_two_binom_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityGroupBound.lean:177:0: 'ACZ.Rigidity.layer_group_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3585/3652] Built ACZ.RankWitness (2.7s)
+warning: ACZ/RankWitness.lean:58:33: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RankWitness.lean:65:33: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RankWitness.lean:65:37: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RankWitness.lean:65:37: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ACZ/RankWitness.lean:58:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ACZ/RankWitness.lean:116:0: 'ACZ.exists_pivotCertificate_rankWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3587/3652] Built ACZ.RigidityIntercept (5.5s)
+warning: ACZ/RigidityIntercept.lean:29:27: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ACZ/RigidityIntercept.lean:162:0: 'ACZ.Rigidity.affine_intercept_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityIntercept.lean:163:0: 'ACZ.Rigidity.normalized_weights_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityIntercept.lean:164:0: 'ACZ.Rigidity.affine_coefficients_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3589/3652] Built ACZ.FullCubeBlocks (4.6s)
+warning: ACZ/FullCubeBlocks.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/FullCubeBlocks.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/FullCubeBlocks.lean:130:0: automatically included section variable(s) unused in theorem `ACZ.eq_of_card_eq_erase_eq`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/FullCubeBlocks.lean:228:0: 'ACZ.FullCubeModel.match_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/FullCubeBlocks.lean:229:0: 'ACZ.FullCubeModel.restrict_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/FullCubeBlocks.lean:230:0: 'ACZ.FullCubeModel.restrict_surjective_of_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3590/3652] Ran ACZ.FullCubeBlocks:irArts
+warning: ACZ/FullCubeBlocks.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/FullCubeBlocks.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [3591/3652] Built ACZ.UpperCompare (1.9s)
+info: ACZ/UpperCompare.lean:129:0: 'ACZ.small_intercept_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/UpperCompare.lean:130:0: 'ACZ.force_density_of_large_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/UpperCompare.lean:131:0: 'ACZ.PivotCertificate.deficit_bound_of_intercept' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/UpperCompare.lean:132:0: 'ACZ.PivotCertificate.scaled_product_of_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3593/3652] Built ACZ.RigidityLayerStructure (1.8s)
+warning: ACZ/RigidityLayerStructure.lean:14:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.layer_high_nonempty`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityLayerStructure.lean:94:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.card_inter_singleton_bit`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityLayerStructure.lean:98:10: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bit, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ACZ/RigidityLayerStructure.lean:160:0: 'ACZ.Rigidity.layer_coeff_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerStructure.lean:161:0: 'ACZ.Rigidity.layer_groups_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerStructure.lean:162:0: 'ACZ.Rigidity.layer_one_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3595/3652] Built ACZ.EqualityBlocks (2.3s)
+warning: ACZ/EqualityBlocks.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/EqualityBlocks.lean:37:38: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [FullCubeModel.rest, not_or, and_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/EqualityBlocks.lean:37:49: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [FullCubeModel.rest, not_or, and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ACZ/EqualityBlocks.lean:139:0: 'ACZ.binomProb_eq_p_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityBlocks.lean:140:0: 'ACZ.FullCubeModel.equality_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3596/3652] Ran ACZ.EqualityBlocks:irArts
+warning: ACZ/EqualityBlocks.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3597/3652] Built ACZ.RigidityLayerCanonical (1.9s)
+warning: ACZ/RigidityLayerCanonical.lean:47:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [he] at hu
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ACZ/RigidityLayerCanonical.lean:67:16: This simp argument is unused:
+  hy'.1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [V]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/RigidityLayerCanonical.lean:87:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.constant_pointCanonical`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityLayerCanonical.lean:137:8: `push Not` made no progress at `h✝`
+warning: ACZ/RigidityLayerCanonical.lean:119:53: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityLayerCanonical.lean:124:53: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityLayerCanonical.lean:129:53: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityLayerCanonical.lean:133:53: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityLayerCanonical.lean:119:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ACZ/RigidityLayerCanonical.lean:124:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ACZ/RigidityLayerCanonical.lean:129:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ACZ/RigidityLayerCanonical.lean:133:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ACZ/RigidityLayerCanonical.lean:182:0: 'ACZ.Rigidity.free_one_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerCanonical.lean:183:0: 'ACZ.Rigidity.one_bit_pointCanonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerCanonical.lean:184:0: 'ACZ.Rigidity.layer_pointCanonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3599/3652] Built ACZ.EqualityCompare (2.4s)
+info: ACZ/EqualityCompare.lean:58:0: 'ACZ.force_density_of_ge_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3601/3652] Built ACZ.Rigidity (1.7s)
+warning: ACZ/Rigidity.lean:11:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.affVal_unitCoef`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/Rigidity.lean:17:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.affVal_const`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/Rigidity.lean:21:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.affVal_compl`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/Rigidity.lean:27:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.affine_identity_of_equal`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/Rigidity.lean:124:46: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/Rigidity.lean:127:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/Rigidity.lean:124:32: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hi, decide_true, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/Rigidity.lean:143:47: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/Rigidity.lean:145:54: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/Rigidity.lean:149:47: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/Rigidity.lean:151:54: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/Rigidity.lean:143:33: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h, decide_true, if_true, origBitForm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/Rigidity.lean:149:33: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h, decide_true, if_true, origBitForm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/Rigidity.lean:154:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.canonical_compl`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/Rigidity.lean:257:0: 'ACZ.Rigidity.normGraph_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Rigidity.lean:258:0: 'ACZ.Rigidity.affine_binary_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Rigidity.lean:259:0: 'ACZ.Rigidity.affine_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Rigidity.lean:260:0: 'ACZ.Rigidity.rigid_intercept' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3603/3652] Built ACZ.FullCubeClosure (3.6s)
+info: ACZ/FullCubeClosure.lean:113:0: 'ACZ.FullCubeModel.exactCross_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/FullCubeClosure.lean:114:0: 'ACZ.FullCubeModel.eq_matching_of_pair_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3605/3652] Built ACZ.Upper (2.1s)
+warning: ACZ/Upper.lean:60:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ACZ/Upper.lean:69:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: ACZ/Upper.lean:157:0: 'ACZ.PivotCertificate.rank_one_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Upper.lean:158:0: 'ACZ.PivotCertificate.density_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Upper.lean:159:0: 'ACZ.acz_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3607/3652] Built ACZ.IndependentExact (1.5s)
+warning: ACZ/IndependentExact.lean:10:15: Variable name `hℓ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hℓ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ACZ/IndependentExact.lean:17:0: acz_independent_exact.{u} (α : Type u) [Fintype α] [DecidableEq α] (ℓ : ℕ) (hℓ : 1 ≤ ℓ) (A B : Finset (Finset α)) :
+  (∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = ℓ) → A.card * B.card * 4 ^ ℓ ≤ (2 * ℓ).choose ℓ * 2 ^ Fintype.card α
+info: ACZ/IndependentExact.lean:18:0: 'acz_independent_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:19:0: ACZ.acz_product.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] {l : ℕ} (hl : 0 < l) (A B : Finset (Finset α))
+  (h : ACZ.ExactCross l A B) : A.card * B.card * 4 ^ l ≤ (2 * l).choose l * 2 ^ Fintype.card α
+info: ACZ/IndependentExact.lean:20:0: 'ACZ.acz_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:21:0: def ACZ.ExactCross.{u_1} : {α : Type u_1} → [DecidableEq α] → ℕ → Finset (Finset α) → Finset (Finset α) → Prop :=
+fun {α} [DecidableEq α] l A B => ∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = l
+info: ACZ/IndependentExact.lean:22:0: def ACZ.density.{u_1} : {α : Type u_1} → [Fintype α] → Finset (Finset α) → ℚ :=
+fun {α} [Fintype α] F => ↑F.card / 2 ^ Fintype.card α
+info: ACZ/IndependentExact.lean:23:0: def ACZ.p : ℕ → ℚ :=
+fun t => ↑((2 * t).choose t) / 4 ^ t
+info: ACZ/IndependentExact.lean:24:0: 'ACZ.p_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:25:0: 'ACZ.p_sq_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:26:0: 'ACZ.p_sq_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:27:0: 'ACZ.p_sq_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:28:0: 'ACZ.antichain_density_le_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:29:0: 'ACZ.weighted_level_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:30:0: 'ACZ.WeightFibers.weightedHeavyLight_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:31:0: 'ACZ.WeightFibers.weightedHeavyRank_density_le_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:32:0: 'ACZ.WeightFibers.weightedFractional_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3609/3652] Built ACZ.Dense (1.8s)
+warning: ACZ/Dense.lean:65:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ACZ/Dense.lean:102:12: This simp argument is unused:
+  Nat.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mul_left_comm, Nat.mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/Dense.lean:267:45: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [m, n]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ACZ/Dense.lean:279:0: 'ACZ.throughDelete_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Dense.lean:280:0: 'ACZ.throughDelete_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Dense.lean:281:0: 'ACZ.throughDelete_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Dense.lean:282:0: 'ACZ.dense_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Dense.lean:283:0: 'ACZ.zero_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Dense.lean:284:0: 'ACZ.exactMaximum_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Dense.lean:285:0: 'ACZ.exactMaximum_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3611/3652] Built ACZ.EqualityDensity (2.5s)
+warning: ACZ/EqualityDensity.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/EqualityDensity.lean:94:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ACZ/EqualityDensity.lean:103:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: ACZ/EqualityDensity.lean:221:0: 'ACZ.PivotCertificate.equality_density_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityDensity.lean:222:0: 'ACZ.acz_equality_fullCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3612/3652] Ran ACZ.EqualityDensity:irArts
+warning: ACZ/EqualityDensity.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3613/3652] Built ACZ (1.5s)
+⚠ [3615/3652] Built ACZ.ZeroEquality (1.5s)
+warning: ACZ/ZeroEquality.lean:25:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at hm
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ACZ/ZeroEquality.lean:80:0: 'ACZ.zero_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3617/3652] Built ACZ.IndependentFull (1.8s)
+warning: ACZ/IndependentFull.lean: imports `Mathlib.Data.Fintype.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/IndependentFull.lean:89:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/IndependentFull.lean:89:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/IndependentFull.lean:92:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/IndependentFull.lean:92:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/IndependentFull.lean:191:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: ACZ/IndependentFull.lean:195:0: 'ACZ.acz_full_exact_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:196:0: 'ACZ.acz_full_exact_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:197:0: 'ACZ.acz_full_union_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:198:0: 'ACZ.acz_full_union_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:199:0: 'ACZ.acz_union_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:200:0: 'ACZ.exactMaximum_block_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:201:0: 'ACZ.exactMaximum_block_attained' depends on axioms: [propext]
+info: ACZ/IndependentFull.lean:202:0: 'ACZ.exactMaximum_union_block_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:203:0: 'ACZ.exactMaximum_union_block_attained' depends on axioms: [propext, Quot.sound]
+⚠ [3618/3652] Ran ACZ.IndependentFull:irArts
+warning: ACZ/IndependentFull.lean: imports `Mathlib.Data.Fintype.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3619/3652] Built ACZ.EqualityStructure (1.7s)
+warning: ACZ/EqualityStructure.lean:11:0: automatically included section variable(s) unused in theorem `ACZ.exists_extend_card`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/EqualityStructure.lean:157:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: ACZ/EqualityStructure.lean:232:0: 'ACZ.FullCubeModel.selector_count_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityStructure.lean:233:0: 'ACZ.FullCubeModel.sizes_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityStructure.lean:234:0: 'ACZ.FullCubeModel.sizes_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityStructure.lean:235:0: 'ACZ.acz_equality_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3621/3652] Built ACZ.EqualityConverse (2.3s)
+warning: ACZ/EqualityConverse.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/EqualityConverse.lean:31:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/EqualityConverse.lean:125:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/EqualityConverse.lean:128:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: ACZ/EqualityConverse.lean:220:0: 'ACZ.FullCubeModel.realize_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityConverse.lean:221:0: 'ACZ.EqualityForm.product_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityConverse.lean:222:0: 'ACZ.acz_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3622/3652] Ran ACZ.EqualityConverse:irArts
+warning: ACZ/EqualityConverse.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [3623/3652] Built ACZ.Complete (1.4s)
+info: ACZ/Complete.lean:4:0: ACZ.acz_full_union_upper.{u} (α : Type u) [Fintype α] [DecidableEq α] (δ : ℕ) (A B : Finset (Finset α))
+  (hδ : δ ≤ Fintype.card α) (h : ∀ a ∈ A, ∀ b ∈ B, (a ∪ b).card = δ) :
+  A.card * B.card ≤
+    if 2 * δ ≤ Fintype.card α then (Fintype.card α).choose δ
+    else (2 * (Fintype.card α - δ)).choose (Fintype.card α - δ) * 2 ^ (2 * δ - Fintype.card α)
+info: ACZ/Complete.lean:5:0: ACZ.acz_full_union_attained.{u} (α : Type u) [Fintype α] [DecidableEq α] (δ : ℕ) (hδ : δ ≤ Fintype.card α) :
+  ∃ A B,
+    (∀ a ∈ A, ∀ b ∈ B, (a ∪ b).card = δ) ∧
+      A.card * B.card =
+        if 2 * δ ≤ Fintype.card α then (Fintype.card α).choose δ
+        else (2 * (Fintype.card α - δ)).choose (Fintype.card α - δ) * 2 ^ (2 * δ - Fintype.card α)
+info: ACZ/Complete.lean:6:0: ACZ.exactMaximum_union_block_upper {n δ m : ℕ} (hδ : δ ≤ n) (hm : m ≤ δ) :
+  2 ^ m * (n - m).choose (δ - m) ≤ if 2 * δ ≤ n then n.choose δ else (2 * (n - δ)).choose (n - δ) * 2 ^ (2 * δ - n)
+info: ACZ/Complete.lean:7:0: ACZ.exactMaximum_union_block_attained {n δ : ℕ} (hδ : δ ≤ n) :
+  ∃ m ≤ δ,
+    2 ^ m * (n - m).choose (δ - m) = if 2 * δ ≤ n then n.choose δ else (2 * (n - δ)).choose (n - δ) * 2 ^ (2 * δ - n)
+info: ACZ/Complete.lean:8:0: ACZ.acz_equality_iff.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] {l : ℕ} (hl : 0 < l) (A B : Finset (Finset α)) :
+  ACZ.ExactCross l A B ∧ A.card * B.card * 4 ^ l = (2 * l).choose l * 2 ^ Fintype.card α ↔
+    Nonempty (ACZ.EqualityForm l A B) ∨ Nonempty (ACZ.EqualityForm l B A)
+info: ACZ/Complete.lean:9:0: 'ACZ.acz_full_union_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Complete.lean:10:0: 'ACZ.acz_full_union_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Complete.lean:11:0: 'ACZ.acz_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3625/3652] Built ACZ.DenseEqualityBase (1.8s)
+warning: ACZ/DenseEqualityBase.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ACZ/DenseEqualityBase.lean:118:0: 'ACZ.FullCubeModel.eq_singleton_of_selector_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/DenseEqualityBase.lean:119:0: 'ACZ.layer_of_singleton_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/DenseEqualityBase.lean:120:0: 'ACZ.dense_equality_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3626/3652] Ran ACZ.DenseEqualityBase:irArts
+warning: ACZ/DenseEqualityBase.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3627/3652] Built ACZ.BlockPartitionDefs (1.8s)
+warning: ACZ/BlockPartitionDefs.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/BlockPartitionDefs.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/BlockPartitionDefs.lean:32:0: automatically included section variable(s) unused in theorem `ACZ.singleton_eq_of_card_one`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPartitionDefs.lean:41:0: automatically included section variable(s) unused in theorem `ACZ.eq_pair_of_card_two`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPartitionDefs.lean:50:0: automatically included section variable(s) unused in theorem `ACZ.mem_inter_singleton_iff_card`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPartitionDefs.lean:54:10: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/BlockPartitionDefs.lean:58:0: automatically included section variable(s) unused in theorem `ACZ.inter_pair_card_one`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPartitionDefs.lean:70:0: automatically included section variable(s) unused in theorem `ACZ.whole_pair_iff`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPartitionDefs.lean:96:0: automatically included section variable(s) unused in theorem `ACZ.whole_singleton`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/BlockPartitionDefs.lean:172:0: 'ACZ.BlockPartitionForm.exactCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3628/3652] Ran ACZ.BlockPartitionDefs:irArts
+warning: ACZ/BlockPartitionDefs.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/BlockPartitionDefs.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3629/3652] Built ACZ.BlockPieces (1.6s)
+warning: ACZ/BlockPieces.lean:79:0: automatically included section variable(s) unused in theorem `ACZ.blockHead_subset`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPieces.lean:85:0: automatically included section variable(s) unused in theorem `ACZ.blockHead_card`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPieces.lean:88:0: automatically included section variable(s) unused in theorem `ACZ.blockHead_disjoint_sdiff`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPieces.lean:112:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/BlockPieces.lean:131:29: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/BlockPieces.lean:143:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/BlockPieces.lean:169:46: This simp argument is unused:
+  Finset.sum_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BlockPartitionForm.doubleBlocks]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ACZ/BlockPieces.lean:184:0: 'ACZ.BlockPartitionForm.stitch_inter_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockPieces.lean:185:0: 'ACZ.blockChoice_of_inter_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockPieces.lean:186:0: 'ACZ.BlockPartitionForm.card_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3631/3652] Built ACZ.BlockStandardGeometry (1.6s)
+info: ACZ/BlockStandardGeometry.lean:175:0: 'ACZ.FullCubeModel.stdBlocks_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockStandardGeometry.lean:176:0: 'ACZ.FullCubeModel.stdBlock_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockStandardGeometry.lean:177:0: 'ACZ.FullCubeModel.stdPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3633/3652] Built ACZ.DenseEquality (1.7s)
+warning: ACZ/DenseEquality.lean:18:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ACZ/DenseEquality.lean:214:0: 'ACZ.throughDelete_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/DenseEquality.lean:215:0: 'ACZ.dense_equality_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/DenseEquality.lean:216:0: 'ACZ.dense_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3635/3652] Built ACZ.BlockCardinality (1.7s)
+warning: ACZ/BlockCardinality.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/BlockCardinality.lean:109:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/BlockCardinality.lean:114:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/BlockCardinality.lean:158:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/BlockCardinality.lean:167:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/BlockCardinality.lean:178:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/BlockCardinality.lean:183:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: ACZ/BlockCardinality.lean:220:0: 'ACZ.BlockPartitionForm.card_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockCardinality.lean:221:0: 'ACZ.BlockPartitionForm.card_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockCardinality.lean:222:0: 'ACZ.BlockPartitionForm.product_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3636/3652] Ran ACZ.BlockCardinality:irArts
+warning: ACZ/BlockCardinality.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [3637/3652] Built ACZ.BlockStandard (1.9s)
+info: ACZ/BlockStandard.lean:224:0: 'ACZ.FullCubeModel.std_mem_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockStandard.lean:225:0: 'ACZ.FullCubeModel.std_mem_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockStandard.lean:226:0: 'ACZ.EqualityForm.blockPartition_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3639/3652] Built ACZ.ExactMaximumEquality (1.8s)
+warning: ACZ/ExactMaximumEquality.lean:55:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/ExactMaximumEquality.lean:77:45: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: ACZ/ExactMaximumEquality.lean:88:0: 'ACZ.exactMaximum_scaled' depends on axioms: [propext, Quot.sound]
+info: ACZ/ExactMaximumEquality.lean:89:0: 'ACZ.exactMaximum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/ExactMaximumEquality.lean:90:0: 'ACZ.DenseEqualityForm.exactCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/ExactMaximumEquality.lean:91:0: 'ACZ.exactMaximum_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3641/3652] Built ACZ.IndependentEqualityAll (1.2s)
+info: ACZ/IndependentEqualityAll.lean:55:0: 'IndependentACZEquality.literal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentEqualityAll.lean:56:0: 'IndependentACZEquality.literal_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentEqualityAll.lean:57:0: 'IndependentACZEquality.literal_exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3643/3652] Built ACZ.BlockExceptional (2.1s)
+warning: ACZ/BlockExceptional.lean:225:33: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/BlockExceptional.lean:225:41: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/BlockExceptional.lean:225:33: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/BlockExceptional.lean:225:41: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/BlockExceptional.lean:225:33: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/BlockExceptional.lean:225:41: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/BlockExceptional.lean:225:33: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/BlockExceptional.lean:225:41: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/BlockExceptional.lean:213:0: automatically included section variable(s) unused in theorem `ACZ.two_blocks_whole_one`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/BlockExceptional.lean:310:0: 'ACZ.FullCubeModel.exceptional_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockExceptional.lean:311:0: 'ACZ.FullCubeModel.exceptional_mem_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockExceptional.lean:312:0: 'ACZ.EqualityForm.blockPartition_exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockExceptional.lean:313:0: 'ACZ.EqualityForm.to_blockPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3645/3652] Built ACZ.CompleteAll (1.5s)
+info: ACZ/CompleteAll.lean:3:0: ACZ.exactMaximum_equality_iff.{u} {α : Type u} [Fintype α] [DecidableEq α] {l : ℕ} (hln : l ≤ Fintype.card α)
+  (A B : Finset (Finset α)) :
+  ACZ.ExactCross l A B ∧ A.card * B.card = ACZ.exactMaximum (Fintype.card α) l ↔
+    (l = 0 ∧ ∃ P Q, Disjoint P Q ∧ P ∪ Q = Finset.univ ∧ A = P.powerset ∧ B = Q.powerset) ∨
+      0 < l ∧ Fintype.card α < 2 * l ∧ ACZ.DenseEqualityForm l A B ∨
+        0 < l ∧ 2 * l ≤ Fintype.card α ∧ (Nonempty (ACZ.EqualityForm l A B) ∨ Nonempty (ACZ.EqualityForm l B A))
+info: ACZ/CompleteAll.lean:4:0: 'ACZ.exactMaximum_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/CompleteAll.lean:5:0: 'IndependentACZEquality.literal_exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3647/3652] Built ACZ.BlockLiteral (1.4s)
+warning: ACZ/BlockLiteral.lean:50:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/BlockLiteral.lean:57:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/BlockLiteral.lean:38:0: automatically included section variable(s) unused in theorem `ACZ.scaled_eq_iff_piecewise`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/BlockLiteral.lean:191:0: 'ACZ.equalityForm_iff_blockPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockLiteral.lean:192:0: 'ACZ.acz_block_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockLiteral.lean:193:0: 'ACZ.scaled_eq_iff_piecewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockLiteral.lean:194:0: 'ACZ.acz_exactMaximum_block_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockLiteral.lean:195:0: 'ACZ.blockPartition_iff_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockLiteral.lean:196:0: 'IndependentACZBlockEquality.literal_theorem3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockLiteral.lean:197:0: 'IndependentACZBlockEquality.literal_exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3649/3652] Built ACZ.BlockBoundary (1.7s)
+info: ACZ/BlockBoundary.lean:89:0: 'ACZ.BlockPartitionForm.boundary_degenerates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3651/3652] Built ACZ.CompleteLiteralAll (1.4s)
+info: ACZ/CompleteLiteralAll.lean:5:0: 'ACZ.equalityForm_iff_blockPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/CompleteLiteralAll.lean:6:0: 'ACZ.BlockPartitionForm.boundary_degenerates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/CompleteLiteralAll.lean:7:0: 'IndependentACZBlockEquality.literal_theorem3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/CompleteLiteralAll.lean:8:0: 'IndependentACZBlockEquality.literal_exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3652 jobs).

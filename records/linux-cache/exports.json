@@ -1,0 +1,38 @@
+{
+  "proof": {
+    "sha256": "51b7d2afe010377f0bc0462e0bfd0bc43554bd08ffe4c9e9b56fbb447be5b169",
+    "lines": 1967819,
+    "bytes": 103997658,
+    "meta": {
+      "exporter": {
+        "name": "lean4export",
+        "version": "3.1.0"
+      },
+      "format": {
+        "version": "3.1.0"
+      },
+      "lean": {
+        "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "version": "4.36.0"
+      }
+    }
+  },
+  "proof-repeat": {
+    "sha256": "51b7d2afe010377f0bc0462e0bfd0bc43554bd08ffe4c9e9b56fbb447be5b169",
+    "lines": 1967819,
+    "bytes": 103997658,
+    "meta": {
+      "exporter": {
+        "name": "lean4export",
+        "version": "3.1.0"
+      },
+      "format": {
+        "version": "3.1.0"
+      },
+      "lean": {
+        "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "version": "4.36.0"
+      }
+    }
+  }
+}

@@ -1,0 +1,1153 @@
+⚠ [3536/3645] Built ACZ.RigidityFiber (4.8s)
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Data.Fintype.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Data.Nat.Cast.Order.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ACZ/RigidityFiber.lean:137:0: 'ACZ.RigidityFiber.trace_split_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityFiber.lean:138:0: 'ACZ.RigidityFiber.card_le_fiber_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityFiber.lean:139:0: 'ACZ.RigidityFiber.card_fiber_two_ranks_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3537/3645] Ran ACZ.RigidityFiber:irArts
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Data.Fintype.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Data.Nat.Cast.Order.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityFiber.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3538/3645] Built ACZ.AffineBits (5.1s)
+warning: ACZ/AffineBits.lean: imports `Mathlib.LinearAlgebra.Dimension.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/AffineBits.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/AffineBits.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ACZ/AffineBits.lean:165:0: 'ACZ.dot_bitVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/AffineBits.lean:166:0: 'ACZ.cross_direction_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/AffineBits.lean:167:0: 'ACZ.cross_affine_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3539/3645] Ran ACZ.AffineBits:irArts
+warning: ACZ/AffineBits.lean: imports `Mathlib.LinearAlgebra.Dimension.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/AffineBits.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/AffineBits.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3540/3645] Built ACZ.Binomial (5.5s)
+warning: ACZ/Binomial.lean: imports `Mathlib.Data.Nat.Choose.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Algebra.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Algebra.Order.Ring.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Order.Monotone.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.Positivity.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean:92:2: Unused tactic linter: `change (t : ℚ) * p t ^ 2 < ((t + 1 : ℕ) : ℚ) * p (t + 1) ^ 2` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/Binomial.lean:252:53: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACZ/Binomial.lean:253:5: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ACZ/Binomial.lean:306:0: 'ACZ.p_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:307:0: 'ACZ.p_sq_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:308:0: 'ACZ.p_sq_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:309:0: 'ACZ.p_sq_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:310:0: 'ACZ.binomProb_le_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:311:0: 'ACZ.binomProb_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:312:0: 'ACZ.binomProb_pascal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:313:0: 'ACZ.p_product_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:314:0: 'ACZ.p_three_sq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Binomial.lean:315:0: 'ACZ.p_boundary_sq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3541/3645] Ran ACZ.Binomial:irArts
+warning: ACZ/Binomial.lean: imports `Mathlib.Data.Nat.Choose.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Algebra.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Algebra.Order.Ring.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Order.Monotone.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.Positivity.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Binomial.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3542/3645] Built ACZ.UpperArithmetic (6.7s)
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Algebra.Order.Ring.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ACZ/UpperArithmetic.lean:78:0: 'ACZ.large_deficit_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3543/3645] Ran ACZ.UpperArithmetic:irArts
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Algebra.Order.Ring.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperArithmetic.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3544/3645] Built ACZ.RigidityNormalize (2.0s)
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Data.Fintype.Option` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Data.Finset.SymmDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Algebra.BigOperators.Option` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean:91:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.wNorm_none`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityNormalize.lean:94:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.wNorm_some`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityNormalize.lean:133:8: automatically included section variable(s) unused in theorem `ACZ.Rigidity.mem_negSet`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityNormalize.lean:154:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.normTarget_ge`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityNormalize.lean:206:42: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityNormalize.lean:206:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ACZ/RigidityNormalize.lean:245:26: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityNormalize.lean:245:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ACZ/RigidityNormalize.lean:260:0: 'ACZ.Rigidity.normGraph_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityNormalize.lean:261:0: 'ACZ.Rigidity.normGraph_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityNormalize.lean:262:0: 'ACZ.Rigidity.lift_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3545/3645] Ran ACZ.RigidityNormalize:irArts
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Data.Fintype.Option` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Data.Finset.SymmDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Algebra.BigOperators.Option` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityNormalize.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3546/3645] Built ACZ.Sharpness (1.8s)
+warning: ACZ/Sharpness.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Sharpness.lean: imports `Mathlib.Data.Nat.Choose.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Sharpness.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Sharpness.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ACZ/Sharpness.lean:123:0: 'ACZ.sharpFamily_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Sharpness.lean:124:0: 'ACZ.sharpFamily_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Sharpness.lean:125:0: 'ACZ.acz_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3547/3645] Ran ACZ.Sharpness:irArts
+warning: ACZ/Sharpness.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Sharpness.lean: imports `Mathlib.Data.Nat.Choose.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Sharpness.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/Sharpness.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3548/3645] Built ACZ.RowPivots (2.0s)
+warning: ACZ/RowPivots.lean: imports `Mathlib.LinearAlgebra.LinearIndependent.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean: imports `Mathlib.LinearAlgebra.Matrix.Nonsingular` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean: imports `Mathlib.LinearAlgebra.Matrix.Adjugate` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean:58:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ACZ/RowPivots.lean:59:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: ACZ/RowPivots.lean:155:0: 'ACZ.exists_max_rowMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RowPivots.lean:156:0: 'ACZ.rowCoeffs_reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RowPivots.lean:157:0: 'ACZ.rowCoeffs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3549/3645] Ran ACZ.RowPivots:irArts
+warning: ACZ/RowPivots.lean: imports `Mathlib.LinearAlgebra.LinearIndependent.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean: imports `Mathlib.LinearAlgebra.Matrix.Nonsingular` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean: imports `Mathlib.LinearAlgebra.Matrix.Adjugate` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RowPivots.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3550/3645] Built ACZ.WeightedLevel (1.7s)
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Combinatorics.SetFamily.LYM` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Data.Rat.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean:72:8: automatically included section variable(s) unused in theorem `ACZ.mem_weightedLevel`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/WeightedLevel.lean:76:0: automatically included section variable(s) unused in theorem `ACZ.weightSum_le_card`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/WeightedLevel.lean:83:0: automatically included section variable(s) unused in theorem `ACZ.weightSum_sdiff`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/WeightedLevel.lean:183:0: 'ACZ.antichain_density_le_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/WeightedLevel.lean:184:0: 'ACZ.sperner_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/WeightedLevel.lean:185:0: 'ACZ.weightSum_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/WeightedLevel.lean:186:0: 'ACZ.weighted_level_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/WeightedLevel.lean:187:0: 'ACZ.weighted_level_union_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3551/3645] Ran ACZ.WeightedLevel:irArts
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Combinatorics.SetFamily.LYM` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Data.Rat.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/WeightedLevel.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3552/3645] Built ACZ.HeavyRank (1.0s)
+warning: ACZ/HeavyRank.lean:19:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/HeavyRank.lean:21:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/HeavyRank.lean:12:0: automatically included section variable(s) unused in theorem `ACZ.WeightFibers.weightSum_heavyRank`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/HeavyRank.lean:63:0: 'ACZ.WeightFibers.weightSum_heavyRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/HeavyRank.lean:64:0: 'ACZ.WeightFibers.weightedHeavyRank_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/HeavyRank.lean:65:0: 'ACZ.WeightFibers.weightedHeavyRank_density_le_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3554/3645] Built ACZ.RigidityProject (2.2s)
+warning: ACZ/RigidityProject.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityProject.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityProject.lean:68:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.project_weight`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityProject.lean:104:8: automatically included section variable(s) unused in theorem `ACZ.Rigidity.mem_supportNorm`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityProject.lean:114:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.norm_weight_le_one`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/RigidityProject.lean:188:0: 'ACZ.Rigidity.density_le_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityProject.lean:189:0: 'ACZ.Rigidity.density_norm_le_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityProject.lean:190:0: 'ACZ.Rigidity.density_le_half_of_nonunit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3555/3645] Ran ACZ.RigidityProject:irArts
+warning: ACZ/RigidityProject.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/RigidityProject.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3556/3645] Built ACZ.WeightFibers (2.2s)
+warning: ACZ/WeightFibers.lean:14:8: automatically included section variable(s) unused in theorem `ACZ.WeightFibers.mem_traceOn`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/WeightFibers.lean:32:0: automatically included section variable(s) unused in theorem `ACZ.WeightFibers.weightSum_traceOn`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/WeightFibers.lean:172:8: automatically included section variable(s) unused in theorem `_private.ACZ.WeightFibers.0.ACZ.WeightFibers.fiber_insert_split`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/WeightFibers.lean:261:17: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/WeightFibers.lean:261:21: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/WeightFibers.lean:261:21: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+info: ACZ/WeightFibers.lean:268:0: 'ACZ.WeightFibers.traceOn_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/WeightFibers.lean:269:0: 'ACZ.WeightFibers.weightedHeavyLight_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3558/3645] Built ACZ.CoordChart (2.5s)
+warning: ACZ/CoordChart.lean: imports `Mathlib.LinearAlgebra.Basis.VectorSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/CoordChart.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ACZ/CoordChart.lean:151:0: 'ACZ.exists_coordChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/CoordChart.lean:152:0: 'ACZ.complement_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3559/3645] Ran ACZ.CoordChart:irArts
+warning: ACZ/CoordChart.lean: imports `Mathlib.LinearAlgebra.Basis.VectorSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/CoordChart.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3560/3645] Built ACZ.FractionalFibers (2.1s)
+warning: ACZ/FractionalFibers.lean:12:0: automatically included section variable(s) unused in theorem `ACZ.WeightFibers.powerset_pair`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/FractionalFibers.lean:12:33: Variable name `hxy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hxy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACZ/FractionalFibers.lean:139:17: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/FractionalFibers.lean:139:17: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ACZ/FractionalFibers.lean:144:0: 'ACZ.WeightFibers.weightedFractional_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3562/3645] Built ACZ.PivotGraph (1.0s)
+warning: ACZ/PivotGraph.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/PivotGraph.lean:112:11: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACZ/PivotGraph.lean:112:13: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACZ/PivotGraph.lean:113:12: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ACZ/PivotGraph.lean:113:14: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ACZ/PivotGraph.lean:151:0: 'ACZ.CoordChart.model_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/PivotGraph.lean:152:0: 'ACZ.CoordChart.card_projectFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/PivotGraph.lean:153:0: 'ACZ.CoordChart.project_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3563/3645] Ran ACZ.PivotGraph:irArts
+warning: ACZ/PivotGraph.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3564/3645] Built ACZ.RigidityLayerPair (2.6s)
+warning: ACZ/RigidityLayerPair.lean:17:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.pair_trace_cases`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityLayerPair.lean:50:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.card_layer_split`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityLayerPair.lean:97:78: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityLayerPair.lean:97:78: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ACZ/RigidityLayerPair.lean:225:4: Unused tactic linter: `unfold binomProb at h₀ h₁ h₂` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: ACZ/RigidityLayerPair.lean:235:0: 'ACZ.Rigidity.layer_pair_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerPair.lean:236:0: 'ACZ.Rigidity.layer_pair_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerPair.lean:237:0: 'ACZ.Rigidity.layer_pair_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3566/3645] Built ACZ.RigidityFree (2.4s)
+warning: ACZ/RigidityFree.lean:109:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/RigidityFree.lean:111:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/RigidityFree.lean:124:2: Unused tactic linter: `unfold binomProb at hB` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityFree.lean:143:8: automatically included section variable(s) unused in theorem `_private.ACZ.RigidityFree.0.ACZ.Rigidity.bit_of_pair_fiber`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityFree.lean:218:4: Unused tactic linter: `unfold binomProb at hB` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: ACZ/RigidityFree.lean:269:0: 'ACZ.Rigidity.free_pair_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityFree.lean:270:0: 'ACZ.Rigidity.layer_free_pair_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3568/3645] Built ACZ.FullCube (2.4s)
+warning: ACZ/FullCube.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/FullCube.lean:37:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ACZ/FullCube.lean:64:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: ACZ/FullCube.lean:175:0: 'ACZ.cube_affine_kind' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/FullCube.lean:176:0: 'ACZ.fullCube_model_of_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3569/3645] Ran ACZ.FullCube:irArts
+warning: ACZ/FullCube.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3570/3645] Built ACZ.RigidityLayerGroups (2.1s)
+warning: ACZ/RigidityLayerGroups.lean:67:15: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ACZ/RigidityLayerGroups.lean:191:0: 'ACZ.Rigidity.eval_layer_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerGroups.lean:192:0: 'ACZ.Rigidity.layer_fiber_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3572/3645] Built ACZ.Pivots (2.0s)
+warning: ACZ/Pivots.lean:116:33: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/Pivots.lean:123:33: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/Pivots.lean:123:37: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/Pivots.lean:123:37: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ACZ/Pivots.lean:116:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ACZ/Pivots.lean:173:0: 'ACZ.exists_pivotCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3574/3645] Built ACZ.RigidityGroupBound (2.5s)
+warning: ACZ/RigidityGroupBound.lean:19:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/RigidityGroupBound.lean:121:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: ACZ/RigidityGroupBound.lean:175:0: 'ACZ.Rigidity.groupLimit_sq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityGroupBound.lean:176:0: 'ACZ.Rigidity.group_two_binom_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityGroupBound.lean:177:0: 'ACZ.Rigidity.layer_group_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3576/3645] Built ACZ.RigidityIntercept (5.2s)
+warning: ACZ/RigidityIntercept.lean:29:27: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ACZ/RigidityIntercept.lean:162:0: 'ACZ.Rigidity.affine_intercept_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityIntercept.lean:163:0: 'ACZ.Rigidity.normalized_weights_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityIntercept.lean:164:0: 'ACZ.Rigidity.affine_coefficients_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3578/3645] Built ACZ.UpperCoefficients (2.5s)
+warning: ACZ/UpperCoefficients.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperCoefficients.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperCoefficients.lean:53:15: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_zero, Finset.sum_const_zero, add_zero, zero_add, sum_mul_single_rat, sum_single_mul_rat] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/UpperCoefficients.lean:53:68: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zero_mul, mul_zero, Finset.sum_const_zero, add_zero, sum_mul_single_rat, sum_single_mul_rat] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ACZ/UpperCoefficients.lean:65:0: 'ACZ.PivotCertificate.exists_large_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/UpperCoefficients.lean:66:0: 'ACZ.PivotCertificate.singleton_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3579/3645] Ran ACZ.UpperCoefficients:irArts
+warning: ACZ/UpperCoefficients.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/UpperCoefficients.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3580/3645] Built ACZ.RankWitness (2.6s)
+warning: ACZ/RankWitness.lean:58:33: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RankWitness.lean:65:33: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RankWitness.lean:65:37: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RankWitness.lean:65:37: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ACZ/RankWitness.lean:58:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ACZ/RankWitness.lean:116:0: 'ACZ.exists_pivotCertificate_rankWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3582/3645] Built ACZ.FullCubeBlocks (4.2s)
+warning: ACZ/FullCubeBlocks.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/FullCubeBlocks.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/FullCubeBlocks.lean:130:0: automatically included section variable(s) unused in theorem `ACZ.eq_of_card_eq_erase_eq`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/FullCubeBlocks.lean:228:0: 'ACZ.FullCubeModel.match_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/FullCubeBlocks.lean:229:0: 'ACZ.FullCubeModel.restrict_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/FullCubeBlocks.lean:230:0: 'ACZ.FullCubeModel.restrict_surjective_of_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3583/3645] Ran ACZ.FullCubeBlocks:irArts
+warning: ACZ/FullCubeBlocks.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/FullCubeBlocks.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3584/3645] Built ACZ.RigidityLayerStructure (1.9s)
+warning: ACZ/RigidityLayerStructure.lean:14:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.layer_high_nonempty`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityLayerStructure.lean:94:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.card_inter_singleton_bit`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityLayerStructure.lean:98:10: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bit, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ACZ/RigidityLayerStructure.lean:160:0: 'ACZ.Rigidity.layer_coeff_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerStructure.lean:161:0: 'ACZ.Rigidity.layer_groups_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerStructure.lean:162:0: 'ACZ.Rigidity.layer_one_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3586/3645] Built ACZ.UpperCompare (2.2s)
+info: ACZ/UpperCompare.lean:129:0: 'ACZ.small_intercept_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/UpperCompare.lean:130:0: 'ACZ.force_density_of_large_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/UpperCompare.lean:131:0: 'ACZ.PivotCertificate.deficit_bound_of_intercept' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/UpperCompare.lean:132:0: 'ACZ.PivotCertificate.scaled_product_of_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3588/3645] Built ACZ.EqualityBlocks (2.1s)
+warning: ACZ/EqualityBlocks.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/EqualityBlocks.lean:37:38: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [FullCubeModel.rest, not_or, and_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/EqualityBlocks.lean:37:49: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [FullCubeModel.rest, not_or, and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ACZ/EqualityBlocks.lean:139:0: 'ACZ.binomProb_eq_p_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityBlocks.lean:140:0: 'ACZ.FullCubeModel.equality_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3589/3645] Ran ACZ.EqualityBlocks:irArts
+warning: ACZ/EqualityBlocks.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3590/3645] Built ACZ.RigidityLayerCanonical (2.1s)
+warning: ACZ/RigidityLayerCanonical.lean:47:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [he] at hu
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ACZ/RigidityLayerCanonical.lean:67:16: This simp argument is unused:
+  hy'.1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [V]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/RigidityLayerCanonical.lean:87:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.constant_pointCanonical`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/RigidityLayerCanonical.lean:137:8: `push Not` made no progress at `h✝`
+warning: ACZ/RigidityLayerCanonical.lean:119:53: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityLayerCanonical.lean:124:53: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityLayerCanonical.lean:129:53: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityLayerCanonical.lean:133:53: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ACZ/RigidityLayerCanonical.lean:119:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ACZ/RigidityLayerCanonical.lean:124:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ACZ/RigidityLayerCanonical.lean:129:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ACZ/RigidityLayerCanonical.lean:133:53: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ACZ/RigidityLayerCanonical.lean:182:0: 'ACZ.Rigidity.free_one_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerCanonical.lean:183:0: 'ACZ.Rigidity.one_bit_pointCanonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/RigidityLayerCanonical.lean:184:0: 'ACZ.Rigidity.layer_pointCanonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3592/3645] Built ACZ.EqualityCompare (2.4s)
+info: ACZ/EqualityCompare.lean:58:0: 'ACZ.force_density_of_ge_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3594/3645] Built ACZ.Rigidity (1.6s)
+warning: ACZ/Rigidity.lean:11:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.affVal_unitCoef`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/Rigidity.lean:17:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.affVal_const`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/Rigidity.lean:21:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.affVal_compl`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/Rigidity.lean:27:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.affine_identity_of_equal`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/Rigidity.lean:124:46: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/Rigidity.lean:127:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/Rigidity.lean:124:32: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hi, decide_true, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/Rigidity.lean:143:47: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/Rigidity.lean:145:54: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/Rigidity.lean:149:47: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/Rigidity.lean:151:54: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/Rigidity.lean:143:33: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h, decide_true, if_true, origBitForm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/Rigidity.lean:149:33: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h, decide_true, if_true, origBitForm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/Rigidity.lean:154:0: automatically included section variable(s) unused in theorem `ACZ.Rigidity.canonical_compl`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/Rigidity.lean:257:0: 'ACZ.Rigidity.normGraph_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Rigidity.lean:258:0: 'ACZ.Rigidity.affine_binary_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Rigidity.lean:259:0: 'ACZ.Rigidity.affine_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Rigidity.lean:260:0: 'ACZ.Rigidity.rigid_intercept' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3596/3645] Built ACZ.FullCubeClosure (3.6s)
+info: ACZ/FullCubeClosure.lean:113:0: 'ACZ.FullCubeModel.exactCross_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/FullCubeClosure.lean:114:0: 'ACZ.FullCubeModel.eq_matching_of_pair_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3598/3645] Built ACZ.Upper (2.0s)
+warning: ACZ/Upper.lean:60:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ACZ/Upper.lean:69:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: ACZ/Upper.lean:157:0: 'ACZ.PivotCertificate.rank_one_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Upper.lean:158:0: 'ACZ.PivotCertificate.density_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Upper.lean:159:0: 'ACZ.acz_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3600/3645] Built ACZ.IndependentExact (1.4s)
+warning: ACZ/IndependentExact.lean:10:15: Variable name `hℓ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hℓ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ACZ/IndependentExact.lean:17:0: acz_independent_exact.{u} (α : Type u) [Fintype α] [DecidableEq α] (ℓ : ℕ) (hℓ : 1 ≤ ℓ) (A B : Finset (Finset α)) :
+  (∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = ℓ) → A.card * B.card * 4 ^ ℓ ≤ (2 * ℓ).choose ℓ * 2 ^ Fintype.card α
+info: ACZ/IndependentExact.lean:18:0: 'acz_independent_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:19:0: ACZ.acz_product.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] {l : ℕ} (hl : 0 < l) (A B : Finset (Finset α))
+  (h : ACZ.ExactCross l A B) : A.card * B.card * 4 ^ l ≤ (2 * l).choose l * 2 ^ Fintype.card α
+info: ACZ/IndependentExact.lean:20:0: 'ACZ.acz_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:21:0: def ACZ.ExactCross.{u_1} : {α : Type u_1} → [DecidableEq α] → ℕ → Finset (Finset α) → Finset (Finset α) → Prop :=
+fun {α} [DecidableEq α] l A B => ∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = l
+info: ACZ/IndependentExact.lean:22:0: def ACZ.density.{u_1} : {α : Type u_1} → [Fintype α] → Finset (Finset α) → ℚ :=
+fun {α} [Fintype α] F => ↑F.card / 2 ^ Fintype.card α
+info: ACZ/IndependentExact.lean:23:0: def ACZ.p : ℕ → ℚ :=
+fun t => ↑((2 * t).choose t) / 4 ^ t
+info: ACZ/IndependentExact.lean:24:0: 'ACZ.p_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:25:0: 'ACZ.p_sq_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:26:0: 'ACZ.p_sq_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:27:0: 'ACZ.p_sq_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:28:0: 'ACZ.antichain_density_le_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:29:0: 'ACZ.weighted_level_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:30:0: 'ACZ.WeightFibers.weightedHeavyLight_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:31:0: 'ACZ.WeightFibers.weightedHeavyRank_density_le_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentExact.lean:32:0: 'ACZ.WeightFibers.weightedFractional_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3602/3645] Built ACZ.Dense (1.8s)
+warning: ACZ/Dense.lean:65:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ACZ/Dense.lean:102:12: This simp argument is unused:
+  Nat.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mul_left_comm, Nat.mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/Dense.lean:267:45: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [m, n]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ACZ/Dense.lean:279:0: 'ACZ.throughDelete_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Dense.lean:280:0: 'ACZ.throughDelete_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Dense.lean:281:0: 'ACZ.throughDelete_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Dense.lean:282:0: 'ACZ.dense_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Dense.lean:283:0: 'ACZ.zero_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Dense.lean:284:0: 'ACZ.exactMaximum_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Dense.lean:285:0: 'ACZ.exactMaximum_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3604/3645] Built ACZ.EqualityDensity (2.5s)
+warning: ACZ/EqualityDensity.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/EqualityDensity.lean:94:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: ACZ/EqualityDensity.lean:103:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: ACZ/EqualityDensity.lean:221:0: 'ACZ.PivotCertificate.equality_density_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityDensity.lean:222:0: 'ACZ.acz_equality_fullCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3605/3645] Ran ACZ.EqualityDensity:irArts
+warning: ACZ/EqualityDensity.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3606/3645] Built ACZ (1.4s)
+⚠ [3608/3645] Built ACZ.ZeroEquality (1.4s)
+warning: ACZ/ZeroEquality.lean:25:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at hm
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ACZ/ZeroEquality.lean:80:0: 'ACZ.zero_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3610/3645] Built ACZ.IndependentFull (1.9s)
+warning: ACZ/IndependentFull.lean: imports `Mathlib.Data.Fintype.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/IndependentFull.lean:89:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/IndependentFull.lean:89:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/IndependentFull.lean:92:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/IndependentFull.lean:92:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/IndependentFull.lean:191:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: ACZ/IndependentFull.lean:195:0: 'ACZ.acz_full_exact_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:196:0: 'ACZ.acz_full_exact_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:197:0: 'ACZ.acz_full_union_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:198:0: 'ACZ.acz_full_union_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:199:0: 'ACZ.acz_union_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:200:0: 'ACZ.exactMaximum_block_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:201:0: 'ACZ.exactMaximum_block_attained' depends on axioms: [propext]
+info: ACZ/IndependentFull.lean:202:0: 'ACZ.exactMaximum_union_block_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentFull.lean:203:0: 'ACZ.exactMaximum_union_block_attained' depends on axioms: [propext, Quot.sound]
+⚠ [3611/3645] Ran ACZ.IndependentFull:irArts
+warning: ACZ/IndependentFull.lean: imports `Mathlib.Data.Fintype.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3612/3645] Built ACZ.EqualityStructure (1.8s)
+warning: ACZ/EqualityStructure.lean:11:0: automatically included section variable(s) unused in theorem `ACZ.exists_extend_card`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/EqualityStructure.lean:157:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: ACZ/EqualityStructure.lean:232:0: 'ACZ.FullCubeModel.selector_count_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityStructure.lean:233:0: 'ACZ.FullCubeModel.sizes_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityStructure.lean:234:0: 'ACZ.FullCubeModel.sizes_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityStructure.lean:235:0: 'ACZ.acz_equality_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3614/3645] Built ACZ.EqualityConverse (1.9s)
+warning: ACZ/EqualityConverse.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/EqualityConverse.lean:31:21: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/EqualityConverse.lean:125:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/EqualityConverse.lean:128:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: ACZ/EqualityConverse.lean:220:0: 'ACZ.FullCubeModel.realize_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityConverse.lean:221:0: 'ACZ.EqualityForm.product_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/EqualityConverse.lean:222:0: 'ACZ.acz_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3615/3645] Ran ACZ.EqualityConverse:irArts
+warning: ACZ/EqualityConverse.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [3616/3645] Built ACZ.Complete (1.3s)
+info: ACZ/Complete.lean:4:0: ACZ.acz_full_union_upper.{u} (α : Type u) [Fintype α] [DecidableEq α] (δ : ℕ) (A B : Finset (Finset α))
+  (hδ : δ ≤ Fintype.card α) (h : ∀ a ∈ A, ∀ b ∈ B, (a ∪ b).card = δ) :
+  A.card * B.card ≤
+    if 2 * δ ≤ Fintype.card α then (Fintype.card α).choose δ
+    else (2 * (Fintype.card α - δ)).choose (Fintype.card α - δ) * 2 ^ (2 * δ - Fintype.card α)
+info: ACZ/Complete.lean:5:0: ACZ.acz_full_union_attained.{u} (α : Type u) [Fintype α] [DecidableEq α] (δ : ℕ) (hδ : δ ≤ Fintype.card α) :
+  ∃ A B,
+    (∀ a ∈ A, ∀ b ∈ B, (a ∪ b).card = δ) ∧
+      A.card * B.card =
+        if 2 * δ ≤ Fintype.card α then (Fintype.card α).choose δ
+        else (2 * (Fintype.card α - δ)).choose (Fintype.card α - δ) * 2 ^ (2 * δ - Fintype.card α)
+info: ACZ/Complete.lean:6:0: ACZ.exactMaximum_union_block_upper {n δ m : ℕ} (hδ : δ ≤ n) (hm : m ≤ δ) :
+  2 ^ m * (n - m).choose (δ - m) ≤ if 2 * δ ≤ n then n.choose δ else (2 * (n - δ)).choose (n - δ) * 2 ^ (2 * δ - n)
+info: ACZ/Complete.lean:7:0: ACZ.exactMaximum_union_block_attained {n δ : ℕ} (hδ : δ ≤ n) :
+  ∃ m ≤ δ,
+    2 ^ m * (n - m).choose (δ - m) = if 2 * δ ≤ n then n.choose δ else (2 * (n - δ)).choose (n - δ) * 2 ^ (2 * δ - n)
+info: ACZ/Complete.lean:8:0: ACZ.acz_equality_iff.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] {l : ℕ} (hl : 0 < l) (A B : Finset (Finset α)) :
+  ACZ.ExactCross l A B ∧ A.card * B.card * 4 ^ l = (2 * l).choose l * 2 ^ Fintype.card α ↔
+    Nonempty (ACZ.EqualityForm l A B) ∨ Nonempty (ACZ.EqualityForm l B A)
+info: ACZ/Complete.lean:9:0: 'ACZ.acz_full_union_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Complete.lean:10:0: 'ACZ.acz_full_union_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/Complete.lean:11:0: 'ACZ.acz_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3618/3645] Built ACZ.DenseEqualityBase (1.5s)
+warning: ACZ/DenseEqualityBase.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ACZ/DenseEqualityBase.lean:118:0: 'ACZ.FullCubeModel.eq_singleton_of_selector_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/DenseEqualityBase.lean:119:0: 'ACZ.layer_of_singleton_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/DenseEqualityBase.lean:120:0: 'ACZ.dense_equality_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3619/3645] Ran ACZ.DenseEqualityBase:irArts
+warning: ACZ/DenseEqualityBase.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3620/3645] Built ACZ.BlockPartitionDefs (1.7s)
+warning: ACZ/BlockPartitionDefs.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/BlockPartitionDefs.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/BlockPartitionDefs.lean:32:0: automatically included section variable(s) unused in theorem `ACZ.singleton_eq_of_card_one`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPartitionDefs.lean:41:0: automatically included section variable(s) unused in theorem `ACZ.eq_pair_of_card_two`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPartitionDefs.lean:50:0: automatically included section variable(s) unused in theorem `ACZ.mem_inter_singleton_iff_card`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPartitionDefs.lean:54:10: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ACZ/BlockPartitionDefs.lean:58:0: automatically included section variable(s) unused in theorem `ACZ.inter_pair_card_one`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPartitionDefs.lean:70:0: automatically included section variable(s) unused in theorem `ACZ.whole_pair_iff`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPartitionDefs.lean:96:0: automatically included section variable(s) unused in theorem `ACZ.whole_singleton`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/BlockPartitionDefs.lean:172:0: 'ACZ.BlockPartitionForm.exactCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3621/3645] Ran ACZ.BlockPartitionDefs:irArts
+warning: ACZ/BlockPartitionDefs.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/BlockPartitionDefs.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3622/3645] Built ACZ.DenseEquality (1.7s)
+warning: ACZ/DenseEquality.lean:18:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ACZ/DenseEquality.lean:214:0: 'ACZ.throughDelete_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/DenseEquality.lean:215:0: 'ACZ.dense_equality_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/DenseEquality.lean:216:0: 'ACZ.dense_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3624/3645] Built ACZ.BlockPieces (1.5s)
+warning: ACZ/BlockPieces.lean:79:0: automatically included section variable(s) unused in theorem `ACZ.blockHead_subset`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPieces.lean:85:0: automatically included section variable(s) unused in theorem `ACZ.blockHead_card`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPieces.lean:88:0: automatically included section variable(s) unused in theorem `ACZ.blockHead_disjoint_sdiff`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ACZ/BlockPieces.lean:112:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/BlockPieces.lean:131:29: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/BlockPieces.lean:143:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/BlockPieces.lean:169:46: This simp argument is unused:
+  Finset.sum_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BlockPartitionForm.doubleBlocks]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ACZ/BlockPieces.lean:184:0: 'ACZ.BlockPartitionForm.stitch_inter_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockPieces.lean:185:0: 'ACZ.blockChoice_of_inter_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockPieces.lean:186:0: 'ACZ.BlockPartitionForm.card_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3626/3645] Built ACZ.BlockStandardGeometry (1.6s)
+info: ACZ/BlockStandardGeometry.lean:175:0: 'ACZ.FullCubeModel.stdBlocks_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockStandardGeometry.lean:176:0: 'ACZ.FullCubeModel.stdBlock_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockStandardGeometry.lean:177:0: 'ACZ.FullCubeModel.stdPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3628/3645] Built ACZ.ExactMaximumEquality (1.4s)
+warning: ACZ/ExactMaximumEquality.lean:55:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/ExactMaximumEquality.lean:77:45: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: ACZ/ExactMaximumEquality.lean:88:0: 'ACZ.exactMaximum_scaled' depends on axioms: [propext, Quot.sound]
+info: ACZ/ExactMaximumEquality.lean:89:0: 'ACZ.exactMaximum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/ExactMaximumEquality.lean:90:0: 'ACZ.DenseEqualityForm.exactCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/ExactMaximumEquality.lean:91:0: 'ACZ.exactMaximum_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3630/3645] Built ACZ.BlockCardinality (1.7s)
+warning: ACZ/BlockCardinality.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ACZ/BlockCardinality.lean:109:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/BlockCardinality.lean:114:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/BlockCardinality.lean:158:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/BlockCardinality.lean:167:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/BlockCardinality.lean:178:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/BlockCardinality.lean:183:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: ACZ/BlockCardinality.lean:220:0: 'ACZ.BlockPartitionForm.card_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockCardinality.lean:221:0: 'ACZ.BlockPartitionForm.card_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockCardinality.lean:222:0: 'ACZ.BlockPartitionForm.product_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3631/3645] Ran ACZ.BlockCardinality:irArts
+warning: ACZ/BlockCardinality.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [3632/3645] Built ACZ.BlockStandard (1.0s)
+info: ACZ/BlockStandard.lean:224:0: 'ACZ.FullCubeModel.std_mem_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockStandard.lean:225:0: 'ACZ.FullCubeModel.std_mem_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockStandard.lean:226:0: 'ACZ.EqualityForm.blockPartition_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3634/3645] Built ACZ.IndependentEqualityAll (1.5s)
+info: ACZ/IndependentEqualityAll.lean:55:0: 'IndependentACZEquality.literal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentEqualityAll.lean:56:0: 'IndependentACZEquality.literal_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/IndependentEqualityAll.lean:57:0: 'IndependentACZEquality.literal_exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3636/3645] Built ACZ.BlockExceptional (2.2s)
+warning: ACZ/BlockExceptional.lean:225:33: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/BlockExceptional.lean:225:41: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/BlockExceptional.lean:225:33: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/BlockExceptional.lean:225:41: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/BlockExceptional.lean:225:33: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/BlockExceptional.lean:225:41: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/BlockExceptional.lean:225:33: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: ACZ/BlockExceptional.lean:225:41: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: ACZ/BlockExceptional.lean:213:0: automatically included section variable(s) unused in theorem `ACZ.two_blocks_whole_one`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/BlockExceptional.lean:310:0: 'ACZ.FullCubeModel.exceptional_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockExceptional.lean:311:0: 'ACZ.FullCubeModel.exceptional_mem_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockExceptional.lean:312:0: 'ACZ.EqualityForm.blockPartition_exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockExceptional.lean:313:0: 'ACZ.EqualityForm.to_blockPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3638/3645] Built ACZ.CompleteAll (1.7s)
+info: ACZ/CompleteAll.lean:3:0: ACZ.exactMaximum_equality_iff.{u} {α : Type u} [Fintype α] [DecidableEq α] {l : ℕ} (hln : l ≤ Fintype.card α)
+  (A B : Finset (Finset α)) :
+  ACZ.ExactCross l A B ∧ A.card * B.card = ACZ.exactMaximum (Fintype.card α) l ↔
+    (l = 0 ∧ ∃ P Q, Disjoint P Q ∧ P ∪ Q = Finset.univ ∧ A = P.powerset ∧ B = Q.powerset) ∨
+      0 < l ∧ Fintype.card α < 2 * l ∧ ACZ.DenseEqualityForm l A B ∨
+        0 < l ∧ 2 * l ≤ Fintype.card α ∧ (Nonempty (ACZ.EqualityForm l A B) ∨ Nonempty (ACZ.EqualityForm l B A))
+info: ACZ/CompleteAll.lean:4:0: 'ACZ.exactMaximum_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/CompleteAll.lean:5:0: 'IndependentACZEquality.literal_exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3640/3645] Built ACZ.BlockLiteral (1.8s)
+warning: ACZ/BlockLiteral.lean:50:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ACZ/BlockLiteral.lean:57:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ACZ/BlockLiteral.lean:38:0: automatically included section variable(s) unused in theorem `ACZ.scaled_eq_iff_piecewise`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ACZ/BlockLiteral.lean:191:0: 'ACZ.equalityForm_iff_blockPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockLiteral.lean:192:0: 'ACZ.acz_block_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockLiteral.lean:193:0: 'ACZ.scaled_eq_iff_piecewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockLiteral.lean:194:0: 'ACZ.acz_exactMaximum_block_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockLiteral.lean:195:0: 'ACZ.blockPartition_iff_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockLiteral.lean:196:0: 'IndependentACZBlockEquality.literal_theorem3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/BlockLiteral.lean:197:0: 'IndependentACZBlockEquality.literal_exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3642/3645] Built ACZ.BlockBoundary (1.5s)
+info: ACZ/BlockBoundary.lean:89:0: 'ACZ.BlockPartitionForm.boundary_degenerates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3644/3645] Built ACZ.CompleteLiteralAll (1.4s)
+info: ACZ/CompleteLiteralAll.lean:5:0: 'ACZ.equalityForm_iff_blockPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/CompleteLiteralAll.lean:6:0: 'ACZ.BlockPartitionForm.boundary_degenerates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/CompleteLiteralAll.lean:7:0: 'IndependentACZBlockEquality.literal_theorem3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ACZ/CompleteLiteralAll.lean:8:0: 'IndependentACZBlockEquality.literal_exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3645 jobs).

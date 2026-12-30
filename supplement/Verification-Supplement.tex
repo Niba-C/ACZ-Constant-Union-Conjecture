@@ -1,60 +1,234 @@
-\documentclass[11pt]{article}
-\usepackage[margin=1.05in]{geometry}
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb}
+\usepackage{lmodern,amsmath,amssymb,microtype,booktabs}
 \usepackage[hidelinks]{hyperref}
-\newcommand{\card}[1]{\lvert#1\rvert}
-\title{Exact cross-intersection and the constant-union conjecture\\\large Formal verification supplement}
-\author{Shaohang Ni\\\small Project initiator and coordinator}
-\date{29 December 2026}
+\hypersetup{pdftitle={Exact cross-intersection and the constant-union conjecture: formal verification supplement},pdfauthor={Shaohang Ni}}
+\newcommand{\code}[1]{{\small\ttfamily\detokenize{#1}}}
+\newcommand{\decl}[3]{\par\medskip\noindent\makebox[2em][l]{\textbf{#1}}\code{#2}\par\nobreak\noindent\hangindent=2em\hangafter=0 #3\par}
+\newcommand{\pow}{\mathcal P}
+\newcommand{\fA}{\mathcal A}
+\newcommand{\fB}{\mathcal B}
+\newcommand{\M}{M_{\cap}(n,\ell)}
+\newcommand{\N}{M_{\cup}(n,\delta)}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
 \begin{document}
-\maketitle
-This supplement records verification milestones and reproducibility evidence for the research manuscript. It is not a substitute for the ordinary mathematical proof or an independent determination of priority.
-\input{verification-history.tex}
+\begin{center}
+{\large Exact cross-intersection and the constant-union conjecture\par}
+\medskip
+{\LARGE\bfseries Formal verification supplement\par}
+\medskip
+Shaohang Ni\quad$\cdot$\quad Project initiator and coordinator
+\end{center}
+\section{What the formal statements assert}
 
-\paragraph{Clean-source replay.}
-A new project was created from the frozen source manifest, with the pinned dependency cache but no existing project build. The native build succeeded with 3615 jobs. The eleven named declarations were then re-exported and checked by both external kernels. Their export (1,886,102 NDJSON lines; 99,724,121 bytes) was byte-identical to the earlier frozen compressed export. The SHA-256 of the uncompressed proof is
-\begin{verbatim}
-1f45ca1eed81e07b9ea353568c759c21b27ba2910753a84db747407a45ab43ee
-\end{verbatim}
-The strict nanoda and verified con-ron checks accepted 18,447 and 17,315 declarations, respectively, with successful exit status. The former reported one pretty-print diagnostic, unrelated to type checking. Reproduction commands, the source manifest, and the complete logs accompany the Lean project.
+Let $U$ be a finite type of cardinality $n$, with decidable equality.
+A family is a finite set of finite subsets of $U$. In particular, neither
+repetitions nor implicit weights enter the count. Write $P=|\fA||\fB|$,
+and let $C_\ell$ mean that $|A\cap B|=\ell$ for every $A\in\fA$,
+$B\in\fB$. For $\ell>0$ the two arithmetic predicates used below are
+\[
+   4^\ell P\le \binom{2\ell}{\ell}2^n
+   \quad\text{and}\quad
+   4^\ell P= \binom{2\ell}{\ell}2^n .
+\]
+We call these the scaled bound and scaled equality. The multiplier
+avoids subtraction in natural-number exponents when $n<2\ell$.
+The exact maximum function in Lean uses $\binom n\ell$ if $n\le2\ell$
+and $\binom{2\ell}\ell 2^{n-2\ell}$ otherwise. At $n=2\ell$ the
+expressions coincide.
 
-\paragraph{All-parameter extremizer classification, final extension.}
-Six source files were added to the clean-source replay; all of the original
-sources remained byte-identical. The integrated target
-\texttt{ACZ.CompleteAll} succeeded with 3627 jobs. The full source contains 46
-Lean files and 7250 lines, with 144 standard foundational axiom reports
-(129 distinct declarations). It now also verifies the literal actual-family
-classifications for zero and dense intersection sizes, and combines them
-with the original uniform equality theorem. Seventeen named declarations
-were exported, comprising 1,910,710 NDJSON lines and 100,998,653 bytes.
-Both external kernels accepted the export (strict nanoda: 18,516
-declarations; verified con-ron: 17,384 declarations). An independent repeat
-export had identical bytes. The SHA-256 of the uncompressed final export is
-\begin{verbatim}
-8601c1b9e303630cf576ef53c47995755f4b1d796cc1824b1f107d9100b03d2e
-\end{verbatim}
-The theorem names and complete native and external verification logs are
-included in the accompanying candidate. The earlier senior review preceded
-this additive equality extension; the new equality proofs received separate
-ordinary mathematical review and native and external kernel checks.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Article & Export entries & What to check\\
+\midrule
+Theorem 1.1 & 1--3, 19, 21--22 & Upper bound and sharp range\\
+Theorem 1.2 & 5--11 & Both maxima, witnesses, ACZ formula\\
+Theorem 1.3 & 4, 18--19, 22 & Equivalence with explicit blocks\\
+Corollary 1.4 & 12--17, 20--21, 23 & All feasible parameters and both orders\\
+\bottomrule
+\end{tabular}
+\end{center}
 
-\paragraph{Neon review and literal block equivalence.}
-An independent Gemini Neon audit accepted the main mathematical proof
-and the actual Lean signatures, but pointed out the remaining translation
-between the full-cube equality model and the explicit block partition.
-The nine additive files now discharge this translation and the reverse
-implication, including all three exceptional orientations and the
-boundary degeneration. The new native target
-\texttt{ACZ.CompleteLiteralAll} passed 3645 jobs, 55 source files
-(8848 lines), 173 printed standard-axiom reports (154 distinct).
-Twenty-three selected declarations were exported (103997658 bytes,
-1967819 lines); Nanoda checked 18681 and con-ron in verified mode
-accepted 17547 declarations. The uncompressed SHA-256 is
+\paragraph{Reading the proof.}
+The 23 entries on the next two pages are the roots, in export order.
+Start with entries 2, 5--8, 22 and 23 for statements about actual sets.
+The other entries make it possible to inspect intermediate descriptions.
+The term \emph{literal} refers to spelling out predicates. Several roots
+reuse earlier proofs. The historical name \code{literal_theorem3}
+corresponds to Theorem 1.3 in the revised article.
+
+\paragraph{Limits of the correspondence.}
+For Lemma 3.1 the declaration \code{ACZ.Rigidity.affine_rigidity} works over
+$\mathbb Q$ with the exact test $1<|r|\rho^2$. A spanning binary
+domain contains an affine basis. Interpolation on that basis forces
+rational coefficients for every affine function binary there.
+Rational difference vectors also suffice in Lemma 4.1. The real
+formulations follow by these elementary observations.
+The finite deletion argument and the direct restriction in Section 6
+prove the same bound by different routes. Complementation gives the
+union extremizers from entry 23. The export does not contain a separate
+literal classification for unions or a theorem listing all tied $m$.
+
+\newpage
+\section{Bounds and attainment}
+
+Write $F_m=2^m\binom{n-m}{\delta-m}$ for $0\le m\le\delta\le n$.
+In entries 7--11 the common union value is
+\[
+   N=\begin{cases}
+   \binom n\delta,&2\delta\le n,\\
+   2^{2\delta-n}\binom{2(n-\delta)}{n-\delta},&2\delta>n .
+   \end{cases}
+\]
+The statement $N=\max_m F_m$ follows by combining entries 10 and 11.
+Entries 7 and 8 identify $N$ as the optimum over actual families.
+\par\smallskip
+\decl{01}{ACZ.acz_product}{For $\ell>0$ and $C_\ell$, the scaled bound holds. No nonemptiness assumption is required.}
+\decl{02}{acz_independent_exact}{Restates entry 1 using quantified membership and intersection cardinalities, with no structural or nonemptiness hypothesis.}
+\decl{03}{ACZ.acz_attains}{For $\ell>0$ and $n\ge2\ell-1$, two nonempty families exist with $C_\ell$ and scaled equality. Necessity follows from the block count in entry 22.}
+\decl{04}{ACZ.acz_equality_iff}{For $\ell>0$, the conjunction of $C_\ell$ and scaled equality is equivalent to the internal full-cube description \code{EqualityForm} in either orientation.}
+\decl{05}{ACZ.acz_full_exact_upper}{For any natural $\ell$, $C_\ell$ implies the piecewise bound $P\le\M$, with the arithmetic expression written out.}
+\decl{06}{ACZ.acz_full_exact_attained}{For each natural $\ell$ an exactly cross-intersecting pair realizes that value. For $\ell>n$ the value is zero and an empty family is allowed.}
+\decl{07}{ACZ.acz_full_union_upper}{For $\delta\le n$, constant cross union of size $\delta$ implies $P\le N$.}
+\decl{08}{ACZ.acz_full_union_attained}{For $\delta\le n$ there is a pair with constant cross union of size $\delta$ and $P=N$.}
+\decl{09}{ACZ.acz_union_impossible}{For $\delta>n$, any such pair has $P=0$.}
+\decl{10}{ACZ.exactMaximum_union_block_upper}{For every $m\le\delta\le n$, the numerical term $F_m$ is at most $N$.}
+\decl{11}{ACZ.exactMaximum_union_block_attained}{For $\delta\le n$ some $m\le\delta$ gives $F_m=N$. The proof uses $m=0$ or $m=2\delta-n$ according to the branch above.}
+
+\newpage
+\section{Equality and the block description}
+
+Write $D_\ell$ for $\{U\}$ paired with $\binom U\ell$ in either order.
+A partition into $X,Y$ and disjoint blocks of size one or two is
+understood to cover $U$. A free part may be empty.
+
+\decl{12}{ACZ.zero_equality_iff}{Under $C_0$, $P=2^n$ if and only if the families are the two power sets of complementary parts of $U$.}
+\decl{13}{ACZ.dense_equality_iff}{Under $C_\ell$ with $0<\ell\le n\le 2\ell-1$, equality $P=\binom n\ell$ is equivalent to $D_\ell$.}
+\decl{14}{ACZ.exactMaximum_equality_iff}{For $\ell\le n$, $C_\ell$ and $P=\M$ together are equivalent to the appropriate zero, dense or full-cube case. The last begins at $2\ell\le n$ for $\ell>0$.}
+\decl{15}{IndependentACZEquality.literal_zero}{Combines $C_0$ and the product equality on the left and explicitly quantifies the two complementary parts on the right.}
+\decl{16}{IndependentACZEquality.literal_dense}{For $0<\ell\le n<2\ell$, expresses both directions of the characterization by $D_\ell$, including the exact intersection condition on the left.}
+\decl{17}{IndependentACZEquality.literal_exact_maximum}{Expands the arithmetic, zero and dense cases of entry 14. The final branch still uses \code{ACZ.EqualityForm}.}
+\decl{18}{ACZ.equalityForm_iff_blockPartition}{For $\ell>0$, the internal full-cube and block descriptions are equivalent after allowing exchange. The bridge handles the unnormalized exceptional sizes $(1,2),(2,1),(2,2)$.}
+\decl{19}{ACZ.acz_block_equality_iff}{For $\ell>0$, $C_\ell$ and scaled equality together are equivalent to the block description in either order.}
+\decl{20}{ACZ.acz_exactMaximum_block_equality_iff}{For $\ell\le n$, replaces the full-cube branch by blocks, placing $n=2\ell-1$ in the block branch when $\ell>0$.}
+\decl{21}{ACZ.BlockPartitionForm.boundary_degenerates}{An oriented block witness at $n=2\ell-1$, $\ell>0$, has every singleton as a block and empty free parts. It gives $\fA=\{U\}$ and $\fB=\binom U\ell$.}
+\decl{22}{IndependentACZBlockEquality.literal_theorem3}{Expands entry 19. The block count, sizes, disjointness, coverage, permitted supports and both membership equivalences are explicit. The number $\tau$ is the number of doubletons.}
+\decl{23}{IndependentACZBlockEquality.literal_exact_maximum}{Expands entry 20 with literal sets throughout. The final disjunction allows either family to select one point per block.}
+
+\newpage
+\section{Reproducing the formal check}
+
+\paragraph{Inputs.}
+The proof sources match the
+\href{https://github.com/Niba-C/ACZ-Constant-Union-Conjecture/tree/7f61abbc97487f7edd27b102deced9a6806cf57c}{pinned GitHub revision}.
+They comprise 55 Lean files (8,848 lines, including the root).
+The 59 entries of \code{lean/SHA256SUMS} cover those files, the toolchain
+pin, Lake configuration, dependency lock and original shell script.
+The directory \code{evidence/} holds the ordered list, small kernel logs
+and reference measurements. \textbf{The proof export is omitted from
+both the public repository and the source package.} It can be generated locally.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Component & Version or revision & Identification\\
+\midrule
+Lean / Lake & 4.36.0 / 5.0.0-src+611c117 & \code{611c117b}\\
+Mathlib & \code{fc4f59e577fe} & Locked Git commit\\
+\code{leanexport} & 3.1.0 & Exporter and format metadata\\
+Nanoda & 0.4.17 & \code{4c544ed4099c}\\
+con-ron & 0.1.0 & \code{cb54c9a4e5f6}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Use Python 3.9 or newer, Git, Elan and a fresh output directory.
+Run from the package root. The first command works offline without
+Lean. Fetch the locked Git revisions once, then use a fresh clone of
+each for the build. The command below compiles the required dependency
+modules from source using the official Lean toolchain.
 \begin{verbatim}
-51b7d2afe010377f0bc0462e0bfd0bc43554bd08ffe4c9e9b56fbb447be5b169
+python3 tools/replay.py --inputs-only --out input-check
+elan toolchain install leanprover/lean4:v4.36.0
+python3 tools/fetch_pins.py pinned-sources
+MATHLIB_NO_CACHE_ON_UPDATE=1 python3 tools/replay.py \
+    --git-sources pinned-sources --out full-run
 \end{verbatim}
-The full logs, new literal declarations, and source manifest accompany
-this revision. This is an AI-assisted research draft, not a peer-reviewed
-publication.
+Full mode builds \code{+ACZ.CompleteLiteralAll}, checks the
+dependency revisions and queries the types and axiom dependencies
+of all 23 roots. It then requests two exports, compares their digests
+and runs Nanoda and con-ron on the first. See \code{REPLAY.md} for
+the source pins, the original command sequence and the expected
+outputs. The reference export has 1,967,819 lines, 103,997,658 bytes
+and the following SHA-256 digest before compression.
+\begin{center}
+\code{51b7d2afe010377f0bc0462e0bfd0bc43554bd08ffe4c9e9b56fbb447be5b169}
+\end{center}
+
+\paragraph{What the checks cover.}
+The permitted axiom set is \code{propext}, \code{Classical.choice}
+and \code{Quot.sound}. The 173 source queries refer to 154 distinct
+names after namespace resolution. The export contains the dependencies of
+the selected roots, which need not exhaust all declarations in every
+module. The kernels count declarations differently. In particular,
+con-ron reports its handling of \code{Lean.Syntax} and the declarations \code{Nat.mul._f} and \code{Nat.mul} in \code{evidence/con-ron.log}. Kernel acceptance checks a
+formal statement and its derivation. Interpreting the statement
+and assessing priority require separate examination.
+
+\newpage
+\section{Verification record and finite checks}
+
+\paragraph{Two clean Linux builds.}
+In separate project directories, the driver cloned nine dependencies
+at the locked revisions and ran \code{lake build +ACZ.CompleteLiteralAll}.
+The first build used 1,760 files from the Mathlib cache and completed
+3,645 jobs. The second compiled the required dependency modules
+from source without that cache and completed 3,652 jobs.
+Neither used pre-existing ACZ objects. Each produced 55 ACZ
+\code{.olean} files and 274 warning lines, including deprecation and
+linter messages. The first attempt on the host, before installation
+of the pinned toolchain, stopped because Lean was unavailable.
+
+\paragraph{Statements and axioms.}
+Both builds gave the same types and axiom lists for all 23 roots.
+The additional \code{tools/AuditAll.lean} check traversed the 1,100
+constants recorded by the project modules using \code{Lean.collectAxioms}.
+Of these, 907 were theorem records, including generated auxiliaries.
+Only the three permitted axioms occurred. See \code{records/} for both
+build logs, declaration reports, checker outputs and file digests.
+
+\paragraph{External checks.}
+The four exports, two per build, were byte-identical and matched the
+repository digest. For each build Nanoda checked 18,681 declarations
+without errors and con-ron accepted 17,547 in verified mode.
+The original shell script independently regenerated the same bytes
+and reproduced the historical Nanoda printing diagnostic. Enabling
+\code{pp_to_stdout} supplied a destination for the axiom list and
+resolved the diagnostic without changing the allowlist.
+The historical logs in \code{evidence/} are kept separately.
+
+\paragraph{An independent finite test.}
+For each $0\le\ell\le n\le8$, join two subsets when their intersection
+has size $\ell$. For a family $S$, let $N(S)$ be its common neighbourhood.
+At a positive maximum both sides must be each other's common
+neighbourhoods, since any missing compatible set could be added.
+
+Let $L$ be the largest degree of a single vertex. A singleton and
+its neighbours attain $L$, so a larger side of an optimum has size
+at least $\lceil\sqrt L\rceil$. Starting with the entire vertex set,
+intersect successively with individual neighbourhoods, keeping both
+the old and new sets. Discard intersections below this threshold.
+Further intersections can only shrink them. This lists every possible
+larger side. Pair each survivor $S$ with $N(S)$ and retain the largest
+products in both orders. No conjectured bound enters this search.
+
+The Python 3.10+ program \code{checks/finite.py} compared these pairs with a separate
+enumeration of the stated models on labelled ground sets. For $n\le4$
+it also tried every nonempty left family. Across the 45 parameter pairs,
+the two formulas and all 114,927 ordered maximizing pairs agreed.
+Two runs gave identical CSV files. Details are in
+\code{checks/extrema.csv}. This is a finite test only.
 \end{document}

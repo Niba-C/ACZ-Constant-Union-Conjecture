@@ -1,0 +1,185 @@
+{
+  "ACZ.acz_product": {
+    "signature": "ACZ.acz_product.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] {l : ℕ} (hl : 0 < l) (A B : Finset (Finset α))\n  (h : ACZ.ExactCross l A B) : A.card * B.card * 4 ^ l ≤ (2 * l).choose l * 2 ^ Fintype.card α",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "acz_independent_exact": {
+    "signature": "acz_independent_exact.{u} (α : Type u) [Fintype α] [DecidableEq α] (ℓ : ℕ) (hℓ : 1 ≤ ℓ) (A B : Finset (Finset α)) :\n  (∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = ℓ) → A.card * B.card * 4 ^ ℓ ≤ (2 * ℓ).choose ℓ * 2 ^ Fintype.card α",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.acz_attains": {
+    "signature": "ACZ.acz_attains.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] {l : ℕ} (hl : 0 < l)\n  (hn : 2 * l - 1 ≤ Fintype.card α) :\n  ∃ A B,\n    A.Nonempty ∧ B.Nonempty ∧ ACZ.ExactCross l A B ∧ A.card * B.card * 4 ^ l = (2 * l).choose l * 2 ^ Fintype.card α",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.acz_equality_iff": {
+    "signature": "ACZ.acz_equality_iff.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] {l : ℕ} (hl : 0 < l) (A B : Finset (Finset α)) :\n  ACZ.ExactCross l A B ∧ A.card * B.card * 4 ^ l = (2 * l).choose l * 2 ^ Fintype.card α ↔\n    Nonempty (ACZ.EqualityForm l A B) ∨ Nonempty (ACZ.EqualityForm l B A)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.acz_full_exact_upper": {
+    "signature": "ACZ.acz_full_exact_upper.{u} (α : Type u) [Fintype α] [DecidableEq α] (l : ℕ) (A B : Finset (Finset α))\n  (h : ∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = l) :\n  A.card * B.card ≤\n    if Fintype.card α ≤ 2 * l then (Fintype.card α).choose l else (2 * l).choose l * 2 ^ (Fintype.card α - 2 * l)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.acz_full_exact_attained": {
+    "signature": "ACZ.acz_full_exact_attained.{u} (α : Type u) [Fintype α] [DecidableEq α] (l : ℕ) :\n  ∃ A B,\n    (∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = l) ∧\n      A.card * B.card =\n        if Fintype.card α ≤ 2 * l then (Fintype.card α).choose l else (2 * l).choose l * 2 ^ (Fintype.card α - 2 * l)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.acz_full_union_upper": {
+    "signature": "ACZ.acz_full_union_upper.{u} (α : Type u) [Fintype α] [DecidableEq α] (δ : ℕ) (A B : Finset (Finset α))\n  (hδ : δ ≤ Fintype.card α) (h : ∀ a ∈ A, ∀ b ∈ B, (a ∪ b).card = δ) :\n  A.card * B.card ≤\n    if 2 * δ ≤ Fintype.card α then (Fintype.card α).choose δ\n    else (2 * (Fintype.card α - δ)).choose (Fintype.card α - δ) * 2 ^ (2 * δ - Fintype.card α)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.acz_full_union_attained": {
+    "signature": "ACZ.acz_full_union_attained.{u} (α : Type u) [Fintype α] [DecidableEq α] (δ : ℕ) (hδ : δ ≤ Fintype.card α) :\n  ∃ A B,\n    (∀ a ∈ A, ∀ b ∈ B, (a ∪ b).card = δ) ∧\n      A.card * B.card =\n        if 2 * δ ≤ Fintype.card α then (Fintype.card α).choose δ\n        else (2 * (Fintype.card α - δ)).choose (Fintype.card α - δ) * 2 ^ (2 * δ - Fintype.card α)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.acz_union_impossible": {
+    "signature": "ACZ.acz_union_impossible.{u} (α : Type u) [Fintype α] [DecidableEq α] (δ : ℕ) (A B : Finset (Finset α))\n  (hδ : Fintype.card α < δ) (h : ∀ a ∈ A, ∀ b ∈ B, (a ∪ b).card = δ) : A.card * B.card = 0",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.exactMaximum_union_block_upper": {
+    "signature": "ACZ.exactMaximum_union_block_upper {n δ m : ℕ} (hδ : δ ≤ n) (hm : m ≤ δ) :\n  2 ^ m * (n - m).choose (δ - m) ≤ if 2 * δ ≤ n then n.choose δ else (2 * (n - δ)).choose (n - δ) * 2 ^ (2 * δ - n)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.exactMaximum_union_block_attained": {
+    "signature": "ACZ.exactMaximum_union_block_attained {n δ : ℕ} (hδ : δ ≤ n) :\n  ∃ m ≤ δ,\n    2 ^ m * (n - m).choose (δ - m) = if 2 * δ ≤ n then n.choose δ else (2 * (n - δ)).choose (n - δ) * 2 ^ (2 * δ - n)",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.zero_equality_iff": {
+    "signature": "ACZ.zero_equality_iff.{u} {α : Type u} [Fintype α] [DecidableEq α] {A B : Finset (Finset α)}\n  (h : ACZ.ExactCross 0 A B) :\n  A.card * B.card = 2 ^ Fintype.card α ↔ ∃ P Q, Disjoint P Q ∧ P ∪ Q = Finset.univ ∧ A = P.powerset ∧ B = Q.powerset",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.dense_equality_iff": {
+    "signature": "ACZ.dense_equality_iff.{u} {α : Type u} [Fintype α] [DecidableEq α] {l : ℕ} {A B : Finset (Finset α)} (hl : 0 < l)\n  (hln : l ≤ Fintype.card α) (hn : Fintype.card α ≤ 2 * l - 1) (h : ACZ.ExactCross l A B) :\n  A.card * B.card = (Fintype.card α).choose l ↔ ACZ.DenseEqualityForm l A B",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.exactMaximum_equality_iff": {
+    "signature": "ACZ.exactMaximum_equality_iff.{u} {α : Type u} [Fintype α] [DecidableEq α] {l : ℕ} (hln : l ≤ Fintype.card α)\n  (A B : Finset (Finset α)) :\n  ACZ.ExactCross l A B ∧ A.card * B.card = ACZ.exactMaximum (Fintype.card α) l ↔\n    (l = 0 ∧ ∃ P Q, Disjoint P Q ∧ P ∪ Q = Finset.univ ∧ A = P.powerset ∧ B = Q.powerset) ∨\n      0 < l ∧ Fintype.card α < 2 * l ∧ ACZ.DenseEqualityForm l A B ∨\n        0 < l ∧ 2 * l ≤ Fintype.card α ∧ (Nonempty (ACZ.EqualityForm l A B) ∨ Nonempty (ACZ.EqualityForm l B A))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "IndependentACZEquality.literal_zero": {
+    "signature": "IndependentACZEquality.literal_zero.{u} (α : Type u) [Fintype α] [DecidableEq α] (A B : Finset (Finset α)) :\n  (∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = 0) ∧ A.card * B.card = 2 ^ Fintype.card α ↔\n    ∃ P Q, Disjoint P Q ∧ P ∪ Q = Finset.univ ∧ A = P.powerset ∧ B = Q.powerset",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "IndependentACZEquality.literal_dense": {
+    "signature": "IndependentACZEquality.literal_dense.{u} (α : Type u) [Fintype α] [DecidableEq α] (l : ℕ) (hl : 0 < l)\n  (hln : l ≤ Fintype.card α) (hn : Fintype.card α < 2 * l) (A B : Finset (Finset α)) :\n  (∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = l) ∧ A.card * B.card = (Fintype.card α).choose l ↔\n    A = {Finset.univ} ∧ B = Finset.powersetCard l Finset.univ ∨\n      B = {Finset.univ} ∧ A = Finset.powersetCard l Finset.univ",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "IndependentACZEquality.literal_exact_maximum": {
+    "signature": "IndependentACZEquality.literal_exact_maximum.{u} (α : Type u) [Fintype α] [DecidableEq α] (l : ℕ)\n  (hln : l ≤ Fintype.card α) (A B : Finset (Finset α)) :\n  ((∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = l) ∧\n      A.card * B.card =\n        if Fintype.card α ≤ 2 * l then (Fintype.card α).choose l else (2 * l).choose l * 2 ^ (Fintype.card α - 2 * l)) ↔\n    (l = 0 ∧ ∃ P Q, Disjoint P Q ∧ P ∪ Q = Finset.univ ∧ A = P.powerset ∧ B = Q.powerset) ∨\n      0 < l ∧\n          Fintype.card α < 2 * l ∧\n            (A = {Finset.univ} ∧ B = Finset.powersetCard l Finset.univ ∨\n              B = {Finset.univ} ∧ A = Finset.powersetCard l Finset.univ) ∨\n        0 < l ∧ 2 * l ≤ Fintype.card α ∧ (Nonempty (ACZ.EqualityForm l A B) ∨ Nonempty (ACZ.EqualityForm l B A))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.equalityForm_iff_blockPartition": {
+    "signature": "ACZ.equalityForm_iff_blockPartition.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] {A B : Finset (Finset α)} {l : ℕ}\n  (hl : 0 < l) :\n  Nonempty (ACZ.EqualityForm l A B) ∨ Nonempty (ACZ.EqualityForm l B A) ↔\n    Nonempty (ACZ.BlockPartitionForm l A B) ∨ Nonempty (ACZ.BlockPartitionForm l B A)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.acz_block_equality_iff": {
+    "signature": "ACZ.acz_block_equality_iff.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] {l : ℕ} (hl : 0 < l)\n  (A B : Finset (Finset α)) :\n  ACZ.ExactCross l A B ∧ A.card * B.card * 4 ^ l = (2 * l).choose l * 2 ^ Fintype.card α ↔\n    Nonempty (ACZ.BlockPartitionForm l A B) ∨ Nonempty (ACZ.BlockPartitionForm l B A)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.acz_exactMaximum_block_equality_iff": {
+    "signature": "ACZ.acz_exactMaximum_block_equality_iff.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] {l : ℕ}\n  (hln : l ≤ Fintype.card α) (A B : Finset (Finset α)) :\n  (ACZ.ExactCross l A B ∧\n      A.card * B.card =\n        if Fintype.card α ≤ 2 * l then (Fintype.card α).choose l else (2 * l).choose l * 2 ^ (Fintype.card α - 2 * l)) ↔\n    (l = 0 ∧ ∃ P Q, Disjoint P Q ∧ P ∪ Q = Finset.univ ∧ A = P.powerset ∧ B = Q.powerset) ∨\n      0 < l ∧\n          Fintype.card α < 2 * l - 1 ∧\n            (A = {Finset.univ} ∧ B = Finset.powersetCard l Finset.univ ∨\n              B = {Finset.univ} ∧ A = Finset.powersetCard l Finset.univ) ∨\n        0 < l ∧\n          2 * l - 1 ≤ Fintype.card α ∧\n            (Nonempty (ACZ.BlockPartitionForm l A B) ∨ Nonempty (ACZ.BlockPartitionForm l B A))",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ACZ.BlockPartitionForm.boundary_degenerates": {
+    "signature": "ACZ.BlockPartitionForm.boundary_degenerates.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] {A B : Finset (Finset α)}\n  {l : ℕ} (E : ACZ.BlockPartitionForm l A B) (hl : 0 < l) (hn : Fintype.card α = 2 * l - 1) :\n  E.blocks = Finset.image (fun t => {t}) Finset.univ ∧\n    E.freeA = ∅ ∧ E.freeB = ∅ ∧ A = {Finset.univ} ∧ B = Finset.powersetCard l Finset.univ",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "IndependentACZBlockEquality.literal_theorem3": {
+    "signature": "IndependentACZBlockEquality.literal_theorem3.{u} (α : Type u) [Fintype α] [DecidableEq α] (l : ℕ) (hl : 0 < l)\n  (A B : Finset (Finset α)) :\n  (∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = l) ∧ A.card * B.card * 4 ^ l = (2 * l).choose l * 2 ^ Fintype.card α ↔\n    ∃ K X Y,\n      (K.card = 2 * l - 1 ∨ K.card = 2 * l) ∧\n        (∀ S ∈ K, S.card = 1 ∨ S.card = 2) ∧\n          (∀ S ∈ K, ∀ T ∈ K, S ≠ T → Disjoint S T) ∧\n            Disjoint X Y ∧\n              Disjoint (K.biUnion id) X ∧\n                Disjoint (K.biUnion id) Y ∧\n                  K.biUnion id ∪ X ∪ Y = Finset.univ ∧\n                    (((∀ (a : Finset α), a ∈ A ↔ a ⊆ K.biUnion id ∪ X ∧ ∀ S ∈ K, (a ∩ S).card = 1) ∧\n                        ∀ (b : Finset α),\n                          b ∈ B ↔ b ⊆ K.biUnion id ∪ Y ∧ (∀ S ∈ K, Disjoint b S ∨ S ⊆ b) ∧ {S ∈ K | S ⊆ b}.card = l) ∨\n                      (∀ (a : Finset α), a ∈ B ↔ a ⊆ K.biUnion id ∪ X ∧ ∀ S ∈ K, (a ∩ S).card = 1) ∧\n                        ∀ (b : Finset α),\n                          b ∈ A ↔ b ⊆ K.biUnion id ∪ Y ∧ (∀ S ∈ K, Disjoint b S ∨ S ⊆ b) ∧ {S ∈ K | S ⊆ b}.card = l)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "IndependentACZBlockEquality.literal_exact_maximum": {
+    "signature": "IndependentACZBlockEquality.literal_exact_maximum.{u} (α : Type u) [Fintype α] [DecidableEq α] (l : ℕ)\n  (hln : l ≤ Fintype.card α) (A B : Finset (Finset α)) :\n  ((∀ a ∈ A, ∀ b ∈ B, (a ∩ b).card = l) ∧\n      A.card * B.card =\n        if Fintype.card α ≤ 2 * l then (Fintype.card α).choose l else (2 * l).choose l * 2 ^ (Fintype.card α - 2 * l)) ↔\n    (l = 0 ∧ ∃ P Q, Disjoint P Q ∧ P ∪ Q = Finset.univ ∧ A = P.powerset ∧ B = Q.powerset) ∨\n      0 < l ∧\n          Fintype.card α < 2 * l - 1 ∧\n            (A = {Finset.univ} ∧ B = Finset.powersetCard l Finset.univ ∨\n              B = {Finset.univ} ∧ A = Finset.powersetCard l Finset.univ) ∨\n        0 < l ∧\n          2 * l - 1 ≤ Fintype.card α ∧\n            ∃ K X Y,\n              (K.card = 2 * l - 1 ∨ K.card = 2 * l) ∧\n                (∀ S ∈ K, S.card = 1 ∨ S.card = 2) ∧\n                  (∀ S ∈ K, ∀ T ∈ K, S ≠ T → Disjoint S T) ∧\n                    Disjoint X Y ∧\n                      Disjoint (K.biUnion id) X ∧\n                        Disjoint (K.biUnion id) Y ∧\n                          K.biUnion id ∪ X ∪ Y = Finset.univ ∧\n                            (((∀ (a : Finset α), a ∈ A ↔ a ⊆ K.biUnion id ∪ X ∧ ∀ S ∈ K, (a ∩ S).card = 1) ∧\n                                ∀ (b : Finset α),\n                                  b ∈ B ↔\n                                    b ⊆ K.biUnion id ∪ Y ∧ (∀ S ∈ K, Disjoint b S ∨ S ⊆ b) ∧ {S ∈ K | S ⊆ b}.card = l) ∨\n                              (∀ (a : Finset α), a ∈ B ↔ a ⊆ K.biUnion id ∪ X ∧ ∀ S ∈ K, (a ∩ S).card = 1) ∧\n                                ∀ (b : Finset α),\n                                  b ∈ A ↔\n                                    b ⊆ K.biUnion id ∪ Y ∧ (∀ S ∈ K, Disjoint b S ∨ S ⊆ b) ∧ {S ∈ K | S ⊆ b}.card = l)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
